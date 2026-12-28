@@ -10,10 +10,13 @@ export function Footer() {
       title: "Services",
       links: [
         { href: "/services/business-websites", label: "Business websites" },
-        { href: "/services/ecommerce-websites", label: "E-commerce websites" },
-        { href: "/services/web-applications", label: "Web apps & SaaS" },
-        { href: "/services/website-redesign", label: "Website redesign" },
-        { href: "/services", label: "All services" },
+        { href: "/services/wordpress-websites", label: "WordPress & WooCommerce" },
+        { href: "/services/shopify-ecommerce", label: "Shopify, Dukaan & platforms" },
+        { href: "/services/seo-services", label: "SEO & GEO services" },
+        { href: "/services/google-business-profile", label: "Google Business Profile" },
+        { href: "/services/social-whatsapp-automation", label: "Instagram & WhatsApp automation" },
+        { href: "/services/digital-operations", label: "IndiaMART & digital ops" },
+        { href: "/services", label: "All 12 services" },
       ],
     },
     {
@@ -48,7 +51,7 @@ export function Footer() {
             <div>
               <Logo />
               <p className="mt-5 text-[0.95rem] leading-relaxed text-muted">
-                Custom websites, e-commerce stores, web apps and Android apps for businesses across India. Registered in Pune, Maharashtra.
+                Websites, WordPress, Shopify & Dukaan stores, SEO & GEO, Google Business Profile, social automation, and digital operations for businesses across India. Registered in Pune, Maharashtra.
               </p>
             </div>
             <div className="lg:self-end lg:text-right">

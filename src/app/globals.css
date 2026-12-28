@@ -34,7 +34,15 @@
 
 html[data-scroll-behavior="smooth"] { scroll-behavior: smooth; }
 body { background: #fff; color: var(--color-ink); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden; }
-::selection { background: var(--color-gold-200); color: var(--color-ink); }
+::selection { background: var(--color-brand-900); color: #ffffff; }
+.bg-brand-950 ::selection,
+.bg-brand-900 ::selection,
+.bg-brand-800 ::selection,
+.bg-ink ::selection,
+.bg-brand-950::selection,
+.bg-brand-900::selection,
+.bg-brand-800::selection,
+.bg-ink::selection { background: var(--color-gold-200); color: var(--color-brand-900); }
 .font-display { letter-spacing: -0.03em; }
 
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }

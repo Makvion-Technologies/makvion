@@ -312,6 +312,790 @@ export const serviceLandings: ServiceLanding[] = [
       },
     ],
   },
+  {
+    "slug": "wordpress-websites",
+    "navLabel": "WordPress & WooCommerce",
+    "metaTitle": "WordPress & WooCommerce Development India | Makvion",
+    "metaDescription": "Custom WordPress website design and WooCommerce store development in India. Fast themes, Razorpay UPI checkout, speed cleanups, and ongoing care.",
+    "keywords": [
+      "WordPress website development India",
+      "WooCommerce store development India",
+      "WordPress speed optimization India",
+      "WordPress maintenance services India"
+    ],
+    "serviceType": "WordPress and WooCommerce Website Development",
+    "kicker": "WordPress & WooCommerce · Pan-India",
+    "h1Lead": "Fast, clean WordPress & WooCommerce websites",
+    "h1Accent": "without plugin bloat.",
+    "intro": "WordPress powers thousands of Indian company websites and online stores—when built cleanly, it is easy for your team to update every day. We build lightweight WordPress sites and WooCommerce stores, fix slow legacy sites, and handle security, backups, and plugin updates.",
+    "timeline": "Typically 2–3 weeks from approved design",
+    "bestFor": [
+      "Businesses that want an easy dashboard to edit pages and blogs in-house",
+      "Retailers and D2C brands running WooCommerce with UPI, cards, and COD",
+      "Companies stuck with a slow, hacked, or plugin-heavy WordPress site",
+      "Consultants, clinics, academies, and B2B firms across India"
+    ],
+    "deliverables": [
+      {
+        "title": "Clean custom layout (no heavy theme bloat)",
+        "body": "We build with lean blocks and minimal plugins so your site stays fast, stable, and easy to edit without breaking layouts."
+      },
+      {
+        "title": "WooCommerce with Indian payments & shipping",
+        "body": "Razorpay / Cashfree UPI checkout, GST invoice support, pincode checks, and Shiprocket-ready order workflows."
+      },
+      {
+        "title": "Speed & Core Web Vitals tuning",
+        "body": "Image compression to WebP, caching, database cleanup, and script trimming so pages load quickly on Indian 4G networks."
+      },
+      {
+        "title": "Security hardening, backups & updates",
+        "body": "Malware cleanup, login hardening, automated off-site backups, and routine WordPress/plugin update care."
+      },
+      {
+        "title": "On-page SEO & schema setup",
+        "body": "Clean permalinks, XML sitemap, structured data, and Google Search Console configuration included at launch."
+      },
+      {
+        "title": "Full admin handover & training",
+        "body": "You own your hosting, domain, and WordPress admin. We show your team how to publish updates confidently."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Built for easy in-house edits",
+        "body": "Update banners, product prices, job openings, or blog posts yourself without waiting on a developer for every small text change."
+      },
+      {
+        "title": "Rescue & speed-up for existing sites",
+        "body": "Already on WordPress? We audit what is slowing it down, remove redundant plugins, and stabilise it without losing your Google URLs."
+      },
+      {
+        "title": "Pan-India support, Mon–Sat IST",
+        "body": "Direct communication on WhatsApp and calls with our team in India—zero ticket-queue delays."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "B2B industrial manufacturer website with structured product catalogues and WhatsApp RFQ lead flows.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work/craftora",
+        "title": "Craftora",
+        "summary": "Handmade DIY kits & gifting storefront designed for effortless mobile browsing and UPI ordering.",
+        "liveUrl": "https://gowithcraftora.com/",
+        "type": "client"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I choose WordPress or a custom Next.js website?",
+        "a": "Choose WordPress if your team wants a familiar visual dashboard to publish frequent blogs, pages, or WooCommerce products. Choose custom Next.js when maximum speed, custom software features, or zero plugin maintenance matters most. We help you pick honestly on our free call."
+      },
+      {
+        "q": "Can you fix and speed up our existing slow WordPress website?",
+        "a": "Yes. We audit heavy themes, unused plugins, oversized images, and hosting bottlenecks, then clean and optimise your existing WordPress site without breaking your pages."
+      },
+      {
+        "q": "Do you handle WooCommerce setup with Razorpay and UPI?",
+        "a": "Yes. We configure WooCommerce products, categories, variations, Razorpay/UPI/COD checkout, GST tax slabs, and shipping rules for India."
+      },
+      {
+        "q": "Will we be able to update text and photos ourselves?",
+        "a": "Yes. We set up clean editable blocks and walk your team through making everyday text, photo, and product updates."
+      }
+    ]
+  },
+  {
+    "slug": "shopify-ecommerce",
+    "navLabel": "Shopify, Dukaan & Platforms",
+    "metaTitle": "Shopify, Dukaan, Wix & Webflow Setup India | Makvion",
+    "metaDescription": "Shopify, Dukaan, Wix, Webflow, and Squarespace store setup & customisation in India. Clean themes, UPI/COD checkout, catalog uploads, and SEO.",
+    "keywords": [
+      "Shopify store setup India",
+      "Dukaan store setup India",
+      "Wix and Webflow website design India",
+      "Shopify developer India"
+    ],
+    "serviceType": "Shopify, Dukaan, Wix and Webflow Store Setup",
+    "kicker": "E-commerce & no-code platforms · Pan-India",
+    "h1Lead": "Shopify, Dukaan, Wix & Webflow stores set up",
+    "h1Accent": "to convert buyers.",
+    "intro": "Want to launch quickly on Shopify, Dukaan, Wix, Webflow, or Squarespace without wrestling with messy themes, broken mobile layouts, or confusing payment settings? We design, configure, upload your catalog, and optimise your platform store so it looks sharp and sells from day one.",
+    "timeline": "Typically 1–3 weeks depending on catalog size",
+    "bestFor": [
+      "D2C brands launching or revamping on Shopify or Dukaan in India",
+      "Retailers moving from Instagram DMs or WhatsApp broadcasts to a real store",
+      "Founders and creators who want a polished Wix, Webflow, or Squarespace site",
+      "Brands needing clean catalog uploads, collection structure, and checkout fixes"
+    ],
+    "deliverables": [
+      {
+        "title": "Brand-matched theme customisation",
+        "body": "We tailor typography, colours, homepage sections, and product templates so your store looks custom—not like a default starter theme."
+      },
+      {
+        "title": "Complete catalog & variant setup",
+        "body": "Structured collections, clean product titles, size/colour variants, optimised product photos, and trust badges."
+      },
+      {
+        "title": "Indian checkout, UPI, COD & shipping",
+        "body": "Razorpay / Cashfree / Shopify Payments, COD rules, Shiprocket or Delhivery shipping zones, and GST invoice configuration."
+      },
+      {
+        "title": "WhatsApp chat & abandoned-cart basics",
+        "body": "Quick WhatsApp enquiry buttons, order notifications, and clean cart flows built for Indian mobile shoppers."
+      },
+      {
+        "title": "Platform SEO & speed cleanup",
+        "body": "Collection/product meta titles, alt text, clean URLs, Google Search Console, and removal of slow unnecessary apps."
+      },
+      {
+        "title": "Store handover for daily operations",
+        "body": "Your team gets a clean admin ready to add products, run festive sales, and fulfill orders smoothly."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Right platform for your stage",
+        "body": "We work across Shopify, Dukaan, Wix, Webflow, and Squarespace—and tell you upfront if a custom-coded store is smarter long term."
+      },
+      {
+        "title": "App-bloat prevention",
+        "body": "Too many paid Shopify plugins slow your store down and inflate monthly bills. We keep your stack lean."
+      },
+      {
+        "title": "Catalog work handled for you",
+        "body": "Our team handles product uploads, image resizing, and collection tagging so you don't spend weeks in spreadsheets."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/craftora",
+        "title": "Craftora",
+        "summary": "Indian handmade DIY kits & gifts storefront with clean collections and instant mobile ordering.",
+        "liveUrl": "https://gowithcraftora.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work#store",
+        "title": "Indigo Loom",
+        "summary": "Apparel D2C showcase demonstrating clean product galleries, pincode delivery checks, and UPI/COD flows.",
+        "liveUrl": "/indigo-loom",
+        "type": "showcase"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you set up a store on Dukaan as well as Shopify?",
+        "a": "Yes. We set up and customise stores on Shopify, Dukaan, Wix, Webflow, and Squarespace—covering theme polish, collections, product uploads, Indian payments, and shipping."
+      },
+      {
+        "q": "What is the difference between this and your Custom E-Commerce service?",
+        "a": "This service is for brands that want to run on hosted platforms like Shopify, Dukaan, Wix, or Webflow. Our Custom E-Commerce service builds bespoke Next.js storefronts when you want zero platform fees or custom checkout workflows."
+      },
+      {
+        "q": "Can you upload all our products and fix our existing Shopify store?",
+        "a": "Yes. Whether you are starting from scratch or need an existing Shopify or Dukaan store cleaned up, sped up, and restyled, we handle both."
+      },
+      {
+        "q": "Do you integrate Shiprocket and Razorpay?",
+        "a": "Yes. We configure Razorpay/UPI/COD payment gateways and shipping partners like Shiprocket or Delhivery as part of the store setup."
+      }
+    ]
+  },
+  {
+    "slug": "seo-services",
+    "navLabel": "Complete SEO Services",
+    "metaTitle": "Website SEO Services Company in India | Makvion",
+    "metaDescription": "Complete website SEO services in India: technical SEO audits, on-page & content SEO, Core Web Vitals speed, schema markup, and Search Console setup.",
+    "keywords": [
+      "website SEO services India",
+      "technical SEO audit India",
+      "on-page SEO services India",
+      "SEO agency for Indian businesses"
+    ],
+    "serviceType": "Search Engine Optimization Services",
+    "kicker": "Search Engine Optimization · Pan-India",
+    "h1Lead": "Complete website SEO built for real",
+    "h1Accent": "Google enquiries.",
+    "intro": "A good-looking website does nothing if buyers cannot find it on Google. We fix the technical, structural, and content issues holding your site back—covering technical SEO, on-page optimisation, Core Web Vitals speed, schema markup, and clean Search Console & analytics tracking.",
+    "timeline": "Initial audit & fixes in 1–2 weeks; optional monthly growth",
+    "bestFor": [
+      "Websites getting impressions or zero clicks in Google Search Console",
+      "Businesses losing Google leads to competitors in their city or industry",
+      "New websites that need proper indexing, sitemaps, and keyword-mapped pages",
+      "Companies wanting honest, white-hat SEO without spammy backlink tricks"
+    ],
+    "deliverables": [
+      {
+        "title": "Technical SEO & crawlability audit",
+        "body": "Fix redirect errors, canonical mismatches, broken links, robots.txt blocks, XML sitemaps, and duplicate indexable pages."
+      },
+      {
+        "title": "Keyword research & page mapping",
+        "body": "Map real Indian buyer searches to dedicated service, industry, and location pages so pages stop competing with each other."
+      },
+      {
+        "title": "On-page SEO & content structure",
+        "body": "Optimise titles, meta descriptions, search-intent H1/H2 headings, internal linking, image alt tags, and readable copy."
+      },
+      {
+        "title": "Structured JSON-LD schema",
+        "body": "Clean Organization, LocalBusiness, Service, Product, BreadcrumbList, and FAQPage schema—strictly guideline-compliant."
+      },
+      {
+        "title": "Core Web Vitals & mobile speed",
+        "body": "Improve LCP, CLS, and image delivery so Google rewards your mobile experience across Indian networks."
+      },
+      {
+        "title": "Search Console, Bing, GA4 & Clarity",
+        "body": "Full verification, sitemap submission, indexing checks, and Microsoft Clarity session/heatmap setup so you see real results."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Zero black-hat shortcuts",
+        "body": "No fake reviews, no spam backlink farms, and no keyword stuffing that risks Google penalties."
+      },
+      {
+        "title": "Works on any website stack",
+        "body": "We optimise Next.js, React, WordPress, Shopify, Dukaan, Wix, Webflow, and custom HTML websites."
+      },
+      {
+        "title": "Plain-English reporting",
+        "body": "You see real Search Console clicks, impressions, indexed pages, and enquiries—not confusing vanity jargon."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "Structured pan-India B2B product pages and technical SEO built for industrial buyer searches.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/guides/seo-ready-website-india",
+        "title": "SEO-Ready Website Guide for India",
+        "summary": "Our practical checklist covering technical SEO, on-page structure, and GEO fundamentals.",
+        "liveUrl": "/guides/seo-ready-website-india",
+        "type": "showcase"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What specific SEO services are included under website SEO?",
+        "a": "We cover technical SEO audits, crawl & indexing fixes, keyword research, on-page SEO (titles, descriptions, headings, copy), internal linking, Core Web Vitals speed fixes, JSON-LD schema, local SEO, and Google Search Console / GA4 / Clarity setup."
+      },
+      {
+        "q": "Can you fix Google Search Console indexing errors on our current site?",
+        "a": "Yes. We diagnose and fix 'Redirect error', 'Crawled – currently not indexed', canonical conflicts, duplicate URLs, and broken sitemaps directly."
+      },
+      {
+        "q": "How long does SEO take to show results in India?",
+        "a": "Technical fixes and indexing cleanups show up in Search Console within days to a couple of weeks. Competitive non-brand rankings typically build over 2–4 months of clean structure and content."
+      },
+      {
+        "q": "Do you offer one-time SEO setup or ongoing monthly SEO?",
+        "a": "Both. Many Indian businesses start with a one-time full technical + on-page SEO overhaul, and then add monthly content and ranking growth if they want to scale faster."
+      }
+    ]
+  },
+  {
+    "slug": "geo-ai-search",
+    "navLabel": "GEO & AI Search",
+    "metaTitle": "GEO & AI Search Optimization in India | Makvion",
+    "metaDescription": "Generative Engine Optimization (GEO) in India: get your business cited by ChatGPT, Perplexity, Google AI Overviews, and Gemini with llms.txt and schema.",
+    "keywords": [
+      "GEO services India",
+      "Generative Engine Optimization India",
+      "AI search optimization India",
+      "ChatGPT and Perplexity SEO India"
+    ],
+    "serviceType": "Generative Engine Optimization and AI Search Visibility",
+    "kicker": "Generative Engine Optimization · Pan-India",
+    "h1Lead": "Get recommended by ChatGPT, Perplexity",
+    "h1Accent": "& Google AI Overviews.",
+    "intro": "More buyers across India now ask ChatGPT, Perplexity, Gemini, and Google AI Overviews to shortlist vendors before they ever click a blue link. GEO (Generative Engine Optimization) structures your website, entity signals, and factual answers so AI engines understand, trust, and cite your brand accurately.",
+    "timeline": "Typically 1–2 weeks for full GEO foundation",
+    "bestFor": [
+      "B2B manufacturers, agencies, SaaS products, and service firms wanting AI citations",
+      "Brands that AI assistants currently ignore, misdescribe, or confuse with others",
+      "Websites relying on client-side JS that AI crawlers struggle to read",
+      "Forward-looking Indian businesses building search visibility ahead of competitors"
+    ],
+    "deliverables": [
+      {
+        "title": "llms.txt & llms-full.txt authoring",
+        "body": "Clean, machine-readable summaries of your services, products, locations, and official links crafted for AI crawlers."
+      },
+      {
+        "title": "Entity & brand graph schema",
+        "body": "Connected Organization, Service, Product, FAQPage, and sameAs links (LinkedIn, IndiaMART, GitHub, directories) so AI models verify who you are."
+      },
+      {
+        "title": "Answer-first service & FAQ pages",
+        "body": "Rewrite vague slogan copy into clear, factual, quotable paragraphs and FAQs that AI assistants can cite verbatim."
+      },
+      {
+        "title": "AI crawler access & SSR check",
+        "body": "Verify robots.txt and server-rendered HTML for GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, and Google-Extended."
+      },
+      {
+        "title": "Off-site entity consistency checklist",
+        "body": "Align your exact brand name, description, and URL across LinkedIn, Google Business Profile, IndiaMART, Clutch, and industry listings."
+      },
+      {
+        "title": "Citation & visibility baseline audit",
+        "body": "Test how ChatGPT, Perplexity, and Google AI currently answer buyer prompts in your category and track improvements."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Early-mover edge in India",
+        "body": "Most Indian competitors still ignore llms.txt, entity schema, and AI-readable answers—clean execution puts you ahead fast."
+      },
+      {
+        "title": "Strengthens traditional Google SEO too",
+        "body": "Clear answers, honest schema, and strong brand entity signals improve both Google Search rankings and AI citations together."
+      },
+      {
+        "title": "Built with zero fluff",
+        "body": "Everything is factual, verifiable, and free of fake ratings or spam tactics."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "Spec-rich B2B engineering pages structured clearly for both Google Search and AI buyer queries.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work/craftora",
+        "title": "Craftora",
+        "summary": "Clean product taxonomy and answer-first category pages for Indian gifting and DIY buyers.",
+        "liveUrl": "https://gowithcraftora.com/",
+        "type": "client"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between SEO and GEO?",
+        "a": "SEO helps your pages rank in traditional Google Search results. GEO (Generative Engine Optimization) ensures AI search tools like ChatGPT, Perplexity, Gemini, and Google AI Overviews can read, trust, and recommend your business in their direct answers."
+      },
+      {
+        "q": "What is llms.txt and does my business need it?",
+        "a": "llms.txt is a lightweight Markdown file at the root of your website that gives AI crawlers a structured map of your company, services, and key pages. Alongside clean HTML and schema, it makes your brand far easier for AI tools to summarise accurately."
+      },
+      {
+        "q": "Can GEO help if Google or AI tools confuse our brand name?",
+        "a": "Yes. Strengthening on-site Organization/WebSite alternateName schema, consistent sameAs profile links, and off-site directory listings helps search and AI engines recognise your exact brand entity."
+      },
+      {
+        "q": "Do we need to rebuild our website for GEO?",
+        "a": "Not always. If your site renders clean HTML, we can layer GEO upgrades—schema, llms.txt, FAQ structure, and entity alignment—directly onto your existing site."
+      }
+    ]
+  },
+  {
+    "slug": "google-business-profile",
+    "navLabel": "Google Business Profile",
+    "metaTitle": "Google Business Profile & Local SEO India | Makvion",
+    "metaDescription": "Google Business Profile setup, optimisation, and Local SEO services in India. Rank higher on Google Maps, get more calls, and manage reviews cleanly.",
+    "keywords": [
+      "Google Business Profile optimization India",
+      "Google Maps SEO India",
+      "Local SEO services India",
+      "Google My Business setup India"
+    ],
+    "serviceType": "Google Business Profile and Local SEO Services",
+    "kicker": "Google Maps & Local SEO · Pan-India",
+    "h1Lead": "Show up first on Google Maps & turn local searches",
+    "h1Accent": "into phone calls.",
+    "intro": "When customers search for a clinic, showroom, factory, salon, restaurant, or service provider near them, Google Maps is the very first thing they tap. Our team handles complete Google Business Profile setup, category & service optimisation, photo updates, review workflows, and local citations.",
+    "timeline": "Initial setup & optimisation in 3–7 days",
+    "bestFor": [
+      "Clinics, dental practices, diagnostic centres, and hospitals",
+      "Retail shops, showrooms, restaurants, cafes, and salons",
+      "Local service providers, contractors, coaching institutes, and CA/law firms",
+      "B2B offices and factories wanting verified local trust on Google"
+    ],
+    "deliverables": [
+      {
+        "title": "Profile setup & verification support",
+        "body": "Create or claim your Google Business Profile with accurate Name, Address, Phone (NAP), map pin, and service areas."
+      },
+      {
+        "title": "Primary & secondary category tuning",
+        "body": "Select the highest-intent Google categories and populate every service and product slot with clear Indian buyer keywords."
+      },
+      {
+        "title": "Photos, business info & Q&A setup",
+        "body": "Structured office/work photos, working hours, attributes, and pre-populated buyer Q&As so your listing looks active and trustworthy."
+      },
+      {
+        "title": "Review collection & response workflow",
+        "body": "Simple QR/WhatsApp review link setup so happy customers leave real reviews easily, plus professional response templates."
+      },
+      {
+        "title": "Weekly Google Posts & updates",
+        "body": "Optional ongoing posting of offers, new work, and announcements to signal freshness to Google Maps."
+      },
+      {
+        "title": "Local directory & citation alignment",
+        "body": "Consistent business details across IndiaMART, Justdial, Sulekha, Facebook, and your website's LocalBusiness schema."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Non-coding, fast-impact growth",
+        "body": "You do not need a complex rebuild to start getting more Google Maps calls—clean profile execution moves the needle quickly."
+      },
+      {
+        "title": "Suspension & cleanup guidance",
+        "body": "We follow Google's real-world guidelines strictly so your profile stays safe from keyword-stuffing suspensions."
+      },
+      {
+        "title": "Connected to your website & WhatsApp",
+        "body": "We wire UTM-tracked website links and WhatsApp/call actions so you can see exactly how many leads Maps drives."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "Verified B2B manufacturer online presence pairing clean website SEO with industrial buyer discovery.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work#clinic",
+        "title": "Sahyadri Smiles",
+        "summary": "Local clinic web showcase demonstrating Maps-ready hours, treatments, and instant call/WhatsApp actions.",
+        "liveUrl": "/sahyadri-smiles",
+        "type": "showcase"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you optimise our existing Google Business Profile or only new ones?",
+        "a": "Both. We set up brand-new profiles from scratch and also audit and overhaul existing Google Business Profiles that are stuck below competitors on Google Maps."
+      },
+      {
+        "q": "Do I keep full ownership of my Google Business Profile?",
+        "a": "Yes, 100%. Your Google account remains the Primary Owner at all times; we only work as an authorised Manager when needed."
+      },
+      {
+        "q": "Can you buy fake Google reviews to boost our rating?",
+        "a": "No—we never touch fake reviews, because Google removes them and can suspend your listing. Instead, we set up a frictionless WhatsApp/QR review flow that helps your real customers leave honest reviews."
+      },
+      {
+        "q": "Does Google Business Profile help even if we serve clients outside one city?",
+        "a": "Yes. A verified, well-maintained profile builds instant brand trust when anyone across India searches your company name on Google."
+      }
+    ]
+  },
+  {
+    "slug": "social-whatsapp-automation",
+    "navLabel": "Social & WhatsApp Automation",
+    "metaTitle": "Instagram DM & WhatsApp Automation India | Makvion",
+    "metaDescription": "Instagram Comment-to-DM, Story-reply bots, Facebook Messenger, and WhatsApp Business automation in India. Capture leads 24/7 with official workflows.",
+    "keywords": [
+      "Instagram comment to DM automation India",
+      "WhatsApp Business automation India",
+      "Facebook Messenger automation India",
+      "Instagram DM bot setup India"
+    ],
+    "serviceType": "Social Media and WhatsApp Business Automation",
+    "kicker": "Instagram, Facebook & WhatsApp · Pan-India",
+    "h1Lead": "Turn Instagram comments, Stories & WhatsApp",
+    "h1Accent": "into instant leads.",
+    "intro": "When someone comments on your Instagram Reel, replies to your Story, messages your Facebook Page, or pings you on WhatsApp at 11 PM, waiting until morning loses the sale. We build clean, Meta-compliant automations across Instagram, WhatsApp, and Facebook so every prospect gets an instant reply, link, or enquiry flow—24/7.",
+    "timeline": "Typically 3–7 days to build, test, and launch",
+    "bestFor": [
+      "D2C brands, creators, and coaches running Reels & paid Instagram/Facebook ads",
+      "Local businesses, clinics, and academies overwhelmed by repetitive DMs",
+      "B2B teams wanting instant WhatsApp catalogues and enquiry qualification",
+      "Businesses that want leads saved automatically to Google Sheets or CRM"
+    ],
+    "deliverables": [
+      {
+        "title": "Instagram Comment-to-DM automation",
+        "body": "Prospects comment a keyword (e.g. 'LINK', 'CATALOG', 'QUOTE') on your Reel or post and instantly receive a DM with your product link, brochure, or WhatsApp CTA."
+      },
+      {
+        "title": "Instagram Story-reply & DM menus",
+        "body": "Auto-respond to Story mentions and replies, plus button-based DM flows that answer FAQs and collect phone numbers."
+      },
+      {
+        "title": "WhatsApp Business & API workflows",
+        "body": "Set up WhatsApp Business profile, product catalogue, greeting/away rules, button menus, and website-form-to-WhatsApp alerts."
+      },
+      {
+        "title": "Facebook Page & Messenger automation",
+        "body": "Comment-to-Messenger triggers and instant ad-enquiry responses so Facebook leads never go cold."
+      },
+      {
+        "title": "Auto-sync leads to Google Sheets / CRM",
+        "body": "Every captured name, phone number, and requirement is logged cleanly in a shared Google Sheet or CRM for your sales team."
+      },
+      {
+        "title": "Testing, compliance & handover",
+        "body": "Built on official Meta-approved tools so your Instagram, Facebook, and WhatsApp accounts stay safe."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Built for how India actually buys",
+        "body": "Indian buyers love commenting on Reels and messaging on WhatsApp—meeting them there instantly multiplies conversions."
+      },
+      {
+        "title": "No technical headaches for your team",
+        "body": "We connect your Meta Business Suite, Instagram, Facebook, and WhatsApp cleanly and show you how to pause or tweak flows anytime."
+      },
+      {
+        "title": "Works alongside your website",
+        "body": "Route high-intent DMs straight to your website checkout, booking page, or sales team's WhatsApp."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/craftora",
+        "title": "Craftora",
+        "summary": "Indian gifting storefront pairing clean web browsing with instant WhatsApp order checkout.",
+        "liveUrl": "https://gowithcraftora.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "B2B industrial website wired directly to instant WhatsApp & phone RFQ enquiries.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Instagram Comment-to-DM automation safe for our account?",
+        "a": "Yes—when built using official Meta-approved APIs and platforms (not unofficial scraper bots). We only set up compliant workflows that follow Meta's messaging policies."
+      },
+      {
+        "q": "Can it work on all our Reels and posts automatically?",
+        "a": "Yes. You can trigger different DMs for specific Reels/posts using keywords, or set a universal fallback reply across your posts and Stories."
+      },
+      {
+        "q": "Do we need WhatsApp Business API or is the regular WhatsApp Business app enough?",
+        "a": "For small teams, a properly configured WhatsApp Business app (catalogue, quick replies, greeting/away messages) is often plenty. For higher volume, multi-agent replies, or automated website alerts, we set up WhatsApp Business API."
+      },
+      {
+        "q": "Can captured Instagram and WhatsApp leads go straight into Google Sheets?",
+        "a": "Yes. We connect your flows so every lead's name, phone number, and interest lands automatically in a Google Sheet or your CRM."
+      }
+    ]
+  },
+  {
+    "slug": "social-media-management",
+    "navLabel": "Social Media Management",
+    "metaTitle": "Social Media Setup & Management in India | Makvion",
+    "metaDescription": "Professional Instagram, Facebook, LinkedIn, and YouTube handle setup, profile optimisation, branded posting, and inbox management for Indian businesses.",
+    "keywords": [
+      "social media management India",
+      "Instagram page setup and management India",
+      "LinkedIn company page setup India",
+      "Facebook business page management India"
+    ],
+    "serviceType": "Social Media Handle Setup and Management",
+    "kicker": "Social Media Presence · Pan-India",
+    "h1Lead": "Clean, consistent social handles across Instagram,",
+    "h1Accent": "Facebook & LinkedIn.",
+    "intro": "Half-finished bios, inconsistent logos, and pages that haven't posted in six months make even great businesses look inactive. Our team sets up, brands, and manages your Instagram, Facebook, LinkedIn, and YouTube handles so prospects trust you the moment they check your profile.",
+    "timeline": "Profile setup in 3–5 days; optional monthly management",
+    "bestFor": [
+      "Businesses launching fresh Instagram, Facebook, LinkedIn, or YouTube handles",
+      "Founders and B2B firms who don't have time to post consistently",
+      "Brands wanting clean visual templates, highlights, and bio links that match their website",
+      "Teams needing regular comment/DM monitoring and basic content scheduling"
+    ],
+    "deliverables": [
+      {
+        "title": "Complete handle setup & Meta Business Suite",
+        "body": "Proper business accounts, LinkedIn Company Page, Facebook Page, Instagram Professional link, and clean role permissions."
+      },
+      {
+        "title": "Bio, highlights & link-in-bio polish",
+        "body": "Clear positioning bios, branded profile/cover graphics, organised Story Highlights, and tracked links back to your website."
+      },
+      {
+        "title": "Consistent branded post & Reel calendar",
+        "body": "Clean graphic templates, carousels, product showcases, and scheduled posting tailored to your industry."
+      },
+      {
+        "title": "Caption writing & discovery hygiene",
+        "body": "Plain, natural captions with relevant search keywords and hashtags—no cringey filler copy."
+      },
+      {
+        "title": "Inbox & comment hygiene",
+        "body": "Timely responses to basic enquiries and routing serious buyer DMs straight to your sales team or WhatsApp."
+      },
+      {
+        "title": "Monthly reach & enquiry summary",
+        "body": "Simple monthly snapshot showing what content drove profile visits, website clicks, and DMs."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "Matches your website brand",
+        "body": "Your social profiles, Google Business Profile, and website speak the same visual language."
+      },
+      {
+        "title": "Strengthens brand SEO & trust",
+        "body": "Active, properly linked social profiles reinforce your official brand entity on Google Search."
+      },
+      {
+        "title": "Practical & reliable execution",
+        "body": "Handled by our in-house digital operations team on a predictable schedule—no agency drama."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/craftora",
+        "title": "Craftora",
+        "summary": "D2C handmade gifting brand pairing clean web presentation with social-first discovery.",
+        "liveUrl": "https://gowithcraftora.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "Consistent B2B industrial brand identity built for procurement teams across India.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you just do a one-time setup and polish of our social media profiles?",
+        "a": "Yes. Many businesses start with a one-time profile setup and brand-polish package (Instagram, Facebook, LinkedIn, YouTube, Meta Business Suite) and optionally add monthly posting later."
+      },
+      {
+        "q": "Do we keep admin ownership of all our social accounts?",
+        "a": "Always. Every page and Meta Business account stays under your ownership—we work with granted access only."
+      },
+      {
+        "q": "Can you pair social media management with Instagram Comment-to-DM automation?",
+        "a": "Yes. Combining consistent Reels/posts with automated Comment-to-DM and WhatsApp follow-ups turns views directly into leads."
+      },
+      {
+        "q": "Which platforms do you support?",
+        "a": "Instagram, Facebook, LinkedIn Company Pages, YouTube channels, and X (Twitter) business profiles."
+      }
+    ]
+  },
+  {
+    "slug": "digital-operations",
+    "navLabel": "Directories & Digital Ops",
+    "metaTitle": "IndiaMART, Marketplace & Digital Ops India | Makvion",
+    "metaDescription": "Non-coding digital operations in India: IndiaMART & Justdial setup, Amazon/Flipkart/Meesho catalogs, business email (Google Workspace/Zoho), and CRM.",
+    "keywords": [
+      "IndiaMART profile optimization India",
+      "Amazon Flipkart Meesho catalog services India",
+      "business email setup India",
+      "digital operations support India"
+    ],
+    "serviceType": "Digital Operations, Directory and Marketplace Listing Management",
+    "kicker": "Non-coding technical ops · Pan-India",
+    "h1Lead": "IndiaMART, marketplace catalogs & business",
+    "h1Accent": "digital ops—done cleanly.",
+    "intro": "Running a business online involves dozens of technical-but-non-coding tasks that eat up your week: IndiaMART & Justdial listings, Amazon/Flipkart/Meesho product catalogs, domain business email, DNS records, and wiring enquiry forms into Google Sheets. Our operations team takes all of it off your plate cleanly.",
+    "timeline": "Typically 3–7 days per setup; ongoing support available",
+    "bestFor": [
+      "Manufacturers and B2B suppliers wanting higher-quality IndiaMART & TradeIndia leads",
+      "Sellers launching or scaling catalogs on Amazon India, Flipkart, and Meesho",
+      "Small businesses moving from @gmail.com to professional @yourcompany.com email",
+      "Founders who want website, ad, and directory leads organised automatically in one sheet"
+    ],
+    "deliverables": [
+      {
+        "title": "IndiaMART, Justdial & B2B directory ops",
+        "body": "Complete profile setup, clean product titles, specs, images, categories, and keyword-rich descriptions across IndiaMART, Justdial, TradeIndia, and Sulekha."
+      },
+      {
+        "title": "Amazon, Flipkart & Meesho catalog setup",
+        "body": "Seller account onboarding, bulk SKU uploads, clean product titles & bullet points, image formatting, and category tagging."
+      },
+      {
+        "title": "Professional business email & DNS",
+        "body": "Google Workspace, Zoho Mail, or Titan Email setup on your custom domain with SPF, DKIM, and DMARC so emails never land in spam."
+      },
+      {
+        "title": "Lead-to-Sheet & WhatsApp routing",
+        "body": "Connect website forms, Facebook/Instagram lead forms, and landing pages directly to Google Sheets, email, and WhatsApp alerts."
+      },
+      {
+        "title": "Website content & catalog updates",
+        "body": "Ongoing non-coding updates—new products, brochures, price PDFs, banners, team photos, and announcements."
+      },
+      {
+        "title": "Brand directory & citation setup",
+        "body": "Consistent company profiles across LinkedIn, Crunchbase, Clutch, GoodFirms, and industry directories to strengthen Google brand trust."
+      }
+    ],
+    "indiaAdvantages": [
+      {
+        "title": "One reliable team for web + ops",
+        "body": "No juggling three different freelancers for your website, IndiaMART catalog, email DNS, and marketplaces."
+      },
+      {
+        "title": "Clean documentation & zero lock-in",
+        "body": "Every account is created under your company email with clear handover notes."
+      },
+      {
+        "title": "Flexible scope",
+        "body": "Book a one-time setup or keep our team on hand for monthly catalog and operations updates."
+      }
+    ],
+    "relatedWork": [
+      {
+        "slug": "/work/indian-vibratory-system",
+        "title": "Indian Vibratory System (IVS)",
+        "summary": "Structured B2B product catalog and enquiry workflow built for industrial buyers nationwide.",
+        "liveUrl": "https://indianvibratorysystem.com/",
+        "type": "client"
+      },
+      {
+        "slug": "/work/craftora",
+        "title": "Craftora",
+        "summary": "Clean multi-category product organisation and seamless customer enquiry handling.",
+        "liveUrl": "https://gowithcraftora.com/",
+        "type": "client"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you optimise our existing IndiaMART or Justdial listing?",
+        "a": "Yes. We audit your current product titles, descriptions, photos, and categories, then rewrite and organise them so relevant buyers find you and send better-qualified enquiries."
+      },
+      {
+        "q": "Do you handle Amazon India, Flipkart, and Meesho product uploads?",
+        "a": "Yes. We assist with seller onboarding, bulk product catalog uploads, clean titles and bullet points, image sizing, and listing fixes."
+      },
+      {
+        "q": "Can you set up professional @company.com email without breaking our existing mail?",
+        "a": "Yes. We configure Google Workspace, Zoho Mail, or Titan Email along with proper MX, SPF, DKIM, and DMARC DNS records cleanly."
+      },
+      {
+        "q": "Can we hire Makvion only for digital operations without building a new website?",
+        "a": "Yes. Every service—from Google Business Profile and IndiaMART to marketplace catalogs and WhatsApp automation—can be booked standalone."
+      }
+    ]
+  }
 ];
 
 export type IndustryLanding = {
@@ -832,12 +1616,12 @@ export const faqCategories: FaqCategory[] = [
     intro: "What Makvion builds and how we tailor websites for Indian businesses.",
     items: [
       {
-        q: "What types of websites and apps does Makvion Technologies build?",
-        a: "We design and build custom business websites, D2C e-commerce stores (with Razorpay UPI/COD or WhatsApp ordering), custom web applications and SaaS MVPs, Android apps, conversion-focused landing pages, and website redesigns with technical SEO.",
+        q: "What types of websites, apps, and digital services does Makvion offer?",
+        a: "We handle custom business websites, WordPress & WooCommerce, Shopify, Dukaan, Wix & Webflow stores, custom D2C e-commerce, web & Android apps, website redesigns, complete SEO & GEO, Google Business Profile, Instagram/Facebook/WhatsApp automation, social media management, and IndiaMART/marketplace digital operations.",
       },
       {
-        q: "Do you use WordPress templates or custom design?",
-        a: "We design custom layouts around your business, brand, and customers—not bloated recycled templates. Most of our websites are built on fast modern stacks (Next.js, React, TypeScript, Tailwind CSS, Cloudflare, or Vercel) so they load quickly on Indian mobile networks and stay low-maintenance.",
+        q: "Do you build on WordPress, Shopify, and Dukaan as well as custom code?",
+        a: "Yes. We work across WordPress/WooCommerce, Shopify, Dukaan, Wix, Webflow, and Squarespace when a hosted or CMS platform fits your workflow—and custom Next.js/React when you want maximum speed, bespoke features, or zero recurring platform fees.",
       },
       {
         q: "Can you redesign our existing website without losing Google rankings?",
@@ -911,6 +1695,25 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "What are your working hours and how can we contact you?",
         a: "We are available Monday to Saturday, 10:00 AM – 7:00 PM IST. Reach us via our Contact page, email contact@makvion.com, or call/WhatsApp +91 74992 83045.",
+      },
+    ],
+  },
+  {
+    id: "automation-gbp-ops",
+    title: "Platforms, automation & digital ops",
+    intro: "Answers on Google Business Profile, Instagram/WhatsApp automation, and non-coding digital services.",
+    items: [
+      {
+        q: "Can Makvion set up Instagram Comment-to-DM and WhatsApp automation?",
+        a: "Yes. We build official Meta-compliant Instagram Comment-to-DM and Story-reply automations, Facebook Messenger flows, and WhatsApp Business / API auto-replies that send links, catalogues, or capture leads directly into Google Sheets.",
+      },
+      {
+        q: "Do you offer Google Business Profile (Google Maps) setup and Local SEO?",
+        a: "Yes. We handle full profile setup, category and service optimisation, photo and Q&A updates, real-customer review link workflows, and consistent local citations across Indian directories.",
+      },
+      {
+        q: "Can we hire Makvion for non-coding work like IndiaMART, Amazon/Flipkart catalogs, or business email?",
+        a: "Yes. Our digital operations team handles IndiaMART and Justdial optimisation, Amazon India / Flipkart / Meesho catalog uploads, Google Workspace / Zoho / Titan business email with DNS records, and social media handle management—even as standalone services.",
       },
     ],
   },

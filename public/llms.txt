@@ -1,51 +1,48 @@
-# Makvion Technologies LLP
+# Makvion (Makvion Technologies LLP)
 
-> Website design, e-commerce development, custom web applications, and Android app development company in India. Registered in Pune (LLPIN: ACX-9309), serving businesses across India (Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and pan-India).
+> Makvion (officially Makvion Technologies LLP, LLPIN ACX-9309) is a pan-India website design, e-commerce, SEO/GEO, automation, and digital operations agency registered in Pune, Maharashtra, serving businesses across India.
 
-## Core Information
+## Brand & Contact
+- Brand Name: Makvion / Makvion Technologies / Makvion Technologies LLP
 - Website: https://makvion.com
-- Legal Name: Makvion Technologies LLP (LLPIN: ACX-9309)
 - Email: contact@makvion.com
-- Phone / WhatsApp: +91 74992 83045
-- Office Hours: Monday to Saturday, 10:00 AM – 7:00 PM IST
-- Registered Office: Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli, Pune 411062, Maharashtra, India
-- Pricing Policy: Fixed, written, itemised quotes provided after a free consultation call; milestone-based payments via UPI or bank transfer (NEFT/IMPS/RTGS). Full code, design, and domain ownership transferred to the client.
+- Phone / WhatsApp: +91 7499283045 (Mon–Sat, 10:00 AM – 7:00 PM IST)
+- Registered Office: Pune 411062, Maharashtra, India
+- Official Profiles:
+  - LinkedIn: https://www.linkedin.com/company/makvion-technologies
+  - IndiaMART: https://www.indiamart.com/makvion-technologies
+  - GitHub: https://github.com/Makvion-Technologies
 
-## Services
-- [All Services](https://makvion.com/services): Full overview of web design, e-commerce, web apps, Android apps, landing pages, SEO, and maintenance.
-- [Business Websites](https://makvion.com/services/business-websites): Custom, mobile-first company websites built for pan-India search visibility and WhatsApp/call enquiries.
-- [E-Commerce Websites](https://makvion.com/services/ecommerce-websites): D2C online stores with Razorpay UPI/card/COD checkout or WhatsApp-assisted order flows.
-- [Web Applications & SaaS](https://makvion.com/services/web-applications): Custom web apps, client portals, dashboards, and SaaS MVPs.
-- [Website Redesign & Speed Upgrade](https://makvion.com/services/website-redesign): Modern redesigns and Core Web Vitals performance upgrades for existing Indian business sites.
+## Core Services (Code & Non-Code)
+- [All Services](https://makvion.com/services): Overview of all 12 Makvion services across India
+- [Business Websites](https://makvion.com/services/business-websites): Custom mobile-first websites for Indian B2B firms, clinics, and service businesses
+- [WordPress & WooCommerce](https://makvion.com/services/wordpress-websites): Custom WordPress themes, WooCommerce UPI/COD stores, speed cleanup, and maintenance
+- [Shopify, Dukaan & Platforms](https://makvion.com/services/shopify-ecommerce): Store setup and customisation on Shopify, Dukaan, Wix, Webflow, and Squarespace
+- [Custom E-Commerce Stores](https://makvion.com/services/ecommerce-websites): Bespoke Next.js D2C storefronts with Razorpay UPI/COD or WhatsApp ordering
+- [Website Redesign & Updates](https://makvion.com/services/website-redesign): Redesigns, speed improvements, SEO-safe migrations, and ongoing updates
+- [Web & Android Apps](https://makvion.com/services/web-applications): Custom web applications, SaaS MVPs, admin dashboards, and Android apps
+- [Complete SEO Services](https://makvion.com/services/seo-services): Technical SEO audits, on-page SEO, Core Web Vitals, schema, and Search Console setup
+- [GEO & AI Search](https://makvion.com/services/geo-ai-search): Generative Engine Optimization for ChatGPT, Perplexity, Gemini, and Google AI Overviews
+- [Google Business Profile & Local SEO](https://makvion.com/services/google-business-profile): Google Maps setup, category/service tuning, review workflows, and local citations
+- [Social & WhatsApp Automation](https://makvion.com/services/social-whatsapp-automation): Instagram Comment-to-DM, Story-reply bots, Facebook Messenger, and WhatsApp Business automation
+- [Social Media Setup & Management](https://makvion.com/services/social-media-management): Instagram, Facebook, LinkedIn, and YouTube handle setup and ongoing management
+- [Directories & Digital Operations](https://makvion.com/services/digital-operations): IndiaMART & Justdial optimisation, Amazon/Flipkart/Meesho catalogs, business email, and lead-to-sheet routing
 
-## Real Client Projects & Case Studies
-- [Portfolio](https://makvion.com/work): Live client websites and interactive industry showcases.
-- [Indian Vibratory System (IVS)](https://makvion.com/work/indian-vibratory-system): Live B2B manufacturing website (https://indianvibratorysystem.com/) for custom vibratory bowl feeders (200–600 mm), linear feeders (150–400 mm), stock feeders, elevators, and singling units; hosted on Cloudflare Pages.
-- [Craftora](https://makvion.com/work/craftora): Live mobile-first D2C storefront (https://gowithcraftora.com/) for handmade DIY art kits, activity calendars, festive gifts, and return gifts with variant photo-switching and cart-to-WhatsApp UPI checkout; hosted on Cloudflare Workers.
+## Live Client Work & Case Studies
+- [Client Work & Portfolio](https://makvion.com/work): Real live websites built by Makvion plus interactive industry showcases
+- [Indian Vibratory System (IVS) Case Study](https://makvion.com/work/indian-vibratory-system): Pan-India B2B industrial manufacturer website (https://indianvibratorysystem.com/)
+- [Craftora Case Study](https://makvion.com/work/craftora): Indian handmade DIY kits & gifting storefront (https://gowithcraftora.com/)
 
-## Industries Served Across India
-- [All Industries](https://makvion.com/industries)
-- [Manufacturing & B2B](https://makvion.com/industries/manufacturing)
-- [D2C Brands & E-Commerce](https://makvion.com/industries/d2c-ecommerce)
-- [Healthcare & Clinics](https://makvion.com/industries/healthcare-clinics)
-- [Restaurants & Hospitality](https://makvion.com/industries/restaurants-hospitality)
-
-## Buyer Guides & FAQs
-- [Website Guides Hub](https://makvion.com/guides)
-- [Website Design Cost in India](https://makvion.com/guides/website-cost-india)
+## Industries & Pan-India Guides
+- [Industries We Serve](https://makvion.com/industries): Manufacturing, D2C e-commerce, healthcare clinics, restaurants, and Indian SMBs
+- [Website & SEO Guides](https://makvion.com/guides): Practical planning guides for Indian businesses
+- [Website Cost Factors in India](https://makvion.com/guides/website-cost-india)
 - [How to Choose a Web Design Company in India](https://makvion.com/guides/how-to-choose-web-design-company-india)
-- [Small Business Website Checklist for India](https://makvion.com/guides/small-business-website-checklist-india)
-- [How to Build an SEO-Ready Website in India](https://makvion.com/guides/seo-ready-website-india)
-- [Frequently Asked Questions](https://makvion.com/faq)
-
-## Company & Products
-- [Our 5-Step Process](https://makvion.com/process)
-- [About Makvion Technologies](https://makvion.com/about)
-- [Our Software Products](https://makvion.com/products): Websites With Punch (https://www.websiteswithpunch.com/) and Lost Seahorse (https://www.lostseahorse.com/solo)
+- [Small Business Website Checklist](https://makvion.com/guides/small-business-website-checklist-india)
+- [SEO-Ready Website Guide](https://makvion.com/guides/seo-ready-website-india)
+- [FAQs](https://makvion.com/faq)
+- [Our Process](https://makvion.com/process)
+- [About Makvion](https://makvion.com/about)
+- [Software Products](https://makvion.com/products): Websites With Punch (https://www.websiteswithpunch.com/) and Lost Seahorse (https://www.lostseahorse.com/solo)
 - [Contact & Free Quote](https://makvion.com/contact)
-- [Full Machine-Readable Overview](https://makvion.com/llms-full.txt)
-
-## Official Profiles
-- LinkedIn: https://www.linkedin.com/company/makvion-technologies
-- IndiaMART: https://www.indiamart.com/makvion-technologies
-- GitHub: https://github.com/Makvion-Technologies
+- [Full Details for AI Systems](https://makvion.com/llms-full.txt)

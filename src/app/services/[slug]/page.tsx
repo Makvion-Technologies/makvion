@@ -32,7 +32,7 @@ export default async function ServiceLandingPage({ params }: { params: Promise<{
   const svc = serviceLandings.find((s) => s.slug === slug);
   if (!svc) notFound();
 
-  const otherServices = serviceLandings.filter((s) => s.slug !== svc.slug);
+  const otherServices = serviceLandings.filter((s) => s.slug !== svc.slug).slice(0, 6);
 
   return (
     <>
@@ -177,6 +177,9 @@ export default async function ServiceLandingPage({ params }: { params: Promise<{
                 {o.navLabel}
               </Link>
             ))}
+            <Link href="/services" className="text-sm font-semibold text-brand-700 underline underline-offset-4">
+              All 12 services →
+            </Link>
           </div>
         </Container>
       </section>

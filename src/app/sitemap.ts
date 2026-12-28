@@ -1,13 +1,21 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 
-const routes: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }[] = [
-  { path: "", priority: 1.0, changeFrequency: "weekly" },
+const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
+  { path: "/", priority: 1, changeFrequency: "weekly" },
   { path: "/services", priority: 0.9, changeFrequency: "monthly" },
   { path: "/services/business-websites", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/wordpress-websites", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/shopify-ecommerce", priority: 0.9, changeFrequency: "monthly" },
   { path: "/services/ecommerce-websites", priority: 0.9, changeFrequency: "monthly" },
   { path: "/services/web-applications", priority: 0.85, changeFrequency: "monthly" },
   { path: "/services/website-redesign", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/services/seo-services", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/geo-ai-search", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/services/google-business-profile", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/social-whatsapp-automation", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/social-media-management", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/services/digital-operations", priority: 0.85, changeFrequency: "monthly" },
   { path: "/work", priority: 0.9, changeFrequency: "monthly" },
   { path: "/work/indian-vibratory-system", priority: 0.85, changeFrequency: "monthly" },
   { path: "/work/craftora", priority: 0.85, changeFrequency: "monthly" },

@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
+import { GuidedChatWidget } from "@/components/GuidedChatWidget";
 import { RevealObserver } from "@/components/RevealObserver";
 import { MobileQuotePill } from "@/components/home/MobileQuotePill";
 import { MakvionChrome } from "@/components/MakvionChrome";
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false },
   openGraph: {
     type: "website",
-    siteName: site.name,
+    siteName: site.shortName,
     url: site.url,
     title: "Website Design & Web Development Company in India | Makvion",
     description: site.description,
@@ -55,6 +56,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <MakvionChrome>
           <Footer />
           <WhatsAppFloat />
+          <GuidedChatWidget />
           <MobileQuotePill />
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd).replace(/</g, "\\u003c") }} />
         </MakvionChrome>

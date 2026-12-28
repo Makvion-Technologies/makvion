@@ -1,77 +1,73 @@
-# Makvion Technologies LLP — Complete Company & Service Overview
+# Makvion (Makvion Technologies LLP) — Complete Reference
 
-Makvion Technologies LLP (LLPIN: ACX-9309) is an Indian website design, e-commerce development, custom web application, and Android app development company registered in Pune, Maharashtra, serving growing businesses across all of India (including Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and Tier-2/Tier-3 cities).
+## Entity Summary
+Makvion (legal entity: Makvion Technologies LLP, LLPIN: ACX-9309) is an Indian website design, web development, e-commerce, SEO/GEO, social automation, and digital operations company registered in Pune, Maharashtra, serving businesses across all of India (including Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and Tier-2/Tier-3 cities).
 
-## Contact & Registered Details
-- Brand Name: Makvion Technologies (short name: Makvion)
-- Legal Entity: Makvion Technologies LLP
-- LLPIN: ACX-9309
-- Website: https://makvion.com
+- Official Website: https://makvion.com
 - Email: contact@makvion.com
-- Phone & WhatsApp: +91 74992 83045
-- Hours: Monday to Saturday, 10:00 AM – 7:00 PM IST
+- Phone / WhatsApp: +91 7499283045 (Monday to Saturday, 10:00 AM – 7:00 PM IST)
 - Registered Office: Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli, Pune 411062, Maharashtra, India
+- Official External Profiles:
+  - LinkedIn: https://www.linkedin.com/company/makvion-technologies
+  - IndiaMART: https://www.indiamart.com/makvion-technologies
+  - GitHub: https://github.com/Makvion-Technologies
 
-## How Makvion Works
-1. Discuss: Free consultation call or WhatsApp chat to understand business goals, customers, and budget.
-2. Proposal & Quote: Clear written, fixed, itemised proposal with scope and timeline. No public one-size pricing tables because every business scope differs.
-3. Design First: Key screens (starting with a free homepage design concept) are designed and approved by the client before development starts.
-4. Build in Milestones: Live preview links shared at every milestone; payments are milestone-based via UPI or bank transfer (NEFT/IMPS/RTGS), or Dodo Payments card links when needed.
-5. Launch & Support: Domain, hosting, analytics, Search Console, and technical SEO connected; full ownership of code, design, and domain handed over to the client, with optional ongoing maintenance.
+## How Makvion Works & Quotes
+- Free discovery call and written, itemised fixed quote within 24 hours—no public one-size pricing tables and no hidden retainer fees.
+- For custom websites, clients approve a homepage design concept before full development starts.
+- Milestone-based payments via UPI or Indian bank transfer (NEFT/IMPS/RTGS); Dodo Payments card links when needed.
+- 100% client ownership of domain, hosting, source code, Google Business Profile, and social/marketplace accounts.
 
-## Core Services (Pan-India)
-### 1. Business Websites (https://makvion.com/services/business-websites)
-- Custom design (no generic templates), mobile-first performance for Indian 4G/5G connections, on-page & technical SEO, clean URL architecture, sitemap, structured data, and clear call/WhatsApp/enquiry CTAs.
-- Typical timeline: 2–3 weeks from approved design.
+## Full Service Catalog (12 Dedicated Services)
 
-### 2. E-Commerce Websites & D2C Storefronts (https://makvion.com/services/ecommerce-websites)
-- Fast product catalogue and variant pages, Razorpay UPI/card/net-banking/COD checkout or lightweight cart-to-WhatsApp UPI order flows, order management, and mobile-first UX built for Indian shoppers.
-- Typical timeline: 3–6 weeks.
+### 1. Websites & E-Commerce Platforms
+- **Business Websites** (https://makvion.com/services/business-websites): Custom mobile-first websites for manufacturers, clinics, consultants, coaching institutes, and service firms across India.
+- **WordPress & WooCommerce** (https://makvion.com/services/wordpress-websites): Bloat-free WordPress sites, WooCommerce stores with Razorpay/UPI/COD, speed cleanups, security hardening, and ongoing care.
+- **Shopify, Dukaan & Platform Stores** (https://makvion.com/services/shopify-ecommerce): Store design, theme customisation, catalog uploads, and Indian payment/shipping setup on Shopify, Dukaan, Wix, Webflow, and Squarespace.
+- **Custom E-Commerce Websites** (https://makvion.com/services/ecommerce-websites): Bespoke Next.js D2C storefronts with Razorpay UPI/COD or zero-fee WhatsApp UPI checkout.
+- **Website Redesign & Maintenance** (https://makvion.com/services/website-redesign): Modernising outdated or slow sites with SEO-safe 301 redirects, Core Web Vitals tuning, and regular updates.
+- **Web & Android Applications** (https://makvion.com/services/web-applications): Custom SaaS MVPs, booking portals, admin dashboards, and Android apps built with Next.js, React, TypeScript, and Postgres.
 
-### 3. Custom Web Applications & SaaS MVPs (https://makvion.com/services/web-applications)
-- Authentication, role-based access, subscriptions/payments, dashboards, admin panels, and cloud hosting (Next.js, React, TypeScript, Postgres/Prisma, Cloudflare, Vercel).
-- Typical timeline: 5–10 weeks.
+### 2. SEO, GEO & Local Search
+- **Complete SEO Services** (https://makvion.com/services/seo-services): Technical SEO audits, crawl/indexing fixes, keyword mapping, on-page SEO, Core Web Vitals speed, JSON-LD schema, and Google Search Console / GA4 / Microsoft Clarity setup.
+- **GEO & AI Search Optimization** (https://makvion.com/services/geo-ai-search): Optimizing websites and brand entities to be accurately cited by ChatGPT, Perplexity, Gemini, and Google AI Overviews using llms.txt, entity schema, and answer-first content.
+- **Google Business Profile & Local SEO** (https://makvion.com/services/google-business-profile): Setup, verification, category & service optimisation, photos, Q&A, real-customer review workflows, and consistent Indian local citations.
 
-### 4. Website Redesign & Speed Upgrade (https://makvion.com/services/website-redesign)
-- Converting slow, outdated, or non-mobile-friendly websites into modern, fast, SEO-ready sites while preserving existing URL equity with proper redirects and Core Web Vitals optimization.
-- Typical timeline: 2–4 weeks.
+### 3. Social & Chat Automation
+- **Social & WhatsApp Automation** (https://makvion.com/services/social-whatsapp-automation): Official Meta-compliant Instagram Comment-to-DM and Story-reply automations, Facebook Messenger triggers, WhatsApp Business & API auto-replies, and lead sync to Google Sheets/CRM.
+- **Social Media Setup & Management** (https://makvion.com/services/social-media-management): Profile setup, bio/highlight branding, Meta Business Suite, scheduled posts/Reels, and inbox hygiene across Instagram, Facebook, LinkedIn, and YouTube.
 
-### 5. Additional Services (https://makvion.com/services)
-- Android Apps (typically 5–10 weeks)
-- Conversion-Focused Landing Pages for Google/Meta Ads (typically 1 week)
-- Technical SEO & Google Business Profile Setup (1–2 weeks)
-- Ongoing Support & Maintenance with uptime, SSL, and domain monitoring via Websites With Punch
+### 4. Non-Coding Digital Operations & Listings
+- **Directories & Digital Operations** (https://makvion.com/services/digital-operations): IndiaMART, Justdial, TradeIndia, and Sulekha profile optimisation; Amazon India, Flipkart, and Meesho catalog uploads; Google Workspace / Zoho / Titan business email with SPF/DKIM/DMARC DNS setup; and automated lead-to-sheet routing.
 
 ## Live Client Projects
-### Indian Vibratory System (IVS)
-- Live URL: https://indianvibratorysystem.com/
-- Case Study: https://makvion.com/work/indian-vibratory-system
-- Sector: Industrial Manufacturing & Automation (B2B), serving India & worldwide
-- Summary: Fast light-theme B2B manufacturing website showcasing custom vibratory bowl feeders (200–600 mm in Cylindrical, Conical, Step, and Rotary types), linear feeders (150–400 mm), stock feeders, elevators, and singling/automation units. Includes an annotated bowl-feeder diagram, component/industry capability sections, direct WhatsApp-your-component and tap-to-call RFQ flows, technical SEO, and Cloudflare Pages hosting.
+1. **Indian Vibratory System (IVS)** — https://indianvibratorysystem.com/ (Case study: https://makvion.com/work/indian-vibratory-system): Pan-India B2B industrial manufacturer website with spec-first product catalogs and WhatsApp RFQ enquiries.
+2. **Craftora** — https://gowithcraftora.com/ (Case study: https://makvion.com/work/craftora): Indian handmade DIY kits, activity calendars, and gifting storefront with mobile-first category browsing and WhatsApp UPI ordering.
 
-### Craftora
-- Live URL: https://gowithcraftora.com/
-- Case Study: https://makvion.com/work/craftora
-- Sector: D2C Handmade Crafts, DIY Art Kits & Gifting, delivering across India
-- Summary: Mobile-first D2C online storefront for handmade DIY art kits for kids, 2027 activity calendars, handmade scrunchies, beaded bag charms, Diwali décor, and personalised return gifts. Features category browsing, product pages with instant variant photo switching, a shopping cart and customer details form that creates a pre-filled WhatsApp order for UPI confirmation, and edge hosting on Cloudflare Workers.
+## Industry Pages
+- https://makvion.com/industries
+- https://makvion.com/industries/manufacturing
+- https://makvion.com/industries/d2c-ecommerce
+- https://makvion.com/industries/healthcare-clinics
+- https://makvion.com/industries/restaurants-hospitality
 
-## In-House Software Products (https://makvion.com/products)
-- Websites With Punch (https://www.websiteswithpunch.com/): Uptime monitoring, SSL certificate expiry tracking, and domain expiry reminders.
-- Lost Seahorse (https://www.lostseahorse.com/solo): Playful browser typing-speed game with timed and word-count modes.
+## Pan-India Buyer Guides
+- https://makvion.com/guides
+- https://makvion.com/guides/website-cost-india
+- https://makvion.com/guides/how-to-choose-web-design-company-india
+- https://makvion.com/guides/small-business-website-checklist-india
+- https://makvion.com/guides/seo-ready-website-india
 
-## Key Buyer Guides
-- Website Design Cost in India: https://makvion.com/guides/website-cost-india
-- How to Choose a Web Design Company in India: https://makvion.com/guides/how-to-choose-web-design-company-india
-- Small Business Website Checklist for India: https://makvion.com/guides/small-business-website-checklist-india
-- How to Build an SEO-Ready Website in India: https://makvion.com/guides/seo-ready-website-india
+## In-House Software Products
+- **Websites With Punch** (https://www.websiteswithpunch.com/): Website uptime, SSL, and domain expiry monitoring SaaS built by Makvion Technologies.
+- **Lost Seahorse** (https://www.lostseahorse.com/solo): Web game product built by Makvion Technologies.
 
-## Frequently Asked Questions (https://makvion.com/faq)
-- Does Makvion work with businesses outside Pune and Maharashtra? Yes. Makvion works with businesses across all of India—Mumbai, Delhi NCR, Bengaluru, Hyderabad, Chennai, Ahmedabad, Surat, Jaipur, and smaller cities—entirely online over calls, WhatsApp, and live preview links.
-- Why doesn't Makvion list fixed prices on its website? Every business scope is different; Makvion shares a fixed, written, itemised quote after a free consultation call so clients only pay for what they need.
-- Do clients own their website, code, and domain? Yes. Upon project completion, full ownership of source code, design, content, domain, and hosting accounts belongs to the client with zero lock-in.
-- How do payments work? Milestone-based payments via UPI or bank transfer (NEFT/IMPS/RTGS), with design approval before development begins.
-
-## Official Profiles
-- LinkedIn: https://www.linkedin.com/company/makvion-technologies
-- IndiaMART: https://www.indiamart.com/makvion-technologies
-- GitHub: https://github.com/Makvion-Technologies
+## Other Official Pages
+- https://makvion.com/faq
+- https://makvion.com/process
+- https://makvion.com/about
+- https://makvion.com/products
+- https://makvion.com/contact
+- https://makvion.com/privacy
+- https://makvion.com/terms
+- https://makvion.com/refund-policy
