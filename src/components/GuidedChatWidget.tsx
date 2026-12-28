@@ -10,7 +10,9 @@ import {
   Globe,
   RotateCcw,
   Search,
+  RefreshCw,
   Share2,
+  ShoppingBag,
   Store,
   X,
 } from "lucide-react";
@@ -37,6 +39,8 @@ const TOPIC_ICONS: Record<string, typeof Globe> = {
   "seo-geo": Search,
   automation: Share2,
   "digital-ops": Store,
+  stores: ShoppingBag,
+  "redesign-start": RefreshCw,
   pricing: Clock3,
   "work-contact": Briefcase,
 };
@@ -236,7 +240,7 @@ export function GuidedChatWidget() {
               </span>
               <div className="min-w-0">
                 <p className="font-display text-[1.02rem] font-extrabold leading-tight tracking-tight">Makvion Assistant</p>
-                <p className="mt-0.5 text-xs leading-snug text-gold-200">Instant answers · no typing needed</p>
+                <p className="mt-0.5 whitespace-nowrap text-xs leading-snug text-gold-200">Instant answers</p>
               </div>
             </div>
             <div className="flex shrink-0 items-center gap-1.5">
@@ -266,7 +270,7 @@ export function GuidedChatWidget() {
               <div className="mk-chat-in rounded-2xl border border-gold-200 bg-gold-50 px-4 py-3.5">
                 <p className="text-[0.68rem] font-bold uppercase tracking-[0.16em] text-brand-700">Welcome to Makvion</p>
                 <p className="mt-1.5 text-sm leading-relaxed text-ink">
-                  Hi! Pick a topic below and I&apos;ll show you the right page, timeline, or way to reach us — no typing needed.
+                  Hi! Pick a topic below and I&apos;ll show you the right page, timeline, or way to reach us.
                 </p>
               </div>
             )}

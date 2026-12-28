@@ -25,12 +25,14 @@ const BACK_AND_QUOTE: ChatOption[] = [
 export const CHAT_NODES: Record<string, ChatNode> = {
   root: {
     id: "root",
-    text: "Hi! Welcome to Makvion. Pick a topic below to get quick answers — no typing needed.",
+    text: "Hi! Welcome to Makvion. Pick a topic below to get quick answers.",
     options: [
       { label: "Websites & Platforms", nextId: "websites" },
       { label: "SEO, GEO & Google Business", nextId: "seo-geo" },
       { label: "Social & WhatsApp Automation", nextId: "automation" },
       { label: "Directories & Marketplace Ops", nextId: "digital-ops" },
+      { label: "Online Stores (Shopify & Dukaan)", nextId: "stores" },
+      { label: "Website Redesign & Updates", nextId: "redesign-start" },
       { label: "Pricing, Timelines & Process", nextId: "pricing" },
       { label: "See Our Work / Talk to Us", nextId: "work-contact" },
     ],
@@ -424,5 +426,95 @@ export const CHAT_NODES: Record<string, ChatNode> = {
     options: [
       { label: "Back to main menu", nextId: "root" },
     ],
+  },
+
+  /* ---------- Online Stores ---------- */
+  stores: {
+    id: "stores",
+    text: "We set up and improve online stores on Shopify, Dukaan, and WooCommerce — including catalog upload, Indian payments, and shipping. What do you need?",
+    options: [
+      { label: "Shopify & Dukaan Store Setup", nextId: "stores-platforms" },
+      { label: "WooCommerce Stores", nextId: "web-wordpress" },
+      { label: "Catalog, Payments & Shipping", nextId: "stores-catalog" },
+      { label: "Back to main menu", nextId: "root" },
+    ],
+  },
+  "stores-platforms": {
+    id: "stores-platforms",
+    text: "We design, customise, and launch Shopify and Dukaan stores so they look sharp and are ready to sell across India.",
+    bullets: [
+      "Theme customisation matched to your brand",
+      "Product collections, variants, and photo cleanup",
+      "Razorpay / UPI / COD checkout and shipping setup",
+    ],
+    links: [
+      { label: "Shopify, Dukaan & Platform Stores", href: "/services/shopify-ecommerce" },
+      { label: "Get a free quote", href: "/contact" },
+    ],
+    options: BACK_AND_QUOTE,
+  },
+  "stores-catalog": {
+    id: "stores-catalog",
+    text: "Already have a store but the catalog, checkout, or shipping feels messy? We organise products, connect Indian payments, and clean up the buying flow.",
+    bullets: [
+      "Product titles, variants, and collection structure",
+      "UPI, cards, COD, and GST invoice setup",
+      "Shiprocket or similar shipping rules",
+    ],
+    links: [
+      { label: "Shopify, Dukaan & Platform Stores", href: "/services/shopify-ecommerce" },
+      { label: "Get a free quote", href: "/contact" },
+    ],
+    options: BACK_AND_QUOTE,
+  },
+
+  /* ---------- Website Redesign starting topic ---------- */
+  "redesign-start": {
+    id: "redesign-start",
+    text: "If your current website looks outdated, loads slowly, or needs new pages and ongoing updates, we can revamp it without losing your Google URLs. What should we look at?",
+    options: [
+      { label: "Full Website Redesign", nextId: "web-redesign" },
+      { label: "New Pages, Features & Updates", nextId: "redesign-updates" },
+      { label: "Speed & SEO Cleanup", nextId: "redesign-speed" },
+      { label: "Ongoing Maintenance", nextId: "redesign-care" },
+      { label: "Back to main menu", nextId: "root" },
+    ],
+  },
+  "redesign-updates": {
+    id: "redesign-updates",
+    text: "We add new pages, sections, forms, and features to your existing website, and keep content, photos, and offers up to date.",
+    bullets: [
+      "New service, product, or landing pages",
+      "Forms, WhatsApp buttons, and content updates",
+      "Careful changes that keep existing URLs working",
+    ],
+    links: [
+      { label: "Website Redesign & Maintenance", href: "/services/website-redesign" },
+      { label: "Get a free quote", href: "/contact" },
+    ],
+    options: BACK_AND_QUOTE,
+  },
+  "redesign-speed": {
+    id: "redesign-speed",
+    text: "We speed up slow websites and clean up technical SEO so pages load faster on Indian mobile networks and stay easy for Google to understand.",
+    bullets: [
+      "Core Web Vitals and image optimisation",
+      "Titles, headings, sitemap, and indexing fixes",
+      "Mobile layout fixes without a full rebuild when possible",
+    ],
+    links: [
+      { label: "Website Redesign & Maintenance", href: "/services/website-redesign" },
+      { label: "Get a free quote", href: "/contact" },
+    ],
+    options: BACK_AND_QUOTE,
+  },
+  "redesign-care": {
+    id: "redesign-care",
+    text: "After launch, we can keep your website updated, backed up, and monitored — including small design changes, plugin or content updates, and ongoing care.",
+    links: [
+      { label: "Website Redesign & Maintenance", href: "/services/website-redesign" },
+      { label: "Get a free quote", href: "/contact" },
+    ],
+    options: BACK_AND_QUOTE,
   },
 };
