@@ -18,6 +18,8 @@ Makvion (legal entity: Makvion Technologies LLP, LLPIN: ACX-9309) is an Indian w
 - Milestone-based payments via UPI or Indian bank transfer (NEFT/IMPS/RTGS); Dodo Payments card links when needed.
 - 100% client ownership of domain, hosting, source code, Google Business Profile, and social/marketplace accounts.
 
+- [All Services](https://makvion.com/services): Overview of all 12 Makvion services across India
+
 ## Full Service Catalog (12 Dedicated Services)
 
 ### 1. Websites & E-Commerce Platforms
@@ -39,6 +41,8 @@ Makvion (legal entity: Makvion Technologies LLP, LLPIN: ACX-9309) is an Indian w
 
 ### 4. Non-Coding Digital Operations & Listings
 - **Directories & Digital Operations** (https://makvion.com/services/digital-operations): IndiaMART, Justdial, TradeIndia, and Sulekha profile optimisation; Amazon India, Flipkart, and Meesho catalog uploads; Google Workspace / Zoho / Titan business email with SPF/DKIM/DMARC DNS setup; and automated lead-to-sheet routing.
+
+- [Client Work & Portfolio](https://makvion.com/work): Real live websites built by Makvion plus interactive industry showcases
 
 ## Live Client Projects
 1. **Indian Vibratory System (IVS)** — https://indianvibratorysystem.com/ (Case study: https://makvion.com/work/indian-vibratory-system): Pan-India B2B industrial manufacturer website with spec-first product catalogs and WhatsApp RFQ enquiries.

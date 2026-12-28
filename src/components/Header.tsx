@@ -139,8 +139,14 @@ export function Header() {
                 </Link>
 
                 {/* Hover bridge + 3-column Services dropdown */}
-                {servicesOpen && (
-                  <div className="absolute left-1/2 top-full z-50 w-[min(820px,calc(100vw-2rem))] -translate-x-1/2 pt-3">
+                {(
+                  <div
+                    aria-hidden={!servicesOpen}
+                    inert={!servicesOpen}
+                    className={"absolute left-1/2 top-full z-50 w-[min(820px,calc(100vw-2rem))] -translate-x-1/2 pt-3 transition-opacity duration-150 " + (
+                      servicesOpen ? "visible opacity-100" : "invisible pointer-events-none opacity-0"
+                    )}
+                  >
                     <div className="overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_60px_-20px_rgba(15,41,37,.28)]">
                       <div className="grid gap-6 p-6 md:grid-cols-3">
                         {SERVICE_MENU_GROUPS.map((group) => (

@@ -52,7 +52,7 @@ export default function AboutPage() {
       <WhyUs statement={false} />
       <section className="bg-cream">
         <Container className="grid gap-10 py-20 sm:grid-cols-3 sm:py-24">
-          <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Registered office</p><address className="mt-3 not-italic text-lg leading-relaxed">{site.address}</address></div>
+          <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Registered office</p><address className="mt-3 not-italic text-lg leading-relaxed">{site.address}</address><p className="mt-2 text-sm text-muted">Makvion Technologies LLP · LLPIN {site.llpin}</p></div>
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Hours</p><p className="mt-3 text-lg">{hours.label}</p><p className="mt-1 text-muted">{hours.global}</p><p className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-brand-700"><a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a><a href={site.indiamart} target="_blank" rel="noopener noreferrer" className="hover:underline">IndiaMART</a><a href={site.github} target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a></p></div>
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Email</p><a href={`mailto:${site.email}`} className="font-display mt-3 block text-2xl font-extrabold text-brand-700 hover:underline">{site.email}</a></div>
         </Container>

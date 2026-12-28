@@ -10,7 +10,7 @@ function SiteMock() {
   return (
     <div className="mx-auto w-[15rem] rounded-[2rem] border-[7px] border-brand-950 bg-white shadow-[0_30px_60px_-20px_rgba(0,0,0,.35)]">
       <div className="rounded-t-[1.5rem] bg-brand-500 px-4 pb-6 pt-5 text-white">
-        <p className="text-[0.6rem] font-bold uppercase tracking-widest text-gold-200">Sharma Dental · Pune</p>
+        <p className="text-[0.6rem] font-bold uppercase tracking-widest text-gold-50">Sharma Dental · Pune</p>
         <p className="font-display mt-2 text-lg font-extrabold leading-tight">Gentle dental care, close to home.</p>
       </div>
       <div className="space-y-2 p-4">
@@ -124,7 +124,7 @@ export function ServicesDetail() {
         );
         const indiaCard = (
           <div className={`rounded-[1.75rem] p-6 ${dark ? "bg-gold-300 text-brand-950" : "bg-brand-500 text-white"}`}>
-            <p className={`text-[0.7rem] font-bold uppercase tracking-[0.18em] ${dark ? "text-brand-800" : "text-gold-200"}`}>Built for India</p>
+            <p className={`text-[0.7rem] font-bold uppercase tracking-[0.18em] ${dark ? "text-brand-800" : "text-gold-50"}`}>Built for India</p>
             <ul className="mt-4 space-y-2.5">
               {e.india.map((x) => <li key={x} className="flex gap-2 text-[0.9rem] font-medium leading-snug"><ArrowUpRight className="mt-0.5 h-4 w-4 shrink-0" />{x}</li>)}
             </ul>
@@ -201,7 +201,7 @@ export function ServicesDetail() {
                     </div>
                   </div>
                   <div className={`rounded-[1.75rem] p-6 ${dark ? "bg-gold-300 text-brand-950" : "bg-brand-500 text-white"}`}>
-                    <p className={`text-[0.7rem] font-bold uppercase tracking-[0.18em] ${dark ? "text-brand-800" : "text-gold-200"}`}>Built for India</p>
+                    <p className={`text-[0.7rem] font-bold uppercase tracking-[0.18em] ${dark ? "text-brand-800" : "text-gold-50"}`}>Built for India</p>
                     <ul className="mt-4 space-y-2.5">
                       {e.india.map((x) => <li key={x} className="flex gap-2 text-[0.9rem] font-medium leading-snug"><ArrowUpRight className="mt-0.5 h-4 w-4 shrink-0" />{x}</li>)}
                     </ul>

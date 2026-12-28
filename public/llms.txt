@@ -35,6 +35,10 @@
 
 ## Industries & Pan-India Guides
 - [Industries We Serve](https://makvion.com/industries): Manufacturing, D2C e-commerce, healthcare clinics, restaurants, and Indian SMBs
+- [Manufacturing & Industrial Websites](https://makvion.com/industries/manufacturing): B2B manufacturer and industrial supplier websites across India
+- [D2C E-Commerce Websites](https://makvion.com/industries/d2c-ecommerce): Direct-to-consumer online stores for Indian brands
+- [Healthcare & Clinic Websites](https://makvion.com/industries/healthcare-clinics): Clinic, dental, and doctor websites with Maps and booking
+- [Restaurant & Hospitality Websites](https://makvion.com/industries/restaurants-hospitality): Restaurant, cafe, and hospitality websites with menus and ordering links
 - [Website & SEO Guides](https://makvion.com/guides): Practical planning guides for Indian businesses
 - [Website Cost Factors in India](https://makvion.com/guides/website-cost-india)
 - [How to Choose a Web Design Company in India](https://makvion.com/guides/how-to-choose-web-design-company-india)
@@ -46,3 +50,8 @@
 - [Software Products](https://makvion.com/products): Websites With Punch (https://www.websiteswithpunch.com/) and Lost Seahorse (https://www.lostseahorse.com/solo)
 - [Contact & Free Quote](https://makvion.com/contact)
 - [Full Details for AI Systems](https://makvion.com/llms-full.txt)
+
+## Legal
+- [Privacy Policy](https://makvion.com/privacy)
+- [Terms of Service](https://makvion.com/terms)
+- [Refund Policy](https://makvion.com/refund-policy)

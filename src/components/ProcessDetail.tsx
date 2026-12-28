@@ -68,7 +68,7 @@ export function ProcessSteps() {
             const dark = i % 2 === 1;
             return (
               <article key={s.step} id={`step-${s.step}`} className={`reveal relative scroll-mt-24 overflow-hidden rounded-[1.75rem] p-7 sm:p-10 lg:p-12 ${dark ? "bg-brand-900 text-white" : "bg-white ring-1 ring-line"}`}>
-                <span aria-hidden className={`font-display pointer-events-none absolute -right-3 -top-10 text-[11rem] font-extrabold leading-none tracking-tighter sm:text-[14rem] ${dark ? "text-white/[0.06]" : "text-brand-600/[0.07]"}`}>{s.step}</span>
+                <span aria-hidden className={`font-display pointer-events-none absolute -right-3 -top-10 text-[11rem] font-extrabold leading-none tracking-tighter sm:text-[14rem] before:content-[attr(data-step)] ${dark ? "text-white/[0.06]" : "text-brand-600/[0.07]"}`} data-step={s.step} />
                 <div className="relative grid gap-10">
                   <div className="max-w-3xl">
                     <span className={`flex h-14 w-14 items-center justify-center rounded-2xl ${dark ? "bg-gold-300 text-ink" : "bg-brand-500 text-white"}`}><I className="h-6 w-6" strokeWidth={1.8} /></span>

@@ -39,7 +39,7 @@ export function BeforeAfter() {
         <div className="flex items-center gap-2 px-3 pb-2 pt-1 sm:px-4">
           <span className="hidden h-2.5 w-2.5 rounded-full bg-[#ff5f57] sm:block" /><span className="hidden h-2.5 w-2.5 rounded-full bg-[#febc2e] sm:block" /><span className="hidden h-2.5 w-2.5 rounded-full bg-[#28c840] sm:block" />
           <span className="mx-auto flex min-w-0 items-center gap-1.5 truncate rounded-md bg-white/10 px-3 py-1 text-[0.7rem] text-white/70">
-            <ShieldCheck className="h-3 w-3 shrink-0 text-brand-300" />aureldental.in
+            <ShieldCheck className="h-3 w-3 shrink-0 text-brand-300" />exampledental.in
           </span>
         </div>
         <div
@@ -88,19 +88,19 @@ function Canvas({ scale, w, h, children }: { scale: number; w: number; h: number
 }
 
 function Before() {
-  const T = "#3f7fb8"; const RED = "#b04545";
+  const T = "#33689b"; const RED = "#b04545";
   return (
     <div className="h-full w-full overflow-hidden bg-[#fafaf8] text-[#555]" style={{ filter: "saturate(.88) contrast(.97)",  fontFamily: "'Open Sans', Arial, Helvetica, sans-serif" }}>
       <div className="flex items-center justify-between bg-[#f2f2f2] px-8 py-1.5 text-[13px] text-[#555]">
-        <span>✉ info@aureldental.in &nbsp;|&nbsp; Mon - Sat : 10:00 AM - 8:00 PM</span>
+        <span>✉ info@exampledental.in &nbsp;|&nbsp; Mon - Sat : 10:00 AM - 8:00 PM</span>
         <span>f &nbsp; t &nbsp; in</span>
       </div>
       <div className="flex items-center justify-between px-8 py-2">
         <div className="flex items-center gap-2">
           <span className="flex h-12 w-12 items-center justify-center rounded-md border-2 border-[#b04545] bg-[#f3e9a8] text-[28px]" style={{ transform: "rotate(-8deg)" }}>🦷</span>
-          <div><p className="text-[24px] font-extrabold italic leading-none" style={{ color: RED }}>AUREL</p><p className="text-[11px] tracking-wide text-[#555]">DENTAL CLINIC</p></div>
+          <div><p className="text-[24px] font-extrabold italic leading-none" style={{ color: RED }}>SMILE</p><p className="text-[11px] tracking-wide text-[#555]">DENTAL CLINIC</p></div>
         </div>
-        <div className="text-right"><p className="text-[12px] text-[#555]">Call Us Now</p><p className="text-[18px] font-bold" style={{ color: RED }}>020 2729 4410</p></div>
+        <div className="text-right"><p className="text-[12px] text-[#555]">Call Us Now</p><p className="text-[18px] font-bold" style={{ color: RED }}>020 0000 0000</p></div>
       </div>
       <div className="flex gap-0 px-8 text-[14px] font-semibold uppercase text-white" style={{ background: T }}>
         {["About", "Treatments ▾", "Gallery", "Contact"].map((t, i) => <span key={t} className={`px-4 py-3 ${i === 0 ? "bg-[#137a8f]" : ""}`}>{t}</span>)}
@@ -117,9 +117,9 @@ function Before() {
         <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-white" /><span className="h-2.5 w-2.5 rounded-full bg-white/50" /><span className="h-2.5 w-2.5 rounded-full bg-white/50" /></div>
       </div>
       <div className="px-10 pt-4 text-left">
-        <p className="text-[22px] font-semibold" style={{ color: T }}>Welcome to <span className="text-[20px]" style={{ color: RED }}>Aurel Dental Clinic</span></p>
+        <p className="text-[22px] font-semibold" style={{ color: T }}>Welcome to <span className="text-[20px]" style={{ color: RED }}>Example Dental Clinic</span></p>
         <div className="mt-1 h-1 w-24" style={{ background: T }} />
-        <p className="mt-2 max-w-[1000px] text-[11.5px] leading-snug text-[#555]">Aurel Dental Clinic is a multi-speciality dental clinic located in Baner, Pune. We provide a wide range of dental treatments using modern equipment and sterilisation. Our experienced team is committed to giving quality treatment at affordable prices to all age groups.</p>
+        <p className="mt-2 max-w-[1000px] text-[11.5px] leading-snug text-[#555]">Example Dental Clinic is a multi-speciality dental clinic located in Baner, Pune. We provide a wide range of dental treatments using modern equipment and sterilisation. Our experienced team is committed to giving quality treatment at affordable prices to all age groups.</p>
       </div>
       <div className="ml-10 mr-6 mt-4 grid grid-cols-[1fr_1fr_1fr_1.1fr] items-start gap-3">
         {[["😁", "Invisible Aligners"], ["✨", "Teeth Whitening"], ["👶", "Kids First Visit"]].map(([i, t]) => (
@@ -136,9 +136,9 @@ function Before() {
         </div>
       </div>
       {/* WhatsApp float + cookie bar */}
-      <div className="absolute bottom-[86px] right-6 flex items-center gap-2 rounded-full bg-[#3fae68] py-2 pl-2 pr-4 text-[14px] font-bold text-white shadow-lg"><span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[18px]">💬</span>WhatsApp us</div>
+      <div className="absolute bottom-[86px] right-6 flex items-center gap-2 rounded-full bg-[#267548] py-2 pl-2 pr-4 text-[14px] font-bold text-white shadow-lg"><span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[18px]">💬</span>WhatsApp us</div>
       <div className="absolute inset-x-0 bottom-[38px] flex items-center justify-between bg-[#333]/95 px-8 py-2.5 text-[12px] text-white/80"><span>This website uses cookies to ensure you get the best experience on our website. <u>Learn more</u></span><span className="bg-[#ddb44a] px-4 py-1 font-bold text-black">Got it!</span></div>
-      <div className="absolute inset-x-0 bottom-0 bg-[#2b2b2b] py-3 text-center text-[12px] text-[#aaa]">Copyright © 2018 Aurel Dental Clinic, Baner, Pune. All Rights Reserved. | Powered by WordPress</div>
+      <div className="absolute inset-x-0 bottom-0 bg-[#2b2b2b] py-3 text-center text-[12px] text-[#aaa]">Copyright © 2018 Example Dental Clinic, Baner, Pune. All Rights Reserved. | Powered by WordPress</div>
     </div>
   );
 }
@@ -158,7 +158,7 @@ function After() {
           <div className="absolute inset-x-0 top-0 flex items-center justify-between px-12 py-8 text-white">
             <div className="flex items-center gap-3">
               <svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="16" fill="none" stroke={CORAL} strokeWidth="2" /><path d="M10 12c2-3 5-3 7 0 2-3 5-3 7 0-1 8-2 12-4 12-1.5 0-2-4-3-4s-1.5 4-3 4c-2 0-3-4-4-12z" fill={CORAL} /></svg>
-              <span className="text-[26px] italic tracking-tight" style={serif}>Aurel<span style={{ color: CORAL }}>.</span></span>
+              <span className="text-[26px] italic tracking-tight" style={serif}>Smile<span style={{ color: CORAL }}>.</span></span>
               <span className="ml-1 text-[10px] uppercase tracking-[0.35em] text-white/60">Dental Atelier</span>
             </div>
             <div className="flex gap-9 text-[12px] uppercase tracking-[0.25em] text-white/80"><span>About</span><span>Treatments</span><span>Gallery</span><span>Contact</span></div>
@@ -217,18 +217,18 @@ function After() {
 
 /* ---------- phone-width mockups (same sites, designed at 390px) ---------- */
 function MobileBefore() {
-  const T = "#3f7fb8", RED = "#b04545";
+  const T = "#33689b", RED = "#b04545";
   return (
     <div className="relative h-full w-full overflow-hidden bg-[#fafaf8] text-[#555]" style={{ filter: "saturate(.88) contrast(.97)", fontFamily: "'Open Sans', Arial, Helvetica, sans-serif" }}>
-      <div className="bg-[#f2f2f2] px-3 py-1 text-[10px] text-[#555]">✉ info@aureldental.in | Mon - Sat 10 AM - 8 PM</div>
+      <div className="bg-[#f2f2f2] px-3 py-1 text-[10px] text-[#555]">✉ info@exampledental.in | Mon - Sat 10 AM - 8 PM</div>
       <div className="flex items-center justify-between px-3 py-2">
         <div className="flex items-center gap-1.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-md border-2 border-[#b04545] bg-[#f3e9a8] text-[20px]" style={{ transform: "rotate(-8deg)" }}>🦷</span>
-          <div><p className="text-[18px] font-extrabold italic leading-none" style={{ color: RED }}>AUREL</p><p className="text-[9px] tracking-wide">DENTAL CLINIC</p></div>
+          <div><p className="text-[18px] font-extrabold italic leading-none" style={{ color: RED }}>SMILE</p><p className="text-[9px] tracking-wide">DENTAL CLINIC</p></div>
         </div>
         <span className="flex h-9 w-10 flex-col justify-center gap-1 rounded px-2" style={{ background: T }}>{[0, 1, 2].map((i) => <span key={i} className="h-0.5 bg-white" />)}</span>
       </div>
-      <div className="py-1.5 text-center text-[13px] font-bold text-white" style={{ background: RED }}>📞 Call Us Now : 020 2729 4410</div>
+      <div className="py-1.5 text-center text-[13px] font-bold text-white" style={{ background: RED }}>📞 Call Us Now : 020 0000 0000</div>
       <div className="relative h-[265px] overflow-hidden">
         <Image src="/images/dental-smile.jpg" alt="" fill sizes="400px" className="object-cover" style={{ objectPosition: "50% 8%", transform: "scaleX(1.35)", filter: "blur(1px) saturate(.85) contrast(.9) brightness(1.03)" }} />
         <div className="absolute inset-0 bg-black/40" />
@@ -240,9 +240,9 @@ function MobileBefore() {
         <div className="absolute bottom-2 left-1/2 flex -translate-x-1/2 gap-1"><span className="h-2 w-2 rounded-full bg-white" /><span className="h-2 w-2 rounded-full bg-white/50" /><span className="h-2 w-2 rounded-full bg-white/50" /></div>
       </div>
       <div className="px-3 pt-3">
-        <p className="text-[19px] font-semibold" style={{ color: T }}>Welcome to <span className="text-[16px]" style={{ color: RED }}>Aurel Dental Clinic</span></p>
+        <p className="text-[19px] font-semibold" style={{ color: T }}>Welcome to <span className="text-[16px]" style={{ color: RED }}>Example Dental Clinic</span></p>
         <div className="mt-1 h-1 w-16" style={{ background: T }} />
-        <p className="mt-2 text-[10.5px] leading-snug text-[#555]">Aurel Dental Clinic is a multi-speciality dental clinic located in Baner, Pune. We provide a wide range of dental treatments using modern equipment at affordable prices to all age groups.</p>
+        <p className="mt-2 text-[10.5px] leading-snug text-[#555]">Example Dental Clinic is a multi-speciality dental clinic located in Baner, Pune. We provide a wide range of dental treatments using modern equipment at affordable prices to all age groups.</p>
       </div>
       <div className="mx-3 mt-3 space-y-2">
         {[["😁", "Invisible Aligners"], ["✨", "Teeth Whitening"], ["👶", "Kids First Visit"]].map(([i, t], k) => (
@@ -252,9 +252,9 @@ function MobileBefore() {
           </div>
         ))}
       </div>
-      <div className="absolute bottom-[78px] right-3 flex items-center justify-center rounded-full bg-[#3fae68] p-3 text-[20px] shadow-lg">💬</div>
+      <div className="absolute bottom-[78px] right-3 flex items-center justify-center rounded-full bg-[#267548] p-3 text-[20px] shadow-lg">💬</div>
       <div className="absolute inset-x-0 bottom-[28px] flex items-center justify-between gap-2 bg-[#333]/95 px-3 py-2 text-[9.5px] text-white/80"><span>This website uses cookies to ensure you get the best experience. <u>Learn more</u></span><span className="shrink-0 bg-[#ddb44a] px-2 py-1 font-bold text-black">Got it!</span></div>
-      <div className="absolute inset-x-0 bottom-0 bg-[#2b2b2b] py-2 text-center text-[9px] text-[#aaa]">© 2018 Aurel Dental Clinic, Baner, Pune | Powered by WordPress</div>
+      <div className="absolute inset-x-0 bottom-0 bg-[#2b2b2b] py-2 text-center text-[9px] text-[#aaa]">© 2018 Example Dental Clinic, Baner, Pune | Powered by WordPress</div>
     </div>
   );
 }
@@ -270,7 +270,7 @@ function MobileAfter() {
         <div className="absolute inset-x-0 top-0 flex items-center justify-between px-5 pt-12 text-white">
           <div className="flex items-center gap-2">
             <svg width="26" height="26" viewBox="0 0 34 34"><circle cx="17" cy="17" r="16" fill="none" stroke={CORAL} strokeWidth="2" /><path d="M10 12c2-3 5-3 7 0 2-3 5-3 7 0-1 8-2 12-4 12-1.5 0-2-4-3-4s-1.5 4-3 4c-2 0-3-4-4-12z" fill={CORAL} /></svg>
-            <span className="text-[22px] italic" style={serif}>Aurel<span style={{ color: CORAL }}>.</span></span>
+            <span className="text-[22px] italic" style={serif}>Smile<span style={{ color: CORAL }}>.</span></span>
           </div>
           <span className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-full border border-white/40"><span className="h-px w-4 bg-white" /><span className="h-px w-4 bg-white" /></span>
         </div>

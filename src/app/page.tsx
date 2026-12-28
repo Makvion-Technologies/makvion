@@ -25,6 +25,7 @@ export default function Home() {
   return (
     <>
       <JsonLd data={faqJsonLd(faqs.slice(0, 6))} />
+      <link rel="canonical" href="https://makvion.com/" />
       <HeroV5 />
       <section className="bg-white py-24 sm:py-32">
         <Container>

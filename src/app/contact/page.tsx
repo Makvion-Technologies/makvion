@@ -52,6 +52,13 @@ export default function ContactPage() {
               </ol>
             </div>
           </aside>
+          <div className="rounded-[1.75rem] bg-white p-8 ring-1 ring-line sm:p-10 lg:col-span-12">
+            <h2 className="font-display text-[1.6rem] font-extrabold tracking-tight sm:text-[2rem]">Serving businesses across India</h2>
+            <div className="mt-4 grid gap-4 leading-relaxed text-muted md:grid-cols-2">
+              <p>Makvion Technologies works with businesses in every Indian state, from Mumbai, Delhi NCR, Bengaluru, Hyderabad and Pune to smaller cities and towns. Every project runs remotely through calls, WhatsApp and email, so where you are based never changes how we work with you.</p>
+              <p>Tell us what you need, whether it is a new business website, a WordPress or Shopify store, SEO, Google Business Profile setup, WhatsApp automation or help with online listings. Share your current website link if you have one, and we will come back with clear next steps.</p>
+            </div>
+          </div>
           <div className="grid gap-8 rounded-[1.75rem] bg-white p-8 ring-1 ring-line sm:p-10 md:grid-cols-3 lg:col-span-12">
             <div>
               <p className="text-sm font-semibold text-gold-600">Registered office</p>

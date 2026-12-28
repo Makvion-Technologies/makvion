@@ -776,7 +776,7 @@ export const serviceLandings: ServiceLanding[] = [
         "type": "client"
       },
       {
-        "slug": "/work#clinic",
+        "slug": "/work#dental",
         "title": "Sahyadri Smiles",
         "summary": "Local clinic web showcase demonstrating Maps-ready hours, treatments, and instant call/WhatsApp actions.",
         "liveUrl": "/sahyadri-smiles",

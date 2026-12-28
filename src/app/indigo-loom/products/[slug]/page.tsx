@@ -6,7 +6,7 @@ import { Stars } from "@/components/indigo-loom/icons";
 import { ProductCard } from "@/components/indigo-loom/ProductCard";
 import { ProductView } from "@/components/indigo-loom/ProductView";
 import { collections, bySlug, products } from "@/lib/indigo-loom/products";
-import { href, img, info, reviews } from "@/lib/indigo-loom/content";
+import { href, img, reviews } from "@/lib/indigo-loom/content";
 import { pageMeta } from "@/lib/indigo-loom/meta";
 
 export const dynamicParams = false;

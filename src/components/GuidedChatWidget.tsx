@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -45,6 +45,25 @@ const TOPIC_ICONS: Record<string, typeof Globe> = {
   "work-contact": Briefcase,
 };
 
+const noopSubscribe = () => () => {};
+const getClientMounted = () => true;
+const getServerMounted = () => false;
+
+/** Reads saved chat history from sessionStorage (tab-scoped). Returns null when absent or invalid. */
+function readStoredState(): StoredState | null {
+  try {
+    const raw = window.sessionStorage.getItem(STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as StoredState;
+    if (parsed && Array.isArray(parsed.messages) && parsed.messages.length > 0 && CHAT_NODES[parsed.currentNodeId]) {
+      return parsed;
+    }
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+  return null;
+}
+
 function initialState(): StoredState {
   const root = CHAT_NODES.root;
   return {
@@ -86,26 +105,21 @@ function CtaLink({ link, onNavigate }: { link: ChatLink; onNavigate?: () => void
 
 export function GuidedChatWidget() {
   const [open, setOpen] = useState(false);
-  const [hydrated, setHydrated] = useState(false);
-  const [state, setState] = useState<StoredState>(initialState);
+  // false during SSR and hydration, true afterwards, so saved history never causes a hydration mismatch.
+  const hydrated = useSyncExternalStore(noopSubscribe, getClientMounted, getServerMounted);
+  const [userState, setUserState] = useState<StoredState | null>(null);
+  const [restoredState] = useState<StoredState | null>(() => (typeof window === "undefined" ? null : readStoredState()));
+  const state = userState ?? (hydrated ? restoredState : null) ?? initialState();
+  const setState = (next: StoredState | ((prev: StoredState) => StoredState)) => {
+    setUserState((prevUser) => {
+      const prev = prevUser ?? restoredState ?? initialState();
+      return typeof next === "function" ? next(prev) : next;
+    });
+  };
+  const nextIdRef = useRef(0);
   const endRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLElement>(null);
   const feedRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    try {
-      const raw = window.sessionStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as StoredState;
-        if (parsed && Array.isArray(parsed.messages) && parsed.messages.length > 0 && CHAT_NODES[parsed.currentNodeId]) {
-          setState(parsed);
-        }
-      }
-    } catch {
-      // Ignore storage errors in restricted environments
-    }
-    setHydrated(true);
-  }, []);
 
   useEffect(() => {
     if (!hydrated) return;
@@ -191,7 +205,8 @@ export function GuidedChatWidget() {
 
   function handleSelect(option: ChatOption) {
     const nextNode = CHAT_NODES[option.nextId] ?? CHAT_NODES.root;
-    const stamp = Date.now();
+    nextIdRef.current += 1;
+    const stamp = nextIdRef.current;
     setState((prev) => ({
       currentNodeId: nextNode.id,
       messages: [

@@ -184,15 +184,15 @@ export default function ServicesPage() {
       <JsonLd data={servicesJsonLd} />
       <section className="relative overflow-hidden bg-cream text-ink">
         <div aria-hidden className="bg-grid pointer-events-none absolute inset-0 opacity-60" />
-        <Container className="relative pb-16 pt-32 sm:pb-20 sm:pt-24">
+        <Container className="relative pb-4 pt-[84px] sm:pb-20 sm:pt-24">
           <Kicker>Services</Kicker>
-          <h1 className="font-display mt-8 max-w-5xl text-[2.7rem] font-extrabold leading-[0.98] tracking-[-0.045em] sm:text-[4.8rem] lg:text-[5.6rem]">
+          <h1 className="font-display mt-4 max-w-5xl text-[2.15rem] sm:mt-8 sm:text-[4.8rem] lg:text-[5.6rem] font-extrabold leading-[0.98] tracking-[-0.045em] sm:text-[4.8rem] lg:text-[5.6rem]">
             Websites, SEO, automation &amp; digital ops <span className="text-brand-600">for India.</span>
           </h1>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
+          <p className="mt-4 max-w-2xl text-base leading-normal text-muted sm:mt-8 sm:text-xl sm:leading-relaxed">
             From custom websites, WordPress, Shopify, and Dukaan stores to SEO, GEO, Google Business Profile, Instagram/WhatsApp automation, and IndiaMART ops—every service is quoted clearly after a free call.
           </p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-5 flex flex-col gap-3 sm:mt-10 sm:flex-row">
             <Button href="/contact" size="lg">Get a free quote <Arrow /></Button>
             <Button href="/services#catalog" variant="secondary" size="lg">Browse all 12 services</Button>
           </div>
@@ -200,13 +200,13 @@ export default function ServicesPage() {
       </section>
 
       <nav id="catalog" aria-label="Service pillars" className="scroll-mt-24 border-y border-line bg-white">
-        <Container className="py-4">
+        <Container className="py-2 sm:py-4">
           <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
             {JUMPS.map((jump) => (
               <a
                 key={jump.href}
                 href={jump.href}
-                className="flex cursor-pointer items-center gap-3 rounded-xl border border-line bg-cream px-3 py-3 transition-colors hover:border-brand-800 hover:bg-gold-50 sm:px-4"
+                className="flex cursor-pointer items-center gap-3 rounded-xl border border-line bg-cream px-3 py-1.5 transition-colors sm:py-3 hover:border-brand-800 hover:bg-gold-50 sm:px-4"
               >
                 <span className="font-display text-sm font-extrabold tabular-nums text-brand-700">{jump.num}</span>
                 <span className="text-sm font-semibold leading-snug text-ink">{jump.label}</span>

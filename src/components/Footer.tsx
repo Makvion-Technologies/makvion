@@ -12,9 +12,14 @@ export function Footer() {
         { href: "/services/business-websites", label: "Business websites" },
         { href: "/services/wordpress-websites", label: "WordPress & WooCommerce" },
         { href: "/services/shopify-ecommerce", label: "Shopify, Dukaan & platforms" },
-        { href: "/services/seo-services", label: "SEO & GEO services" },
+        { href: "/services/ecommerce-websites", label: "Custom e-commerce stores" },
+        { href: "/services/website-redesign", label: "Website redesign & updates" },
+        { href: "/services/web-applications", label: "Web & Android apps" },
+        { href: "/services/seo-services", label: "SEO services" },
+        { href: "/services/geo-ai-search", label: "GEO & AI search" },
         { href: "/services/google-business-profile", label: "Google Business Profile" },
         { href: "/services/social-whatsapp-automation", label: "Instagram & WhatsApp automation" },
+        { href: "/services/social-media-management", label: "Social media management" },
         { href: "/services/digital-operations", label: "IndiaMART & digital ops" },
         { href: "/services", label: "All 12 services" },
       ],
@@ -84,7 +89,7 @@ export function Footer() {
             <p className="font-semibold text-ink">Registered office</p>
             <address className="mt-1 not-italic leading-relaxed">{site.address}</address>
           </div>
-          <p className="lg:self-end lg:text-right">© {new Date().getFullYear()} {site.name} LLP. All rights reserved.</p>
+          <p className="lg:self-end lg:text-right">© {new Date().getFullYear()} {site.name} LLP. LLPIN {site.llpin}. All rights reserved.</p>
         </div>
         <p aria-hidden className="font-display pointer-events-none mt-10 select-none bg-gradient-to-b from-brand-600/15 to-transparent bg-clip-text text-center text-[22vw] font-extrabold leading-[0.8] tracking-tighter text-transparent lg:text-[15rem]">makvion</p>
       </div>

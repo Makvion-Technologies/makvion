@@ -304,7 +304,7 @@ export function ProcessCards({ title = "Five steps. Zero surprises.", link = tru
           const dark = i % 2 === 1;
           return (
             <article key={s.step} className={`relative flex min-h-[380px] w-[82%] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] p-8 sm:w-[46%] lg:w-[30%] ${dark ? "bg-brand-900 text-white" : "bg-white ring-1 ring-line"}`}>
-              <span aria-hidden className={`font-display absolute -right-3 -top-8 text-[10rem] font-extrabold leading-none tracking-tighter ${dark ? "text-white/[0.06]" : "text-brand-600/[0.07]"}`}>{s.step}</span>
+              <span aria-hidden className={`font-display absolute -right-3 -top-8 text-[10rem] font-extrabold leading-none tracking-tighter before:content-[attr(data-step)] ${dark ? "text-white/[0.06]" : "text-brand-600/[0.07]"}`} data-step={s.step} />
               <span className={`flex h-14 w-14 items-center justify-center rounded-2xl ${dark ? "bg-gold-300 text-ink" : "bg-brand-500 text-white"}`}><I className="h-6 w-6" strokeWidth={1.8} /></span>
               <p className={`font-display mt-auto text-sm font-bold ${dark ? "text-gold-200" : "text-gold-600"}`}>Step {s.step}</p>
               <h3 className="font-display mt-2 text-[1.9rem] font-extrabold leading-tight tracking-tight">{s.title}</h3>

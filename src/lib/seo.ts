@@ -20,7 +20,8 @@ export function pageMeta({
     title: { absolute: title },
     description,
     keywords,
-    alternates: { canonical: path, languages: { "en-IN": url, "x-default": url } },
+    // Homepage canonical is rendered by app/page.tsx so it keeps the trailing slash that Next strips here.
+    alternates: { ...(path === "/" ? {} : { canonical: path }), languages: { "en-IN": url, "x-default": url } },
     openGraph: {
       type,
       siteName: site.shortName,
@@ -51,6 +52,7 @@ export const siteJsonLd = {
       "@id": ORG_ID,
       name: site.name,
       legalName: "Makvion Technologies LLP",
+      identifier: { "@type": "PropertyValue", propertyID: "LLPIN", value: site.llpin },
       alternateName: ["Makvion", "Makvion Technologies", "Makvion Technologies LLP"],
       url: site.url,
       logo: { "@type": "ImageObject", url: `${site.url}/logo-green.png` },
