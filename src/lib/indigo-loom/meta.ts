@@ -11,6 +11,7 @@ export function pageMeta(title: string, description: string, path = "", absolute
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
+    robots: { index: false, follow: false },
     alternates: { canonical: url },
     openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN", url, title: social, description, images: [ogImage] },
     twitter: { card: "summary_large_image", title: social, description, images: [ogImage] },

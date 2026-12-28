@@ -29,7 +29,6 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
   if (!t) notFound();
   const doc = dentists.find((d) => d.name === t.dentist) ?? dentists[0];
   const related = treatments.filter((x) => x.slug !== t.slug).slice(0, 3);
-  const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 
   return (
     <>
@@ -102,7 +101,6 @@ export default async function TreatmentPage({ params }: { params: Promise<{ slug
         </div>
       </section>
       <CtaBand />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, "\\u003c") }} />
     </>
   );
 }

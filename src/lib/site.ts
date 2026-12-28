@@ -5,12 +5,13 @@ export const site = {
   shortName: "Makvion",
   url: "https://makvion.com",
   email: "contact@makvion.com",
-  location: "Pune, India",
+  location: "Pune, India · Serving all of India",
+  llpin: "ACX-9309",
   registered: "Registered in Pune, Maharashtra, India",
   address: "Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli, Pune 411062, Maharashtra, India",
   addressParts: { street: "Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli", locality: "Pune", region: "Maharashtra", postalCode: "411062", country: "IN" },
   description:
-    "Makvion Technologies builds fast, professional websites, e-commerce stores, web apps and Android apps for growing businesses in India and worldwide. Premium quality, budget-friendly quotes. Get a free consultation.",
+    "Makvion Technologies LLP is a website design and web development company in India building fast business websites, e-commerce stores, web apps and Android apps for businesses across India.",
   // TODO: add LinkedIn when ready.
   linkedin: null as string | null,
 };
@@ -223,6 +224,104 @@ export const products: Product[] = [
       "A playful typing-speed game. Pick a timed or word-count test, add punctuation or numbers, choose a difficulty — and feed your seahorse as you improve.",
     points: ["Timed tests: 15, 30, 60 or 120s", "Word, punctuation & number modes", "Easy, medium and hard difficulty"],
     accent: "gold",
+  },
+];
+
+
+export type ClientProject = {
+  slug: string;
+  client: string;
+  shortName: string;
+  industry: string;
+  category: string;
+  location: string;
+  liveUrl: string;
+  displayHost: string;
+  title: string;
+  summary: string;
+  image: string;
+  mobileImage: string;
+  stack: string[];
+  deliverables: string[];
+  highlights: string[];
+  challenge: string;
+  solution: string;
+  indiaFeatures: { title: string; body: string }[];
+  outcome: string;
+};
+
+export const clientProjects: ClientProject[] = [
+  {
+    slug: "indian-vibratory-system",
+    client: "Indian Vibratory System",
+    shortName: "IVS",
+    industry: "Manufacturing & Industrial B2B",
+    category: "B2B Manufacturing Website",
+    location: "Pune · Supplying across India & worldwide",
+    liveUrl: "https://indianvibratorysystem.com/",
+    displayHost: "indianvibratorysystem.com",
+    title: "Fast B2B manufacturing website for custom vibratory bowl feeders & automation systems",
+    summary:
+      "Indian Vibratory System manufactures custom vibratory bowl feeders (200–600 mm), linear feeders (150–400 mm), stock feeders, elevators, and singling units for buyers across India and worldwide. We built a fast, light-theme B2B website structured around real buyer specs and instant WhatsApp and phone enquiries.",
+    image: "/images/work/ivs-home.webp",
+    mobileImage: "/images/work/ivs-mobile.webp",
+    stack: ["Static HTML/CSS/JS", "Cloudflare Pages", "Technical SEO & Schema", "WhatsApp & Phone Enquiry Flow"],
+    deliverables: [
+      "Custom light-theme B2B industrial UI tailored for factory engineers and procurement teams",
+      "Clear product architecture covering 4 bowl feeder types (Cylindrical, Conical, Step, Rotary), linear feeders, stock feeders, elevators, and automation singling units",
+      "Annotated component-feeding diagram showing 200–600 mm bowl diameter, spiral track, outlet orientation, and drive unit",
+      "Component & industry capability pages covering bushes, fasteners, caps, springs, plastic, rubber, and machined parts",
+      "Direct WhatsApp-your-component and tap-to-call enquiry flows on desktop and mobile",
+      "Technical SEO, clean URL structure, structured data, and fast edge delivery on Cloudflare Pages",
+    ],
+    highlights: ["200–600 mm bowl & 150–400 mm linear feeder specs", "Direct WhatsApp & call RFQ flow", "Cloudflare Pages edge speed & technical SEO"],
+    challenge:
+      "Industrial buyers comparing vibratory feeder manufacturers across India need diameter ranges, feeder types, supported components, and a direct way to send part photos to an engineer—without wading through bloated brochures or slow, outdated factory templates.",
+    solution:
+      "We designed a crisp, high-contrast engineering storefront that puts product specifications, an annotated bowl-feeder diagram, and all five product lines up front. Every page makes it one tap to WhatsApp a component photo or call the workshop directly, backed by clean semantic markup and Cloudflare Pages hosting.",
+    indiaFeatures: [
+      { title: "WhatsApp your component", body: "Factory buyers and maintenance engineers can send part photos and dimensions directly on WhatsApp without filling long forms." },
+      { title: "Spec-first B2B layout", body: "Diameter ranges (200–600 mm bowls, 150–400 mm linear feeders) and feeder types are scannable in seconds on mobile and desktop." },
+      { title: "Built for pan-India & export search", body: "Clean technical SEO, fast light-theme load times on 4G, and dedicated product sections designed for industrial Google searches." },
+    ],
+    outcome:
+      "Indian Vibratory System now has a fast, credible B2B web presence live at indianvibratorysystem.com that presents their full five-line automation range clearly to industrial buyers across India and international markets.",
+  },
+  {
+    slug: "craftora",
+    client: "Craftora",
+    shortName: "Craftora",
+    industry: "D2C E-Commerce & Handmade Gifts",
+    category: "D2C Online Storefront",
+    location: "Delivering across India",
+    liveUrl: "https://gowithcraftora.com/",
+    displayHost: "gowithcraftora.com",
+    title: "Mobile-first D2C storefront for handmade DIY art kits, activity calendars & custom gifts",
+    summary:
+      "Craftora creates handmade DIY art kits for kids, 2027 activity calendars, scrunchies, beaded bag charms, Diwali décor, and personalised return gifts delivered all over India. We built a colourful, mobile-first D2C storefront with variant photo-switching product pages and a zero-friction cart-to-WhatsApp checkout flow.",
+    image: "/images/work/craftora-home.webp",
+    mobileImage: "/images/work/craftora-mobile.webp",
+    stack: ["Custom D2C Storefront", "Cloudflare Workers", "Variant Photo-Switching UI", "Cart & WhatsApp Order Flow"],
+    deliverables: [
+      "Custom hand-crafted visual theme designed around Craftora's playful, colourful brand identity",
+      "Shop-by-category navigation covering DIY Kits for Kids, Calendars, Handmade Accessories, Diwali Shop, and Custom Gifts",
+      "Product pages with variant selectors that switch the main product photo immediately while keeping thumbnails visible on laptop and mobile screens",
+      "Shopping cart and customer details form that generates a pre-filled WhatsApp order message (items, quantities, total, delivery address) for zero-commission UPI confirmation",
+      "Dedicated Custom Gifts, Birthday Return Gifts, Diwali Shop, Story, and shipping/returns policy pages",
+      "Fast global edge delivery hosted on Cloudflare Workers with clean SEO metadata and sitemap",
+    ],
+    highlights: ["Variant photo-switching product pages", "Cart to pre-filled WhatsApp & UPI checkout", "Hosted on Cloudflare Workers"],
+    challenge:
+      "Growing Indian handmade brands selling through Instagram DMs lose orders when shoppers cannot browse categories, compare variants, or see prices in one place—yet heavy e-commerce platforms add monthly fees and payment-gateway friction.",
+    solution:
+      "We built a lightweight, high-craft D2C storefront on Cloudflare Workers where parents and gift buyers can browse every category, pick colours or designs with instant photo switching, add items to their craft box, and send a complete pre-filled order on WhatsApp to confirm via UPI.",
+    indiaFeatures: [
+      { title: "Zero-friction WhatsApp & UPI flow", body: "Shoppers build their cart on the site and send a structured pre-filled WhatsApp order—no account sign-up wall and zero platform commissions." },
+      { title: "Instant variant photo switching", body: "Selecting a colour or design option updates the main product image immediately so shoppers see exactly what they are ordering." },
+      { title: "Built for mobile shoppers across India", body: "Fast loading on mobile data with clear pricing in INR, pan-India delivery notes, and custom return-gift enquiry flows." },
+    ],
+    outcome:
+      "Craftora now runs a dedicated, brand-true online storefront at gowithcraftora.com that turns social and search visitors across India into structured, ready-to-confirm WhatsApp orders.",
   },
 ];
 

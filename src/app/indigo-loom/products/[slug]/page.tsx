@@ -8,7 +8,6 @@ import { ProductView } from "@/components/indigo-loom/ProductView";
 import { collections, bySlug, products } from "@/lib/indigo-loom/products";
 import { href, img, info, reviews } from "@/lib/indigo-loom/content";
 import { pageMeta } from "@/lib/indigo-loom/meta";
-import { site } from "@/lib/site";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -35,19 +34,6 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const c = collections[p.collection];
   const related = products.filter((x) => x.slug !== p.slug && (x.collection === p.collection || x.fabric === p.fabric)).slice(0, 4);
   const revs = PDP_REVIEWS[p.slug] ?? [...reviews.filter((r) => r.product === p.name).map((r) => ({ name: r.name, city: r.city, text: r.text })), ...extra].slice(0, 3);
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: p.name,
-    image: p.gallery.map((g) => `${site.url}${img(g)}`),
-    description: p.description,
-    sku: `IL-${p.slug.toUpperCase()}`,
-    brand: { "@type": "Brand", name: info.name },
-    material: p.fabric,
-    color: p.colour,
-    aggregateRating: { "@type": "AggregateRating", ratingValue: p.rating, reviewCount: p.reviews },
-    offers: { "@type": "Offer", priceCurrency: "INR", price: p.price, availability: p.sizes.every((s) => p.soldOut?.includes(s)) ? "https://schema.org/OutOfStock" : "https://schema.org/InStock", url: `${site.url}${href(`/products/${p.slug}`)}` },
-  };
 
   return (
     <>
@@ -97,7 +83,6 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <h2 id="il-rel-h" className="h3">You may also <i>like</i></h2>
         <div className="pgrid four">{related.map((r) => <ProductCard key={r.slug} p={r} />)}</div>
       </section>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     </>
   );
 }

@@ -1,53 +1,37 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
-import { treatments } from "@/lib/sahyadri-smiles/content";
-import { collections, products } from "@/lib/indigo-loom/products";
 
 const routes: { path: string; priority: number; changeFrequency: "weekly" | "monthly" | "yearly" }[] = [
-  { path: "", priority: 1, changeFrequency: "weekly" },
+  { path: "", priority: 1.0, changeFrequency: "weekly" },
   { path: "/services", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/business-websites", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/ecommerce-websites", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/services/web-applications", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/services/website-redesign", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/work", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/work/indian-vibratory-system", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/work/craftora", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/industries", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/industries/manufacturing", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/industries/d2c-ecommerce", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/industries/healthcare-clinics", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/industries/restaurants-hospitality", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/guides", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/guides/website-cost-india", priority: 0.85, changeFrequency: "monthly" },
+  { path: "/guides/how-to-choose-web-design-company-india", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/guides/small-business-website-checklist-india", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/guides/seo-ready-website-india", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/faq", priority: 0.8, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/industries", priority: 0.8, changeFrequency: "monthly" },
-  { path: "/work", priority: 0.8, changeFrequency: "monthly" },
-  { path: "/process", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/about", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/products", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/process", priority: 0.75, changeFrequency: "monthly" },
+  { path: "/about", priority: 0.75, changeFrequency: "monthly" },
+  { path: "/products", priority: 0.65, changeFrequency: "monthly" },
   { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },
   { path: "/terms", priority: 0.3, changeFrequency: "yearly" },
   { path: "/refund-policy", priority: 0.3, changeFrequency: "yearly" },
-  // Sahyadri Smiles Dental (client site hosted at /sahyadri-smiles)
-  { path: "/sahyadri-smiles", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/sahyadri-smiles/book", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/sahyadri-smiles/treatments", priority: 0.5, changeFrequency: "monthly" },
-  ...treatments.map((t) => ({ path: `/sahyadri-smiles/treatments/${t.slug}`, priority: 0.5, changeFrequency: "monthly" as const })),
-  { path: "/sahyadri-smiles/about", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/sahyadri-smiles/dentists", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/sahyadri-smiles/reviews", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/sahyadri-smiles/faq", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/sahyadri-smiles/contact", priority: 0.5, changeFrequency: "monthly" },
-  // Kesar Kitchen (client site hosted at /kesar-kitchen)
-  { path: "/kesar-kitchen", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/menu", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/reserve", priority: 0.6, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/order", priority: 0.5, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/private-dining", priority: 0.5, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/story", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/gallery", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/kesar-kitchen/visit", priority: 0.5, changeFrequency: "monthly" },
-  // Indigo Loom (client site hosted at /indigo-loom)
-  { path: "/indigo-loom", priority: 0.6, changeFrequency: "weekly" },
-  { path: "/indigo-loom/shop", priority: 0.6, changeFrequency: "weekly" },
-  ...Object.keys(collections).map((c) => ({ path: `/indigo-loom/shop/${c}`, priority: 0.5, changeFrequency: "weekly" as const })),
-  ...products.map((p) => ({ path: `/indigo-loom/products/${p.slug}`, priority: 0.5, changeFrequency: "weekly" as const })),
-  { path: "/indigo-loom/craft", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/indigo-loom/journal", priority: 0.4, changeFrequency: "monthly" },
-  { path: "/indigo-loom/shipping-returns", priority: 0.3, changeFrequency: "monthly" },
-  { path: "/indigo-loom/faq", priority: 0.3, changeFrequency: "monthly" },
-  { path: "/indigo-loom/contact", priority: 0.4, changeFrequency: "monthly" },
 ];
 
-// Update when content changes meaningfully.
-const lastModified = new Date("2026-10-30");
+const lastModified = new Date("2026-12-28");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((r) => ({

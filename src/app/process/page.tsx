@@ -8,9 +8,10 @@ import { payments } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   path: "/process",
-  title: "Our Website Design Process, Step by Step | Makvion",
-  description: "How we work: a free call, a written quote, design approval before development, a milestone-based build, then launch and support. Clear steps, no surprises.",
-  keywords: ["website design process", "web development process", "how website development works", "milestone payment website project"],
+  title: "Our 5-Step Website Design Process | Makvion India",
+  description:
+    "See how Makvion designs and builds custom websites for Indian businesses in five clear steps—free homepage concept first, milestone payments, full ownership.",
+  keywords: ["website design process India", "custom web development workflow", "milestone web development India"],
 });
 
 export default function ProcessPage() {

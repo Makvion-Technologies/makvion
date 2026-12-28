@@ -1,0 +1,46 @@
+# Makvion Technologies LLP
+
+> Website design, e-commerce development, custom web applications, and Android app development company in India. Registered in Pune (LLPIN: ACX-9309), serving businesses across India (Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and pan-India).
+
+## Core Information
+- Website: https://makvion.com
+- Legal Name: Makvion Technologies LLP (LLPIN: ACX-9309)
+- Email: contact@makvion.com
+- Phone / WhatsApp: +91 74992 83045
+- Office Hours: Monday to Saturday, 10:00 AM – 7:00 PM IST
+- Registered Office: Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli, Pune 411062, Maharashtra, India
+- Pricing Policy: Fixed, written, itemised quotes provided after a free consultation call; milestone-based payments via UPI or bank transfer (NEFT/IMPS/RTGS). Full code, design, and domain ownership transferred to the client.
+
+## Services
+- [All Services](https://makvion.com/services): Full overview of web design, e-commerce, web apps, Android apps, landing pages, SEO, and maintenance.
+- [Business Websites](https://makvion.com/services/business-websites): Custom, mobile-first company websites built for pan-India search visibility and WhatsApp/call enquiries.
+- [E-Commerce Websites](https://makvion.com/services/ecommerce-websites): D2C online stores with Razorpay UPI/card/COD checkout or WhatsApp-assisted order flows.
+- [Web Applications & SaaS](https://makvion.com/services/web-applications): Custom web apps, client portals, dashboards, and SaaS MVPs.
+- [Website Redesign & Speed Upgrade](https://makvion.com/services/website-redesign): Modern redesigns and Core Web Vitals performance upgrades for existing Indian business sites.
+
+## Real Client Projects & Case Studies
+- [Portfolio](https://makvion.com/work): Live client websites and interactive industry showcases.
+- [Indian Vibratory System (IVS)](https://makvion.com/work/indian-vibratory-system): Live B2B manufacturing website (https://indianvibratorysystem.com/) for custom vibratory bowl feeders (200–600 mm), linear feeders (150–400 mm), stock feeders, elevators, and singling units; hosted on Cloudflare Pages.
+- [Craftora](https://makvion.com/work/craftora): Live mobile-first D2C storefront (https://gowithcraftora.com/) for handmade DIY art kits, activity calendars, festive gifts, and return gifts with variant photo-switching and cart-to-WhatsApp UPI checkout; hosted on Cloudflare Workers.
+
+## Industries Served Across India
+- [All Industries](https://makvion.com/industries)
+- [Manufacturing & B2B](https://makvion.com/industries/manufacturing)
+- [D2C Brands & E-Commerce](https://makvion.com/industries/d2c-ecommerce)
+- [Healthcare & Clinics](https://makvion.com/industries/healthcare-clinics)
+- [Restaurants & Hospitality](https://makvion.com/industries/restaurants-hospitality)
+
+## Buyer Guides & FAQs
+- [Website Guides Hub](https://makvion.com/guides)
+- [Website Design Cost in India](https://makvion.com/guides/website-cost-india)
+- [How to Choose a Web Design Company in India](https://makvion.com/guides/how-to-choose-web-design-company-india)
+- [Small Business Website Checklist for India](https://makvion.com/guides/small-business-website-checklist-india)
+- [How to Build an SEO-Ready Website in India](https://makvion.com/guides/seo-ready-website-india)
+- [Frequently Asked Questions](https://makvion.com/faq)
+
+## Company & Products
+- [Our 5-Step Process](https://makvion.com/process)
+- [About Makvion Technologies](https://makvion.com/about)
+- [Our Software Products](https://makvion.com/products): Websites With Punch (https://websiteswithpunch.com) and Lost Seahorse (https://lostseahorse.com)
+- [Contact & Free Quote](https://makvion.com/contact)
+- [Full Machine-Readable Overview](https://makvion.com/llms-full.txt)

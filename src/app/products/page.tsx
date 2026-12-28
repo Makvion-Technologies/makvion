@@ -6,9 +6,10 @@ import { PageHeroV6, ProductPanels } from "@/components/v6";
 
 export const metadata: Metadata = pageMeta({
   path: "/products",
-  title: "Our Products: Uptime Monitoring & Typing Game | Makvion",
-  description: "Makvion builds and runs its own products: Websites With Punch for uptime, SSL and domain monitoring, and Lost Seahorse, a fun typing-speed game. Take a look.",
-  keywords: ["website uptime monitoring", "SSL expiry monitoring", "domain expiry monitoring", "typing speed game"],
+  title: "Software Products Built by Makvion Technologies",
+  description:
+    "Explore software products engineered in-house by Makvion Technologies LLP, including Websites With Punch (uptime & SSL monitoring) and Lost Seahorse.",
+  keywords: ["Makvion Technologies products", "Websites With Punch", "Lost Seahorse", "Indian SaaS products"],
 });
 
 export default function ProductsPage() {

@@ -8,9 +8,17 @@ import { Button, Arrow, Container } from "@/components/ui";
 
 export const metadata: Metadata = pageMeta({
   path: "/",
-  title: "Website Design & App Development Company in Pune | Makvion",
-  description: "Makvion builds fast websites, e-commerce stores, web apps and Android apps for businesses in Pune, across India and worldwide. Get a free quote and call.",
-  keywords: ["website design company in Pune", "web development company India", "website development Pune", "ecommerce website development", "mobile app development Pune", "business website for small business India", "web design agency Maharashtra"],
+  title: "Website Design & Web Development Company in India | Makvion",
+  description:
+    "Makvion Technologies builds fast business websites, D2C e-commerce stores, web apps and Android apps for companies across India. Get a free quote today.",
+  keywords: [
+    "website design company in India",
+    "web development company India",
+    "custom business websites India",
+    "e-commerce website development India",
+    "web app development India",
+    "website design agency India",
+  ],
 });
 
 export default function Home() {

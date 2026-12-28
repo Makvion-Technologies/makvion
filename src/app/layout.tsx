@@ -29,13 +29,13 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: site.url,
-    title: "Makvion — Websites, Online Stores & Apps That Win You Customers",
+    title: "Website Design & Web Development Company in India | Makvion",
     description: site.description,
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Makvion — Websites, Online Stores & Apps | Pune, India",
+    title: "Website Design & Web Development Company in India | Makvion",
     description: site.description,
   },
 };

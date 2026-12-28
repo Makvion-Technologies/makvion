@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight, Check as CheckIcon, MessageSquareText, FileTe
 import { Arrow, Button, Container } from "../ui";
 import { BeforeAfter } from "./BeforeAfter";
 import { WhatsAppIcon } from "../WhatsAppIcon";
-import { comparison, concepts, faqs, hours, phoneLink, promises, site, steps, whatsappLink } from "@/lib/site";
+import { clientProjects, comparison, concepts, faqs, hours, phoneLink, promises, site, steps, whatsappLink } from "@/lib/site";
 import { Faq, Marquee } from "../sections";
 
 export function Kicker({ children, dark }: { children: React.ReactNode; dark?: boolean }) {
@@ -17,12 +17,12 @@ export function HeroV5() {
     <section className="relative overflow-hidden bg-cream">
       <div aria-hidden className="bg-grid mask-fade-b pointer-events-none absolute inset-0 opacity-70" />
       <Container className="relative pb-16 pt-32 sm:pt-32">
-        <h1 className="font-display text-[2.3rem] font-extrabold leading-[0.98] tracking-[-0.045em] text-ink sm:text-[5.2rem] lg:text-[6.2rem] lg:max-w-[1150px]">
-          Premium‑agency websites.<br /><span className="text-brand-600">Without the premium‑agency price.</span>
+        <h1 className="font-display text-[2.3rem] font-extrabold leading-[0.98] tracking-[-0.045em] text-ink sm:text-[4.8rem] lg:text-[5.8rem] lg:max-w-[1150px]">
+          Custom websites &amp; online stores<br /><span className="text-brand-600">built for Indian businesses.</span>
         </h1>
         <div className="mt-10 grid gap-8 lg:grid-cols-12 lg:items-end">
           <p className="max-w-xl text-lg leading-relaxed text-muted sm:text-xl lg:col-span-7">
-            We design and build websites, online stores and apps that make your business look like the leader in its market, for far less than big agencies charge. See your new homepage designed <strong className="font-semibold text-ink">free, before you pay a single rupee.</strong>
+            Makvion is a website design and web development company serving businesses across India—delivering premium-agency quality without the big-agency price. See your new homepage designed <strong className="font-semibold text-ink">free, before you pay a single rupee.</strong>
           </p>
           <div className="flex flex-col gap-3 sm:flex-row lg:col-span-5 lg:justify-end">
             <Button href="/contact" size="lg">Get a free quote <Arrow /></Button>
@@ -145,38 +145,71 @@ const palettes = [
   { bg: "bg-gold-200", text: "text-ink", sub: "text-ink/70", chip: "bg-white/60 text-ink ring-ink/10" },
 ];
 export function WorkPanels({ header = true, detailed = false }: { header?: boolean; detailed?: boolean }) {
+  const clientPalettes = [
+    { bg: "bg-brand-950", text: "text-white", sub: "text-white/75", chip: "bg-white/10 text-gold-200 ring-white/20", btnVariant: "gold" as const },
+    { bg: "bg-gold-200", text: "text-ink", sub: "text-ink/75", chip: "bg-white/70 text-ink ring-ink/10", btnVariant: "primary" as const },
+  ];
   return (
     <section className="bg-cream">
       {header && <Container className="py-24 sm:py-32">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <Kicker>Concept work</Kicker>
-            <h2 className="font-display mt-6 max-w-3xl text-[2.5rem] font-extrabold leading-[1] tracking-[-0.035em] sm:text-[4.4rem]">See how your business could look online.</h2>
+            <Kicker>Selected work</Kicker>
+            <h2 className="font-display mt-6 max-w-3xl text-[2.5rem] font-extrabold leading-[1] tracking-[-0.035em] sm:text-[4.4rem]">Real client websites built for Indian businesses.</h2>
           </div>
           <Button href="/work" variant="secondary">View all work <Arrow /></Button>
         </div>
-        <p className="mt-6 max-w-xl text-lg text-muted">Homepage concepts for fictional businesses, clearly labelled. Yours is next, and the first concept is free.</p>
+        <p className="mt-6 max-w-2xl text-lg text-muted">Live client projects across B2B manufacturing and D2C e-commerce, followed by interactive industry showcases. Your homepage concept is free before you pay anything.</p>
       </Container>}
+      {clientProjects.map((proj, i) => {
+        const p = clientPalettes[i % clientPalettes.length];
+        return (
+          <div key={proj.slug} id={detailed ? proj.slug : undefined} className={`block scroll-mt-20 overflow-hidden ${p.bg}`}>
+            <Container className={`grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-12 ${p.text}`}>
+              <div className={`lg:col-span-4 ${i % 2 ? "lg:order-2" : ""}`}>
+                <span className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ring-1 ${p.chip}`}>Live client · {proj.industry}</span>
+                <h3 className="font-display mt-6 text-[2.2rem] font-extrabold leading-[1] tracking-[-0.03em] sm:text-[3.2rem]">{proj.client}</h3>
+                <p className={`mt-4 text-lg leading-relaxed ${p.sub}`}>{proj.summary}</p>
+                <ul className="mt-6 space-y-2">{proj.highlights.map((h) => <li key={h} className="flex items-center gap-2.5 text-[0.95rem] font-medium"><CheckIcon className="h-4 w-4 shrink-0" strokeWidth={3} />{h}</li>)}</ul>
+                <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+                  <Button href={proj.liveUrl} external size="lg" variant={p.btnVariant}>Visit the live site <ArrowUpRight className="h-5 w-5" aria-hidden /><span className="sr-only"> of {proj.client} (opens in a new tab)</span></Button>
+                  <Link href={`/work/${proj.slug}`} className="inline-flex items-center gap-2 font-semibold underline-offset-4 hover:underline">Read case study <ArrowRight className="h-5 w-5" aria-hidden /></Link>
+                </div>
+              </div>
+              <div className={`lg:col-span-8 ${i % 2 ? "lg:order-1" : ""}`}>
+                <a href={proj.liveUrl} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="parallax relative block overflow-hidden rounded-[1.25rem] shadow-[0_50px_100px_-40px_rgba(0,0,0,.6)] ring-1 ring-black/10">
+                  <div className="flex items-center gap-1.5 bg-white/95 px-4 py-2.5">
+                    <span className="h-2 w-2 rounded-full bg-[#e8806f]" /><span className="h-2 w-2 rounded-full bg-gold-300" /><span className="h-2 w-2 rounded-full bg-brand-300" />
+                    <span className="ml-3 hidden truncate rounded-md bg-cream px-3 py-0.5 text-[11px] text-muted ring-1 ring-line sm:inline">{proj.displayHost}</span>
+                  </div>
+                  <div className="relative aspect-[16/10] bg-white">
+                    <Image src={proj.image} alt={`${proj.client} live website homepage screenshot`} fill sizes="(min-width:1024px) 780px, 100vw" loading="eager" className="object-cover object-top" />
+                  </div>
+                </a>
+              </div>
+            </Container>
+          </div>
+        );
+      })}
       {concepts.map((c, i) => {
         const p = palettes[i % palettes.length];
         return (
           <div key={c.slug} id={detailed ? c.slug : undefined} className={`block scroll-mt-20 overflow-hidden ${p.bg}`}>
             <Container className={`grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-12 ${p.text}`}>
               <div className={`lg:col-span-4 ${i % 2 ? "lg:order-2" : ""}`}>
-                <span className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ring-1 ${p.chip}`}>Concept · {c.industry}</span>
+                <span className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ring-1 ${p.chip}`}>Interactive showcase · {c.industry}</span>
                 <h3 className="font-display mt-6 text-[2.2rem] font-extrabold leading-[1] tracking-[-0.03em] sm:text-[3.2rem]">{c.client}</h3>
                 <p className={`mt-4 text-lg leading-relaxed ${p.sub}`}>{c.summary}</p>
                 {detailed && <ul className="mt-6 space-y-2">{c.highlights.map((h) => <li key={h} className="flex items-center gap-2.5 font-medium"><CheckIcon className="h-4 w-4 shrink-0" strokeWidth={3} />{h}</li>)}</ul>}
                 <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
                   <Button href={c.url} external size="lg" variant={i === 2 ? "primary" : "gold"}>Visit the live site <ArrowUpRight className="h-5 w-5" aria-hidden /><span className="sr-only"> of {c.client} (opens in a new tab)</span></Button>
-                  <Link href={detailed ? "/contact" : `/work#${c.slug}`} className="inline-flex items-center gap-2 font-semibold underline-offset-4 hover:underline">{detailed ? "Get a concept like this" : "View concept"} <ArrowRight className="h-5 w-5" aria-hidden /></Link>
+                  <Link href={detailed ? "/contact" : `/work#${c.slug}`} className="inline-flex items-center gap-2 font-semibold underline-offset-4 hover:underline">{detailed ? "Get a site like this" : "View showcase"} <ArrowRight className="h-5 w-5" aria-hidden /></Link>
                 </div>
               </div>
               <div className={`lg:col-span-8 ${i % 2 ? "lg:order-1" : ""}`}>
                 <a href={c.url} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="parallax relative block overflow-hidden rounded-[1.25rem] shadow-[0_50px_100px_-40px_rgba(0,0,0,.6)] ring-1 ring-black/10">
                   <div className="flex items-center gap-1.5 bg-white/95 px-4 py-2.5">
                     <span className="h-2 w-2 rounded-full bg-[#e8806f]" /><span className="h-2 w-2 rounded-full bg-gold-300" /><span className="h-2 w-2 rounded-full bg-brand-300" />
-                    <span className="ml-auto rounded-full bg-gold-100 px-2 py-0.5 text-[0.65rem] font-semibold text-gold-700">Concept</span>
                   </div>
                   <div className="relative aspect-[16/10] bg-white">
                     <Image src={c.image} alt={`${c.client} website homepage, desktop screenshot`} fill sizes="(min-width:1024px) 780px, 100vw" loading="eager" className="object-cover object-top" />

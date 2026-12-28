@@ -2,13 +2,42 @@ import Link from "next/link";
 import { Logo } from "./Logo";
 import { Phone } from "lucide-react";
 import { WhatsAppIcon } from "./WhatsAppIcon";
-import { contactConfig, hours, nav, phoneLink, services, site, whatsappLink } from "@/lib/site";
+import { contactConfig, hours, phoneLink, site, whatsappLink } from "@/lib/site";
 
 export function Footer() {
   const cols = [
-    { title: "Services", links: services.slice(0, 6).map((s) => ({ href: `/services#${s.slug}`, label: s.title })) },
-    { title: "Company", links: [...nav.filter((n) => n.href !== "/contact"), { href: "/industries", label: "Industries" }, { href: "/products", label: "Our products" }] },
-    { title: "Get started", links: [{ href: "/contact", label: "Get a free quote" }, { href: "/contact#call", label: "Book a free call" }, { href: "/privacy", label: "Privacy policy" }, { href: "/terms", label: "Terms of service" }, { href: "/refund-policy", label: "Refund policy" }] },
+    {
+      title: "Services",
+      links: [
+        { href: "/services/business-websites", label: "Business websites" },
+        { href: "/services/ecommerce-websites", label: "E-commerce websites" },
+        { href: "/services/web-applications", label: "Web apps & SaaS" },
+        { href: "/services/website-redesign", label: "Website redesign" },
+        { href: "/services", label: "All services" },
+      ],
+    },
+    {
+      title: "Company & resources",
+      links: [
+        { href: "/work", label: "Client work & portfolio" },
+        { href: "/industries", label: "Industries we serve" },
+        { href: "/guides", label: "Website & SEO guides" },
+        { href: "/faq", label: "FAQs" },
+        { href: "/process", label: "Our process" },
+        { href: "/about", label: "About Makvion" },
+        { href: "/products", label: "Our products" },
+      ],
+    },
+    {
+      title: "Get started",
+      links: [
+        { href: "/contact", label: "Get a free quote" },
+        { href: "/contact#call", label: "Book a free call" },
+        { href: "/privacy", label: "Privacy policy" },
+        { href: "/terms", label: "Terms of service" },
+        { href: "/refund-policy", label: "Refund policy" },
+      ],
+    },
   ];
   return (
     <footer className="relative overflow-hidden border-t border-line bg-gradient-to-b from-cream to-brand-50/60">
@@ -18,7 +47,9 @@ export function Footer() {
           <div className="grid gap-6 lg:grid-cols-2">
             <div>
               <Logo />
-              <p className="mt-5 text-[0.95rem] leading-relaxed text-muted">Websites, online stores and apps with premium-agency quality, quoted well below agency rates. Based in Pune, working with clients worldwide.</p>
+              <p className="mt-5 text-[0.95rem] leading-relaxed text-muted">
+                Custom websites, e-commerce stores, web apps and Android apps for businesses across India. Registered in Pune, serving clients pan-India and worldwide.
+              </p>
             </div>
             <div className="lg:self-end lg:text-right">
               <a href={`mailto:${site.email}`} className="inline-block font-semibold text-brand-700 hover:underline">{site.email}</a>
@@ -45,7 +76,7 @@ export function Footer() {
             <p className="font-semibold text-ink">Registered office</p>
             <address className="mt-1 not-italic leading-relaxed">{site.address}</address>
           </div>
-          <p className="lg:self-end lg:text-right">© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+          <p className="lg:self-end lg:text-right">© {new Date().getFullYear()} {site.name} LLP. All rights reserved.</p>
         </div>
         <p aria-hidden className="font-display pointer-events-none mt-10 select-none bg-gradient-to-b from-brand-600/15 to-transparent bg-clip-text text-center text-[22vw] font-extrabold leading-[0.8] tracking-tighter text-transparent lg:text-[15rem]">makvion</p>
       </div>

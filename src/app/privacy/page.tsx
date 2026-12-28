@@ -7,8 +7,9 @@ import { GrievanceBlock } from "@/components/LegalContact";
 
 export const metadata: Metadata = pageMeta({
   path: "/privacy",
-  title: "Privacy Policy | Makvion Technologies",
-  description: "How Makvion Technologies collects, uses, stores and protects personal data under the IT Act 2000 and DPDP Act 2023 and how to reach our Grievance Officer.",
+  title: "Privacy Policy | Makvion Technologies LLP, India",
+  description:
+    "Read how Makvion Technologies LLP collects, uses, and protects your contact and website information under Indian privacy standards and DPDP guidelines.",
   keywords: [],
 });
 

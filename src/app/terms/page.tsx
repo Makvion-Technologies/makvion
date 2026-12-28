@@ -7,8 +7,9 @@ import { ADDRESS } from "@/components/LegalContact";
 
 export const metadata: Metadata = pageMeta({
   path: "/terms",
-  title: "Terms of Service | Makvion Technologies",
-  description: "The terms for using makvion.com and working with Makvion Technologies: quotes, milestone payments, ownership, support, confidentiality and Indian law.",
+  title: "Terms of Service | Makvion Technologies LLP, India",
+  description:
+    "Terms of Service governing website usage and custom web design, e-commerce, and app development engagements with Makvion Technologies LLP in India.",
   keywords: [],
 });
 

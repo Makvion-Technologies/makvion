@@ -10,9 +10,10 @@ import { hours, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   path: "/about",
-  title: "About Makvion: Web & App Studio in Pune, India",
-  description: "Makvion Technologies is a design and engineering studio in Pune, Maharashtra, building websites, web apps, SaaS and Android apps for India and the world.",
-  keywords: ["web design studio Pune", "software development company Pune", "IT company Pimpri Chinchwad", "web agency India"],
+  title: "About Makvion Technologies | Web Agency in India",
+  description:
+    "Makvion Technologies LLP (Pune, India) builds fast websites, D2C stores, web apps and Android apps for businesses across India with full code ownership.",
+  keywords: ["about Makvion Technologies", "Makvion Technologies LLP", "web development agency India"],
 });
 
 export default function AboutPage() {

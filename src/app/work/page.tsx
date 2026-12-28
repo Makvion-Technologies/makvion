@@ -8,9 +8,15 @@ import { WorkDetail } from "@/components/WorkDetail";
 
 export const metadata: Metadata = pageMeta({
   path: "/work",
-  title: "Website Design Portfolio & Concept Projects | Makvion",
-  description: "Explore Makvion concept projects for a dental clinic, a restaurant and a D2C clothing brand, each clearly labelled as a concept, with what we built and why.",
-  keywords: ["website design portfolio", "web design examples India", "dental clinic website design", "restaurant website design", "clothing brand ecommerce website"],
+  title: "Website Design Portfolio & Client Work | Makvion India",
+  description:
+    "Explore live Indian client websites built by Makvion—Indian Vibratory System (B2B) and Craftora (D2C)—plus interactive industry website showcases.",
+  keywords: [
+    "website design portfolio India",
+    "Indian web design agency work",
+    "B2B manufacturing website portfolio",
+    "D2C storefront portfolio India",
+  ],
 });
 
 export default function WorkPage() {
@@ -22,7 +28,7 @@ export default function WorkPage() {
         <Container className="relative pb-20 pt-32 sm:pb-28 sm:pt-24">
           <Kicker>Work</Kicker>
           <h1 className="font-display mt-8 max-w-5xl text-[2.7rem] font-extrabold leading-[0.98] tracking-[-0.045em] sm:text-[4.8rem] lg:text-[5.8rem]">
-            See how your business <span className="text-brand-600">could look online.</span>
+            Real client websites &amp; <span className="text-brand-600">industry showcases.</span>
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">Three concept projects for fictional Indian businesses, shown in detail: the brief, the problem, what we built and why. Every one is clearly labelled as a concept.</p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">

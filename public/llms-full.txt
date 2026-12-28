@@ -1,0 +1,72 @@
+# Makvion Technologies LLP — Complete Company & Service Overview
+
+Makvion Technologies LLP (LLPIN: ACX-9309) is an Indian website design, e-commerce development, custom web application, and Android app development company registered in Pune, Maharashtra, serving growing businesses across all of India (including Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and Tier-2/Tier-3 cities).
+
+## Contact & Registered Details
+- Brand Name: Makvion Technologies (short name: Makvion)
+- Legal Entity: Makvion Technologies LLP
+- LLPIN: ACX-9309
+- Website: https://makvion.com
+- Email: contact@makvion.com
+- Phone & WhatsApp: +91 74992 83045
+- Hours: Monday to Saturday, 10:00 AM – 7:00 PM IST
+- Registered Office: Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli, Pune 411062, Maharashtra, India
+
+## How Makvion Works
+1. Discuss: Free consultation call or WhatsApp chat to understand business goals, customers, and budget.
+2. Proposal & Quote: Clear written, fixed, itemised proposal with scope and timeline. No public one-size pricing tables because every business scope differs.
+3. Design First: Key screens (starting with a free homepage design concept) are designed and approved by the client before development starts.
+4. Build in Milestones: Live preview links shared at every milestone; payments are milestone-based via UPI or bank transfer (NEFT/IMPS/RTGS), or Dodo Payments card links when needed.
+5. Launch & Support: Domain, hosting, analytics, Search Console, and technical SEO connected; full ownership of code, design, and domain handed over to the client, with optional ongoing maintenance.
+
+## Core Services (Pan-India)
+### 1. Business Websites (https://makvion.com/services/business-websites)
+- Custom design (no generic templates), mobile-first performance for Indian 4G/5G connections, on-page & technical SEO, clean URL architecture, sitemap, structured data, and clear call/WhatsApp/enquiry CTAs.
+- Typical timeline: 2–3 weeks from approved design.
+
+### 2. E-Commerce Websites & D2C Storefronts (https://makvion.com/services/ecommerce-websites)
+- Fast product catalogue and variant pages, Razorpay UPI/card/net-banking/COD checkout or lightweight cart-to-WhatsApp UPI order flows, order management, and mobile-first UX built for Indian shoppers.
+- Typical timeline: 3–6 weeks.
+
+### 3. Custom Web Applications & SaaS MVPs (https://makvion.com/services/web-applications)
+- Authentication, role-based access, subscriptions/payments, dashboards, admin panels, and cloud hosting (Next.js, React, TypeScript, Postgres/Prisma, Cloudflare, Vercel).
+- Typical timeline: 5–10 weeks.
+
+### 4. Website Redesign & Speed Upgrade (https://makvion.com/services/website-redesign)
+- Converting slow, outdated, or non-mobile-friendly websites into modern, fast, SEO-ready sites while preserving existing URL equity with proper redirects and Core Web Vitals optimization.
+- Typical timeline: 2–4 weeks.
+
+### 5. Additional Services (https://makvion.com/services)
+- Android Apps (typically 5–10 weeks)
+- Conversion-Focused Landing Pages for Google/Meta Ads (typically 1 week)
+- Technical SEO & Google Business Profile Setup (1–2 weeks)
+- Ongoing Support & Maintenance with uptime, SSL, and domain monitoring via Websites With Punch
+
+## Live Client Projects
+### Indian Vibratory System (IVS)
+- Live URL: https://indianvibratorysystem.com/
+- Case Study: https://makvion.com/work/indian-vibratory-system
+- Sector: Industrial Manufacturing & Automation (B2B), serving India & worldwide
+- Summary: Fast light-theme B2B manufacturing website showcasing custom vibratory bowl feeders (200–600 mm in Cylindrical, Conical, Step, and Rotary types), linear feeders (150–400 mm), stock feeders, elevators, and singling/automation units. Includes an annotated bowl-feeder diagram, component/industry capability sections, direct WhatsApp-your-component and tap-to-call RFQ flows, technical SEO, and Cloudflare Pages hosting.
+
+### Craftora
+- Live URL: https://gowithcraftora.com/
+- Case Study: https://makvion.com/work/craftora
+- Sector: D2C Handmade Crafts, DIY Art Kits & Gifting, delivering across India
+- Summary: Mobile-first D2C online storefront for handmade DIY art kits for kids, 2027 activity calendars, handmade scrunchies, beaded bag charms, Diwali décor, and personalised return gifts. Features category browsing, product pages with instant variant photo switching, a shopping cart and customer details form that creates a pre-filled WhatsApp order for UPI confirmation, and edge hosting on Cloudflare Workers.
+
+## In-House Software Products (https://makvion.com/products)
+- Websites With Punch (https://websiteswithpunch.com): Uptime monitoring, SSL certificate expiry tracking, and domain expiry reminders.
+- Lost Seahorse (https://lostseahorse.com): Playful browser typing-speed game with timed and word-count modes.
+
+## Key Buyer Guides
+- Website Design Cost in India: https://makvion.com/guides/website-cost-india
+- How to Choose a Web Design Company in India: https://makvion.com/guides/how-to-choose-web-design-company-india
+- Small Business Website Checklist for India: https://makvion.com/guides/small-business-website-checklist-india
+- How to Build an SEO-Ready Website in India: https://makvion.com/guides/seo-ready-website-india
+
+## Frequently Asked Questions (https://makvion.com/faq)
+- Does Makvion work with businesses outside Pune and Maharashtra? Yes. Makvion works with businesses across all of India—Mumbai, Delhi NCR, Bengaluru, Hyderabad, Chennai, Ahmedabad, Surat, Jaipur, and smaller cities—entirely online over calls, WhatsApp, and live preview links.
+- Why doesn't Makvion list fixed prices on its website? Every business scope is different; Makvion shares a fixed, written, itemised quote after a free consultation call so clients only pay for what they need.
+- Do clients own their website, code, and domain? Yes. Upon project completion, full ownership of source code, design, content, domain, and hosting accounts belongs to the client with zero lock-in.
+- How do payments work? Milestone-based payments via UPI or bank transfer (NEFT/IMPS/RTGS), with design approval before development begins.

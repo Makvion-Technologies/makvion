@@ -12,12 +12,6 @@ export const metadata = pageMeta(
   "/faq",
 );
 
-const faqLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.flatMap((g) => g.items).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-};
-
 export default function FaqPage() {
   return (
     <>
@@ -37,7 +31,6 @@ export default function FaqPage() {
         </div>
       </section>
       <CtaBand />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, "\\u003c") }} />
     </>
   );
 }

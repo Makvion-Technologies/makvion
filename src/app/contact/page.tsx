@@ -11,9 +11,10 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
 export const metadata: Metadata = pageMeta({
   path: "/contact",
-  title: "Contact Makvion: Free Website Quote in Pune & India",
-  description: "Get a free quote for your website, online store or app. Call or WhatsApp +91 74992 83045 or email contact@makvion.com. Mon-Sat, 10am-7pm IST, Pune, India.",
-  keywords: ["website quote Pune", "contact web developer Pune", "hire web developer India", "website design cost enquiry"],
+  title: "Contact Makvion | Get a Free Website Quote in India",
+  description:
+    "Request a free website quote or 20-minute consultation with Makvion Technologies. Serving businesses across India via call, WhatsApp, and email.",
+  keywords: ["contact Makvion Technologies", "free website quote India", "hire web design company India"],
 });
 
 export default function ContactPage() {

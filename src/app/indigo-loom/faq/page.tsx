@@ -9,7 +9,6 @@ export const metadata = pageMeta("FAQ", "Answers about payment, cash on delivery
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, "-").replace(/-$/, "");
 
 export default function Faq() {
-  const jsonLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.flatMap((g) => g.items).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (
     <>
       <PageHead kicker="Help" title="Questions," italic="answered" intro="Can't find what you need? We're on WhatsApp, Monday to Saturday." crumbs={[{ label: "FAQ" }]} />
@@ -31,7 +30,6 @@ export default function Faq() {
           </div>
         </div>
       </div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     </>
   );
 }
