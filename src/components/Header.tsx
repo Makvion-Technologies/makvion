@@ -16,23 +16,26 @@ const SERVICE_MENU_GROUPS = [
       { href: "/services/shopify-ecommerce", label: "Shopify, Dukaan & Platforms", note: "Shopify, Dukaan, Wix, Webflow" },
       { href: "/services/ecommerce-websites", label: "Custom E-Commerce Stores", note: "Next.js D2C & WhatsApp UPI" },
       { href: "/services/website-redesign", label: "Website Redesign & Updates", note: "Modernise, speed up & maintain" },
-      { href: "/services/web-applications", label: "Web & Android Apps", note: "Dashboards, portals & SaaS MVPs" },
     ],
   },
   {
     title: "SEO, GEO & Google",
     links: [
-      { href: "/services/seo-services", label: "Complete SEO Services", note: "Technical, on-page & speed SEO" },
+      { href: "/services/seo-services", label: "Complete SEO Services", note: "On-page, local & pan-India SEO" },
+      { href: "/services/seo-services", label: "Technical SEO & Speed Audits", note: "Core Web Vitals, crawl & schema" },
       { href: "/services/geo-ai-search", label: "GEO & AI Search", note: "ChatGPT, Perplexity & Gemini" },
-      { href: "/services/google-business-profile", label: "Google Business Profile", note: "Google Maps & Local SEO" },
+      { href: "/services/google-business-profile", label: "Google Business Profile", note: "Google Maps, reviews & local rank" },
+      { href: "/services/website-redesign", label: "Monthly Care & SEO Retainers", note: "Ongoing updates, fixes & tracking" },
     ],
   },
   {
-    title: "Automation & Digital Ops",
+    title: "Automation, Apps & Ops",
     links: [
       { href: "/services/social-whatsapp-automation", label: "Social & WhatsApp Automation", note: "Insta Comment-to-DM & WhatsApp" },
       { href: "/services/social-media-management", label: "Social Media Management", note: "Instagram, Facebook, LinkedIn" },
-      { href: "/services/digital-operations", label: "Directories & Digital Ops", note: "IndiaMART, Amazon/Flipkart, Email" },
+      { href: "/services/digital-operations", label: "Amazon, Flipkart & Catalogs", note: "Seller setup & product listings" },
+      { href: "/services/digital-operations", label: "Directories, Email & CRM Ops", note: "IndiaMART, Workspace & lead sheets" },
+      { href: "/services/web-applications", label: "Web & Android Apps", note: "Dashboards, portals & SaaS MVPs" },
     ],
   },
 ];
@@ -149,11 +152,11 @@ export function Header() {
                               {group.links.map((item) => {
                                 const itemActive = pathname === item.href;
                                 return (
-                                  <li key={item.href}>
+                                  <li key={item.label}>
                                     <Link
                                       href={item.href}
                                       onClick={() => setServicesOpen(false)}
-                                      className={`block rounded-lg px-2.5 py-2 transition-colors ${
+                                      className={`block cursor-pointer rounded-lg px-2.5 py-2 transition-colors ${
                                         itemActive
                                           ? "bg-brand-50 text-brand-700"
                                           : "hover:bg-cream"
@@ -269,10 +272,10 @@ export function Header() {
                           </p>
                           <ul className="mt-2 space-y-1.5">
                             {group.links.map((item) => (
-                              <li key={item.href}>
+                              <li key={item.label}>
                                 <Link
                                   href={item.href}
-                                  className="block py-1 text-[0.95rem] font-medium text-ink hover:text-brand-700"
+                                  className="block cursor-pointer py-1 text-[0.95rem] font-medium text-ink hover:text-brand-700"
                                 >
                                   {item.label}
                                 </Link>
