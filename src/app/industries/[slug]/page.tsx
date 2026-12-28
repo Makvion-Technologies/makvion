@@ -110,7 +110,7 @@ export default async function IndustryLandingPage({ params }: { params: Promise<
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-white/75">{ind.featuredProject.summary}</p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
-              <Button href={ind.featuredProject.liveUrl} external variant="gold" size="lg">
+              <Button href={ind.featuredProject.liveUrl} external rel={ind.featuredProject.liveUrl.startsWith("/") ? "nofollow noopener noreferrer" : "noopener noreferrer"} variant="gold" size="lg">
                 Visit the live site <ArrowUpRight className="h-5 w-5" aria-hidden />
               </Button>
               <Link href={ind.featuredProject.caseStudyPath} className="font-semibold text-gold-200 underline underline-offset-4">

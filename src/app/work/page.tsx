@@ -8,7 +8,7 @@ import { WorkDetail } from "@/components/WorkDetail";
 
 export const metadata: Metadata = pageMeta({
   path: "/work",
-  title: "Website Design Portfolio & Client Work | Makvion India",
+  title: "Website Design Portfolio & Client Work India | Makvion",
   description:
     "Explore live Indian client websites built by Makvion—Indian Vibratory System (B2B) and Craftora (D2C)—plus interactive industry website showcases.",
   keywords: [

@@ -152,7 +152,7 @@ function Intro({ c, n, dark }: { c: C; n: number; dark?: boolean }) {
       <p className={`text-sm font-semibold ${dark ? "text-white/60" : "text-muted"}`}>{String(n).padStart(2, "0")} · Interactive industry showcase · {c.industry}</p>
       <h3 className="font-display mt-4 text-[2.4rem] font-extrabold leading-[1] tracking-[-0.035em] sm:text-[3.4rem]">{c.client}</h3>
       <p className={`mt-5 max-w-xl text-lg leading-relaxed ${dark ? "text-white/75" : "text-muted"}`}>{c.title}.</p>
-      <Button href={c.url} external size="lg" variant={dark ? "gold" : "primary"} className="mt-7">Visit the live site <Arrow /><span className="sr-only"> of {c.client} (opens in a new tab)</span></Button>
+      <Button href={c.url} external rel="nofollow noopener noreferrer" size="lg" variant={dark ? "gold" : "primary"} className="mt-7">Visit the live site <Arrow /><span className="sr-only"> of {c.client} (opens in a new tab)</span></Button>
     </div>
   );
 }

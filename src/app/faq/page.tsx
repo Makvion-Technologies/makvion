@@ -9,7 +9,7 @@ import { Faq } from "@/components/sections";
 
 export const metadata: Metadata = pageMeta({
   path: "/faq",
-  title: "Website Design & Development FAQs | Makvion India",
+  title: "Website Design & Development FAQs for India | Makvion",
   description:
     "Answers to common questions about Makvion's website design process, timelines, milestone payments, SEO & GEO, code ownership, and pan-India collaboration.",
   keywords: [

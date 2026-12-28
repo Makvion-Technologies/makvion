@@ -41,6 +41,11 @@
 ## Company & Products
 - [Our 5-Step Process](https://makvion.com/process)
 - [About Makvion Technologies](https://makvion.com/about)
-- [Our Software Products](https://makvion.com/products): Websites With Punch (https://websiteswithpunch.com) and Lost Seahorse (https://lostseahorse.com)
+- [Our Software Products](https://makvion.com/products): Websites With Punch (https://www.websiteswithpunch.com/) and Lost Seahorse (https://www.lostseahorse.com/solo)
 - [Contact & Free Quote](https://makvion.com/contact)
 - [Full Machine-Readable Overview](https://makvion.com/llms-full.txt)
+
+## Official Profiles
+- LinkedIn: https://www.linkedin.com/company/makvion-technologies
+- IndiaMART: https://www.indiamart.com/makvion-technologies
+- GitHub: https://github.com/Makvion-Technologies

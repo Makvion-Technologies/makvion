@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Makvion Technologies",
     short_name: "Makvion",
-    description: "Websites, online stores, web apps and Android apps for businesses in India and worldwide.",
+    description: "Websites, online stores, web apps and Android apps for businesses across India.",
     start_url: "/",
     display: "browser",
     background_color: "#faf8f3",

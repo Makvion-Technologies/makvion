@@ -12,8 +12,14 @@ export const site = {
   addressParts: { street: "Flat No 809, Luxury Square, GAT No 606 P, Jadhavwadi, Chikhali, Haveli", locality: "Pune", region: "Maharashtra", postalCode: "411062", country: "IN" },
   description:
     "Makvion Technologies LLP is a website design and web development company in India building fast business websites, e-commerce stores, web apps and Android apps for businesses across India.",
-  // TODO: add LinkedIn when ready.
-  linkedin: null as string | null,
+  linkedin: "https://www.linkedin.com/company/makvion-technologies",
+  indiamart: "https://www.indiamart.com/makvion-technologies",
+  github: "https://github.com/Makvion-Technologies",
+  sameAs: [
+    "https://www.linkedin.com/company/makvion-technologies",
+    "https://www.indiamart.com/makvion-technologies",
+    "https://github.com/Makvion-Technologies",
+  ],
 };
 
 // WhatsApp / phone CTA. Numbers in international format without "+" or spaces.
@@ -176,7 +182,7 @@ export const industries: Industry[] = [
   {
     slug: "ecommerce",
     name: "D2C brands & e-commerce",
-    summary: "More completed checkouts and repeat buyers. For D2C brands and retailers selling across India and beyond.",
+    summary: "More completed checkouts and repeat buyers. For D2C brands and retailers selling across India.",
     needs: ["Razorpay / UPI checkout", "Fast product pages", "Inventory-friendly admin"],
     image: "/images/ind-clothing-store.jpg",
   },
@@ -185,7 +191,7 @@ export const industries: Industry[] = [
     name: "Manufacturers & B2B",
     summary: "Win bigger buyers with a site that looks as solid as your factory. For manufacturers, exporters, traders and suppliers.",
     needs: ["Product catalogues & spec sheets", "RFQ / bulk-enquiry forms", "Internal tools & Android apps"],
-    image: "/images/real-estate.jpg",
+    image: "/images/ind-manufacturing.jpg",
   },
   {
     slug: "startups",
@@ -209,7 +215,7 @@ export type Product = {
 export const products: Product[] = [
   {
     name: "Websites With Punch",
-    url: "https://websiteswithpunch.com",
+    url: "https://www.websiteswithpunch.com/",
     tagline: "Know your website is down before your customers do",
     description:
       "Know the moment a website goes down, an SSL certificate is about to expire, or a domain needs renewing — before your customers notice.",
@@ -218,7 +224,7 @@ export const products: Product[] = [
   },
   {
     name: "Lost Seahorse",
-    url: "https://lostseahorse.com",
+    url: "https://www.lostseahorse.com/solo",
     tagline: "Get faster at typing, one playful test at a time",
     description:
       "A playful typing-speed game. Pick a timed or word-count test, add punctuation or numbers, choose a difficulty — and feed your seahorse as you improve.",
@@ -257,12 +263,12 @@ export const clientProjects: ClientProject[] = [
     shortName: "IVS",
     industry: "Manufacturing & Industrial B2B",
     category: "B2B Manufacturing Website",
-    location: "Pune · Supplying across India & worldwide",
+    location: "Pune · Supplying across India",
     liveUrl: "https://indianvibratorysystem.com/",
     displayHost: "indianvibratorysystem.com",
     title: "Fast B2B manufacturing website for custom vibratory bowl feeders & automation systems",
     summary:
-      "Indian Vibratory System manufactures custom vibratory bowl feeders (200–600 mm), linear feeders (150–400 mm), stock feeders, elevators, and singling units for buyers across India and worldwide. We built a fast, light-theme B2B website structured around real buyer specs and instant WhatsApp and phone enquiries.",
+      "Indian Vibratory System manufactures custom vibratory bowl feeders (200–600 mm), linear feeders (150–400 mm), stock feeders, elevators, and singling units for industrial buyers across India. We built a fast, light-theme B2B website structured around real buyer specs and instant WhatsApp and phone enquiries.",
     image: "/images/work/ivs-home.webp",
     mobileImage: "/images/work/ivs-mobile.webp",
     stack: ["Static HTML/CSS/JS", "Cloudflare Pages", "Technical SEO & Schema", "WhatsApp & Phone Enquiry Flow"],
@@ -285,7 +291,7 @@ export const clientProjects: ClientProject[] = [
       { title: "Built for pan-India & export search", body: "Clean technical SEO, fast light-theme load times on 4G, and dedicated product sections designed for industrial Google searches." },
     ],
     outcome:
-      "Indian Vibratory System now has a fast, credible B2B web presence live at indianvibratorysystem.com that presents their full five-line automation range clearly to industrial buyers across India and international markets.",
+      "Indian Vibratory System now has a fast, credible B2B web presence live at indianvibratorysystem.com that presents their full five-line automation range clearly to industrial buyers across India.",
   },
   {
     slug: "craftora",
@@ -392,7 +398,7 @@ export const faqs = [
   { q: "Why don't you list prices on the website?", a: "A five-page site for a clinic and a store with 500 products are very different jobs. Instead of a one-size price, we listen first and send a fixed, itemised quote, so you only pay for what you actually need." },
   { q: "How do payments work?", a: "Payments are milestone-based: a part to start, and the rest in stages as work is delivered and approved. Indian clients pay by UPI or bank transfer. When needed, you can also pay by card or online through a secure Dodo Payments link." },
   { q: "What if I don't like the design?", a: "You approve the design before we build. We design your key pages first and revise them with you. Development starts only once you're happy." },
-  { q: "When can I reach you?", a: "We're available Monday to Saturday, 10am–7pm IST. We work with clients worldwide, so if you're in another time zone, just tell us and we'll find a call time that works." },
+  { q: "When can I reach you?", a: "We're available Monday to Saturday, 10am–7pm IST. We work with businesses across India and can schedule a call or WhatsApp chat at a time that suits you." },
   { q: "How long does a project take?", a: "Landing pages usually take about a week and business websites 2–3 weeks from approved design. E-commerce stores, web apps and Android apps usually take 3–10 weeks depending on scope." },
   { q: "Do I own the website and the code?", a: "Yes. Once the project is paid for, the code, design, content and domain are yours. We hand over all accounts and access, or keep maintaining it for you if you prefer." },
   { q: "Do you provide support after launch?", a: "Yes. Every project includes a period of post-launch support, and we offer ongoing maintenance for updates, backups, monitoring and edits." },
@@ -414,7 +420,7 @@ export const capabilities = [
 ];
 
 // Our working hours, in India Standard Time.
-export const hours = { label: "Monday–Saturday, 10am–7pm IST", short: "Mon–Sat · 10am–7pm IST", global: "We work with clients worldwide and can schedule calls across time zones." };
+export const hours = { label: "Monday–Saturday, 10am–7pm IST", short: "Mon–Sat · 10am–7pm IST", global: "Serving businesses across all Indian cities, towns and states." };
 
 // Hero offer: honest risk-reversal commitments (no stats, no clients claimed).
 export const promises = [

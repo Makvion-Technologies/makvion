@@ -62,7 +62,7 @@ export const serviceLandings: ServiceLanding[] = [
       {
         slug: "/work/indian-vibratory-system",
         title: "Indian Vibratory System (IVS)",
-        summary: "Fast B2B manufacturing website for custom vibratory bowl feeders and automation units, serving buyers across India and worldwide.",
+        summary: "Fast B2B manufacturing website for custom vibratory bowl feeders and automation units, built for industrial buyers across India.",
         liveUrl: "https://indianvibratorysystem.com/",
         type: "client",
       },
@@ -96,7 +96,7 @@ export const serviceLandings: ServiceLanding[] = [
   {
     slug: "ecommerce-websites",
     navLabel: "E-commerce websites",
-    metaTitle: "E-Commerce Website Development in India | Makvion",
+    metaTitle: "Custom E-Commerce Store Development India | Makvion",
     metaDescription:
       "Custom e-commerce and D2C storefront development in India with fast product pages, Razorpay UPI/COD or WhatsApp checkout. Request a free quote.",
     keywords: [
@@ -162,7 +162,7 @@ export const serviceLandings: ServiceLanding[] = [
       },
       {
         q: "How fast will our product pages load on mobile data?",
-        a: "We serve modern WebP/AVIF images and lean frontend code on global edge infrastructure so product pages open quickly on 4G across India.",
+        a: "We serve modern WebP/AVIF images and lean frontend code on edge CDN infrastructure so product pages open quickly on 4G across India.",
       },
     ],
   },
@@ -194,7 +194,7 @@ export const serviceLandings: ServiceLanding[] = [
     deliverables: [
       { title: "Product scoping & UX flows", body: "Clear user journeys, database schema, and screen wireframes agreed before engineering starts." },
       { title: "Authentication & role-based access", body: "Secure logins, team permissions, and admin panels built cleanly from day one." },
-      { title: "Payments & subscription billing", body: "Razorpay for Indian customers or international card billing integrations when your product sells globally." },
+      { title: "Payments & subscription billing", body: "Razorpay, UPI Autopay, and card billing integrations built cleanly for Indian SaaS and web app subscriptions." },
       { title: "Modern TypeScript & cloud stack", body: "Next.js, React, TypeScript, Postgres/Prisma, and reliable cloud deployment on Vercel or Cloudflare." },
       { title: "Milestone previews you can click", body: "Test real working features on a live staging link at every milestone instead of waiting until the final week." },
       { title: "Clean handover & documentation", body: "Readable repository, environment setup notes, and full IP ownership transferred to your team." },
@@ -209,7 +209,7 @@ export const serviceLandings: ServiceLanding[] = [
         slug: "/products",
         title: "Websites With Punch",
         summary: "Makvion's own SaaS monitoring platform for website uptime, SSL expiry, and domain renewal alerts.",
-        liveUrl: "https://websiteswithpunch.com",
+        liveUrl: "https://www.websiteswithpunch.com/",
         type: "client",
       },
       {
@@ -361,7 +361,7 @@ export const industryLandings: IndustryLanding[] = [
     mustHaves: [
       { title: "Spec-first product & capability pages", body: "Clear diameter ranges, capacities, materials, and machine types structured so engineers find answers in seconds." },
       { title: "Direct WhatsApp & RFQ enquiry flows", body: "One-tap WhatsApp buttons for sending part photos or drawings, paired with clean quote request forms and tap-to-call numbers." },
-      { title: "National & export technical SEO", body: "Dedicated product pages and structured markup built to rank for high-intent B2B searches across India and global markets." },
+      { title: "Pan-India B2B technical SEO", body: "Dedicated product pages and structured markup built to rank for high-intent industrial and B2B searches across India." },
       { title: "Fast, credible light-theme design", body: "Clean engineering typography and crisp product visuals that load quickly on factory-floor mobile networks." },
     ],
     featuredProject: {
@@ -392,7 +392,7 @@ export const industryLandings: IndustryLanding[] = [
   {
     slug: "d2c-ecommerce",
     name: "D2C Brands & E-Commerce",
-    metaTitle: "D2C Brand & E-Commerce Website Design India | Makvion",
+    metaTitle: "D2C Brand Storefront Design for India | Makvion",
     metaDescription:
       "Custom D2C storefront and e-commerce design for Indian brands. Variant photo switching, Razorpay UPI/COD or WhatsApp checkout, built for mobile.",
     keywords: [
@@ -898,7 +898,7 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "Do you work with clients across India or only in Pune?",
-        a: "We work with businesses across all of India—including Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and Tier-2/Tier-3 cities—as well as international clients. Our registered office is in Pune, Maharashtra.",
+        a: "We work with businesses across all of India—including Mumbai, Delhi NCR, Bengaluru, Hyderabad, Pune, Chennai, Ahmedabad, Surat, Jaipur, and Tier-2/Tier-3 cities. Our registered office is in Pune, Maharashtra.",
       },
       {
         q: "Do I own my website, domain, and source code after launch?",

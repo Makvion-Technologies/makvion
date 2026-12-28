@@ -48,7 +48,7 @@ export function Footer() {
             <div>
               <Logo />
               <p className="mt-5 text-[0.95rem] leading-relaxed text-muted">
-                Custom websites, e-commerce stores, web apps and Android apps for businesses across India. Registered in Pune, serving clients pan-India and worldwide.
+                Custom websites, e-commerce stores, web apps and Android apps for businesses across India. Registered in Pune, Maharashtra.
               </p>
             </div>
             <div className="lg:self-end lg:text-right">
@@ -58,6 +58,11 @@ export function Footer() {
                 {whatsappLink && <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-ink"><WhatsAppIcon className="h-4 w-4 text-brand-500" />WhatsApp us</a>}
               </p>
               <p className="mt-2 text-sm text-muted">{hours.label}</p>
+              <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium text-muted lg:justify-end">
+                <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-brand-700">LinkedIn</a>
+                <a href={site.indiamart} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-brand-700">IndiaMART</a>
+                <a href={site.github} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-brand-700">GitHub</a>
+              </p>
             </div>
           </div>
           <div className="grid gap-10 border-t border-line pt-10 sm:grid-cols-3">

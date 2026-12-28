@@ -136,7 +136,7 @@ export default async function ServiceLandingPage({ params }: { params: Promise<{
                   <p className="mt-3 text-[0.96rem] leading-relaxed text-muted">{rw.summary}</p>
                 </div>
                 <div className="mt-6 flex flex-wrap items-center gap-5">
-                  <a href={rw.liveUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-semibold text-brand-700 underline underline-offset-4">
+                  <a href={rw.liveUrl} target="_blank" rel={rw.liveUrl.startsWith("/") ? "nofollow noopener noreferrer" : "noopener noreferrer"} className="inline-flex items-center gap-1.5 font-semibold text-brand-700 underline underline-offset-4">
                     Visit live site <ArrowUpRight className="h-4 w-4" aria-hidden />
                   </a>
                   <Link href={rw.slug} className="font-semibold text-ink underline underline-offset-4">

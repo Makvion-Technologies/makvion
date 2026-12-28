@@ -16,11 +16,13 @@ export function HeroV5() {
   return (
     <section className="relative overflow-hidden bg-cream">
       <div aria-hidden className="bg-grid mask-fade-b pointer-events-none absolute inset-0 opacity-70" />
-      <Container className="relative pb-16 pt-32 sm:pt-32">
-        <h1 className="font-display text-[2.3rem] font-extrabold leading-[0.98] tracking-[-0.045em] text-ink sm:text-[4.8rem] lg:text-[5.8rem] lg:max-w-[1150px]">
-          Websites &amp; online stores<br /><span className="text-brand-600">built for Indian businesses.</span>
+      <Container className="relative pb-12 pt-28 sm:pt-28">
+        <h1 className="font-display text-[2.2rem] font-extrabold leading-[1.02] tracking-[-0.045em] text-ink sm:text-[4.1rem] lg:text-[4.85rem] lg:max-w-[1150px]">
+          Websites &amp; online stores<br />
+          <span className="text-brand-600">built for Indian businesses,</span><br />
+          without agency prices.
         </h1>
-        <div className="mt-10 grid gap-8 lg:grid-cols-12 lg:items-end">
+        <div className="mt-7 grid gap-8 lg:grid-cols-12 lg:items-end">
           <p className="max-w-xl text-lg leading-relaxed text-muted sm:text-xl lg:col-span-7">
             Makvion is a website design and web development company serving businesses across India—delivering premium-agency quality without the big-agency price. See your new homepage designed <strong className="font-semibold text-ink">free, before you pay a single rupee.</strong>
           </p>
@@ -68,7 +70,7 @@ function IndustryChip({ icon: I, name, line }: (typeof whoFor)[number]) {
 
 export function PeopleBand() {
   return (
-    <section className="overflow-hidden bg-white py-24 sm:py-36">
+    <section className="overflow-hidden bg-white py-24 sm:py-36 [content-visibility:auto] [contain-intrinsic-size:1px_1100px]">
       <Container>
         <div className="reveal">
           <div className="flex flex-wrap items-end justify-between gap-6">
@@ -83,7 +85,7 @@ export function PeopleBand() {
 
         <div className="mt-14 grid gap-4 sm:gap-5 md:grid-cols-12">
           <div className="reveal relative min-h-[26rem] overflow-hidden rounded-[1.75rem] md:col-span-7 md:row-span-2 md:min-h-[36rem]">
-            <Image src="/images/shop-owner.jpg" alt="A shopkeeper standing in his drinks and grocery stall" fill sizes="(min-width:768px) 680px, 100vw" className="object-cover" loading="eager" />
+            <Image src="/images/shop-owner.jpg" alt="A shopkeeper standing in his drinks and grocery stall" fill sizes="(min-width:768px) 680px, 100vw" className="object-cover" />
             <span className="absolute left-5 top-5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-ink shadow-md">Kirana & retail</span>
             <div className="float-1 absolute bottom-5 left-5 right-5 max-w-xs rounded-2xl bg-white p-4 shadow-[0_20px_40px_-15px_rgba(15,41,37,.45)] sm:bottom-8 sm:left-8">
               <div className="flex items-center gap-3">
@@ -95,7 +97,7 @@ export function PeopleBand() {
           </div>
 
           <div className="reveal relative min-h-[17rem] overflow-hidden rounded-[1.75rem] md:col-span-5">
-            <Image src="/images/storefront.jpg" alt="A local general store front with a Marathi sign" fill sizes="(min-width:768px) 480px, 100vw" loading="eager" className="object-cover" />
+            <Image src="/images/storefront.jpg" alt="A local general store front with a Marathi sign" fill sizes="(min-width:768px) 480px, 100vw" className="object-cover" />
             <div className="float-2 absolute bottom-5 left-5 flex items-center gap-3 rounded-2xl bg-white p-3 pr-5 shadow-[0_20px_40px_-15px_rgba(15,41,37,.45)]">
               <span className="grid h-9 w-9 place-items-center rounded-xl bg-gold-300 text-ink"><MapPin className="h-4 w-4" /></span>
               <div><p className="text-sm font-bold text-ink">Your store on Google Maps</p><p className="flex items-center gap-1.5 text-xs text-muted"><span className="h-1.5 w-1.5 rounded-full bg-brand-500" />Open now · Call · Directions</p></div>
@@ -103,7 +105,7 @@ export function PeopleBand() {
           </div>
 
           <div className="reveal relative min-h-[17rem] overflow-hidden rounded-[1.75rem] md:col-span-5">
-            <Image src="/images/cafe-barista.jpg" alt="A barista pulling espresso at a Mumbai café" loading="eager" fill sizes="(min-width:768px) 480px, 100vw" className="object-cover" />
+            <Image src="/images/cafe-barista.jpg" alt="A barista pulling espresso at a Mumbai café" fill sizes="(min-width:768px) 480px, 100vw" className="object-cover" />
             <div className="float-3 absolute bottom-5 right-5 rounded-2xl bg-white p-3.5 shadow-[0_20px_40px_-15px_rgba(15,41,37,.45)]">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-gold-600">Table booked</p>
               <p className="mt-1 text-sm font-bold text-ink">4 guests · Sat, 8:00 pm</p>
@@ -150,7 +152,7 @@ export function WorkPanels({ header = true, detailed = false }: { header?: boole
     { bg: "bg-gold-200", text: "text-ink", sub: "text-ink/75", chip: "bg-white/70 text-ink ring-ink/10", btnVariant: "primary" as const },
   ];
   return (
-    <section className="bg-cream">
+    <section className="bg-cream [content-visibility:auto] [contain-intrinsic-size:1px_2200px]">
       {header && <Container className="py-24 sm:py-32">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
@@ -166,24 +168,24 @@ export function WorkPanels({ header = true, detailed = false }: { header?: boole
         return (
           <div key={proj.slug} id={detailed ? proj.slug : undefined} className={`block scroll-mt-20 overflow-hidden ${p.bg}`}>
             <Container className={`grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-12 ${p.text}`}>
-              <div className={`lg:col-span-4 ${i % 2 ? "lg:order-2" : ""}`}>
+              <div className={`lg:col-span-5 ${i % 2 ? "lg:order-2" : ""}`}>
                 <span className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ring-1 ${p.chip}`}>Live client · {proj.industry}</span>
-                <h3 className="font-display mt-6 text-[2.2rem] font-extrabold leading-[1] tracking-[-0.03em] sm:text-[3.2rem]">{proj.client}</h3>
-                <p className={`mt-4 text-lg leading-relaxed ${p.sub}`}>{proj.summary}</p>
-                <ul className="mt-6 space-y-2">{proj.highlights.map((h) => <li key={h} className="flex items-center gap-2.5 text-[0.95rem] font-medium"><CheckIcon className="h-4 w-4 shrink-0" strokeWidth={3} />{h}</li>)}</ul>
-                <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-                  <Button href={proj.liveUrl} external size="lg" variant={p.btnVariant}>Visit the live site <ArrowUpRight className="h-5 w-5" aria-hidden /><span className="sr-only"> of {proj.client} (opens in a new tab)</span></Button>
-                  <Link href={`/work/${proj.slug}`} className="inline-flex items-center gap-2 font-semibold underline-offset-4 hover:underline">Read case study <ArrowRight className="h-5 w-5" aria-hidden /></Link>
+                <h3 className="font-display mt-5 text-[2.1rem] font-extrabold leading-[1.05] tracking-[-0.03em] sm:text-[2.75rem]">{proj.client}</h3>
+                <p className={`mt-4 text-[1.02rem] leading-relaxed ${p.sub}`}>{proj.summary}</p>
+                <ul className="mt-5 space-y-2">{proj.highlights.map((h) => <li key={h} className="flex items-center gap-2.5 text-[0.94rem] font-medium"><CheckIcon className="h-4 w-4 shrink-0" strokeWidth={3} />{h}</li>)}</ul>
+                <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                  <Button href={proj.liveUrl} external variant={p.btnVariant}>Visit the live site <ArrowUpRight className="h-4 w-4" aria-hidden /><span className="sr-only"> of {proj.client} (opens in a new tab)</span></Button>
+                  <Link href={`/work/${proj.slug}`} className="inline-flex items-center gap-1.5 text-[0.95rem] font-semibold underline-offset-4 hover:underline">Read case study <ArrowRight className="h-4 w-4" aria-hidden /></Link>
                 </div>
               </div>
-              <div className={`lg:col-span-8 ${i % 2 ? "lg:order-1" : ""}`}>
+              <div className={`lg:col-span-7 ${i % 2 ? "lg:order-1" : ""}`}>
                 <a href={proj.liveUrl} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="parallax relative block overflow-hidden rounded-[1.25rem] shadow-[0_50px_100px_-40px_rgba(0,0,0,.6)] ring-1 ring-black/10">
                   <div className="flex items-center gap-1.5 bg-white/95 px-4 py-2.5">
                     <span className="h-2 w-2 rounded-full bg-[#e8806f]" /><span className="h-2 w-2 rounded-full bg-gold-300" /><span className="h-2 w-2 rounded-full bg-brand-300" />
                     <span className="ml-3 hidden truncate rounded-md bg-cream px-3 py-0.5 text-[11px] text-muted ring-1 ring-line sm:inline">{proj.displayHost}</span>
                   </div>
                   <div className="relative aspect-[16/10] bg-white">
-                    <Image src={proj.image} alt={`${proj.client} live website homepage screenshot`} fill sizes="(min-width:1024px) 780px, 100vw" loading="eager" className="object-cover object-top" />
+                    <Image src={proj.image} alt={`${proj.client} live website homepage screenshot`} fill sizes="(min-width:1024px) 780px, 100vw" className="object-cover object-top" />
                   </div>
                 </a>
               </div>
@@ -196,23 +198,23 @@ export function WorkPanels({ header = true, detailed = false }: { header?: boole
         return (
           <div key={c.slug} id={detailed ? c.slug : undefined} className={`block scroll-mt-20 overflow-hidden ${p.bg}`}>
             <Container className={`grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-12 ${p.text}`}>
-              <div className={`lg:col-span-4 ${i % 2 ? "lg:order-2" : ""}`}>
+              <div className={`lg:col-span-5 ${i % 2 ? "lg:order-2" : ""}`}>
                 <span className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ring-1 ${p.chip}`}>Interactive showcase · {c.industry}</span>
-                <h3 className="font-display mt-6 text-[2.2rem] font-extrabold leading-[1] tracking-[-0.03em] sm:text-[3.2rem]">{c.client}</h3>
-                <p className={`mt-4 text-lg leading-relaxed ${p.sub}`}>{c.summary}</p>
-                {detailed && <ul className="mt-6 space-y-2">{c.highlights.map((h) => <li key={h} className="flex items-center gap-2.5 font-medium"><CheckIcon className="h-4 w-4 shrink-0" strokeWidth={3} />{h}</li>)}</ul>}
-                <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-                  <Button href={c.url} external size="lg" variant={i === 2 ? "primary" : "gold"}>Visit the live site <ArrowUpRight className="h-5 w-5" aria-hidden /><span className="sr-only"> of {c.client} (opens in a new tab)</span></Button>
-                  <Link href={detailed ? "/contact" : `/work#${c.slug}`} className="inline-flex items-center gap-2 font-semibold underline-offset-4 hover:underline">{detailed ? "Get a site like this" : "View showcase"} <ArrowRight className="h-5 w-5" aria-hidden /></Link>
+                <h3 className="font-display mt-5 text-[2.1rem] font-extrabold leading-[1.05] tracking-[-0.03em] sm:text-[2.75rem]">{c.client}</h3>
+                <p className={`mt-4 text-[1.02rem] leading-relaxed ${p.sub}`}>{c.summary}</p>
+                {detailed && <ul className="mt-5 space-y-2">{c.highlights.map((h) => <li key={h} className="flex items-center gap-2.5 text-[0.94rem] font-medium"><CheckIcon className="h-4 w-4 shrink-0" strokeWidth={3} />{h}</li>)}</ul>}
+                <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                  <Button href={c.url} external rel="nofollow noopener noreferrer" variant={i === 2 ? "primary" : "gold"}>Visit the live site <ArrowUpRight className="h-4 w-4" aria-hidden /><span className="sr-only"> of {c.client} (opens in a new tab)</span></Button>
+                  <Link href={detailed ? "/contact" : `/work#${c.slug}`} className="inline-flex items-center gap-1.5 text-[0.95rem] font-semibold underline-offset-4 hover:underline">{detailed ? "Get a site like this" : "View showcase"} <ArrowRight className="h-4 w-4" aria-hidden /></Link>
                 </div>
               </div>
-              <div className={`lg:col-span-8 ${i % 2 ? "lg:order-1" : ""}`}>
-                <a href={c.url} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="parallax relative block overflow-hidden rounded-[1.25rem] shadow-[0_50px_100px_-40px_rgba(0,0,0,.6)] ring-1 ring-black/10">
+              <div className={`lg:col-span-7 ${i % 2 ? "lg:order-1" : ""}`}>
+                <a href={c.url} target="_blank" rel="nofollow noopener noreferrer" tabIndex={-1} aria-hidden="true" className="parallax relative block overflow-hidden rounded-[1.25rem] shadow-[0_50px_100px_-40px_rgba(0,0,0,.6)] ring-1 ring-black/10">
                   <div className="flex items-center gap-1.5 bg-white/95 px-4 py-2.5">
                     <span className="h-2 w-2 rounded-full bg-[#e8806f]" /><span className="h-2 w-2 rounded-full bg-gold-300" /><span className="h-2 w-2 rounded-full bg-brand-300" />
                   </div>
                   <div className="relative aspect-[16/10] bg-white">
-                    <Image src={c.image} alt={`${c.client} website homepage, desktop screenshot`} fill sizes="(min-width:1024px) 780px, 100vw" loading="eager" className="object-cover object-top" />
+                    <Image src={c.image} alt={`${c.client} website homepage, desktop screenshot`} fill sizes="(min-width:1024px) 780px, 100vw" className="object-cover object-top" />
                   </div>
                 </a>
               </div>
@@ -347,7 +349,7 @@ export function FinalCta({ title = "Get your free homepage concept.", body = "Te
             {whatsappLink && <Button href={whatsappLink} external variant="light" size="lg"><WhatsAppIcon className="h-4 w-4" />WhatsApp us</Button>}
           </div>
         </div>
-        <p className="mt-12 flex items-center gap-2 border-t border-white/15 pt-6 text-sm text-white/65"><ArrowRight className="h-4 w-4 text-gold-300" />{hours.short} · Clients worldwide welcome</p>
+        <p className="mt-12 flex items-center gap-2 border-t border-white/15 pt-6 text-sm text-white/65"><ArrowRight className="h-4 w-4 text-gold-300" />{hours.short} · Serving businesses across India</p>
       </Container>
     </section>
   );

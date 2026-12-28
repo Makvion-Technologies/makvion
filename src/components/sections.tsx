@@ -38,7 +38,7 @@ export function Hero() {
       <Backdrop />
       <Container className="relative grid items-center gap-16 pb-20 pt-14 sm:pt-20 lg:grid-cols-12 lg:gap-8 lg:pb-28 lg:pt-24">
         <div className="lg:col-span-6">
-          <Pill><span className="relative flex h-2 w-2"><span className="node-glow absolute inset-0 rounded-full bg-gold-400" /><span className="h-2 w-2 rounded-full bg-gold-400" /></span>Web &amp; app studio · Pune · Clients worldwide</Pill>
+          <Pill><span className="relative flex h-2 w-2"><span className="node-glow absolute inset-0 rounded-full bg-gold-400" /><span className="h-2 w-2 rounded-full bg-gold-400" /></span>Web &amp; app studio · Serving India</Pill>
           <h1 className="font-display mt-7 text-balance text-[2.6rem] font-extrabold leading-[1.02] tracking-[-0.03em] sm:text-[3.4rem] lg:text-[3.6rem]">
             Premium‑agency websites. <span className="text-gradient">Without the premium‑agency price.</span>
           </h1>
@@ -393,7 +393,7 @@ export function CtaBand({ title = "Get your free homepage concept.", body = "Tel
               <Button href="/contact#call" variant="light" size="lg">Book a free call</Button>
               <WhatsAppButton variant="light" />
             </div>
-            <p className="mt-7 text-sm text-white/60">{hours.short} · Clients worldwide welcome</p>
+            <p className="mt-7 text-sm text-white/60">{hours.short} · Serving businesses across India</p>
           </div>
         </div>
       </Container>

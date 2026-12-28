@@ -56,8 +56,8 @@ Makvion Technologies LLP (LLPIN: ACX-9309) is an Indian website design, e-commer
 - Summary: Mobile-first D2C online storefront for handmade DIY art kits for kids, 2027 activity calendars, handmade scrunchies, beaded bag charms, Diwali décor, and personalised return gifts. Features category browsing, product pages with instant variant photo switching, a shopping cart and customer details form that creates a pre-filled WhatsApp order for UPI confirmation, and edge hosting on Cloudflare Workers.
 
 ## In-House Software Products (https://makvion.com/products)
-- Websites With Punch (https://websiteswithpunch.com): Uptime monitoring, SSL certificate expiry tracking, and domain expiry reminders.
-- Lost Seahorse (https://lostseahorse.com): Playful browser typing-speed game with timed and word-count modes.
+- Websites With Punch (https://www.websiteswithpunch.com/): Uptime monitoring, SSL certificate expiry tracking, and domain expiry reminders.
+- Lost Seahorse (https://www.lostseahorse.com/solo): Playful browser typing-speed game with timed and word-count modes.
 
 ## Key Buyer Guides
 - Website Design Cost in India: https://makvion.com/guides/website-cost-india
@@ -70,3 +70,8 @@ Makvion Technologies LLP (LLPIN: ACX-9309) is an Indian website design, e-commer
 - Why doesn't Makvion list fixed prices on its website? Every business scope is different; Makvion shares a fixed, written, itemised quote after a free consultation call so clients only pay for what they need.
 - Do clients own their website, code, and domain? Yes. Upon project completion, full ownership of source code, design, content, domain, and hosting accounts belongs to the client with zero lock-in.
 - How do payments work? Milestone-based payments via UPI or bank transfer (NEFT/IMPS/RTGS), with design approval before development begins.
+
+## Official Profiles
+- LinkedIn: https://www.linkedin.com/company/makvion-technologies
+- IndiaMART: https://www.indiamart.com/makvion-technologies
+- GitHub: https://github.com/Makvion-Technologies

@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { Gauge, Globe, Layers, Search, ShieldCheck, ShoppingCart, Smartphone, Sparkles, Target, type LucideIcon } from "lucide-react";
 
-type BtnProps = { href: string; children: ReactNode; variant?: "primary" | "secondary" | "gold" | "light" | "ghost"; size?: "md" | "lg"; className?: string; external?: boolean };
+type BtnProps = { href: string; children: ReactNode; variant?: "primary" | "secondary" | "gold" | "light" | "ghost"; size?: "md" | "lg"; className?: string; external?: boolean; rel?: string };
 
-export function Button({ href, children, variant = "primary", size = "md", className = "", external }: BtnProps) {
+export function Button({ href, children, variant = "primary", size = "md", className = "", external, rel }: BtnProps) {
   const base = `group inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 ${size === "lg" ? "px-6 py-3.5 text-base" : "px-5 py-3 text-[0.95rem]"}`;
   const styles = {
     primary: "bg-[#2c7469] text-white shadow-[0_10px_24px_-10px_rgba(29,76,69,.8)] hover:bg-[#24625a] hover:-translate-y-0.5 transition-transform",
@@ -14,7 +14,7 @@ export function Button({ href, children, variant = "primary", size = "md", class
     ghost: "!px-0 !py-0 text-brand-700 hover:text-brand-900",
   }[variant];
   const cls = `${base} ${styles} ${className}`;
-  if (external) return <a href={href} className={cls} target="_blank" rel="noopener noreferrer">{children}</a>;
+  if (external) return <a href={href} className={cls} target="_blank" rel={rel ?? "noopener noreferrer"}>{children}</a>;
   return <Link href={href} className={cls}>{children}</Link>;
 }
 

@@ -7,7 +7,7 @@ import { ADDRESS } from "@/components/LegalContact";
 
 export const metadata: Metadata = pageMeta({
   path: "/terms",
-  title: "Terms of Service | Makvion Technologies LLP, India",
+  title: "Terms of Service for Makvion Technologies | Makvion",
   description:
     "Terms of Service governing website usage and custom web design, e-commerce, and app development engagements with Makvion Technologies LLP in India.",
   keywords: [],
@@ -37,7 +37,7 @@ export default function Terms() {
       <ul>
         <li>Projects are billed in milestones agreed in your quote, for example an advance to start, a payment on design approval and the balance at launch.</li>
         <li>Clients in India can pay by UPI or bank transfer (NEFT / IMPS / RTGS).</li>
-        <li>Where needed, any client, including international clients, can pay online by card or other supported methods through a secure Dodo Payments payment link.</li>
+        <li>Where needed, clients can pay online by card or other supported methods through a secure Dodo Payments payment link.</li>
         <li>Quotes are in INR, or in another currency where agreed in writing.</li>
         <li>Payments are made against our invoice or a payment link we send you. No payment is taken directly on this website.</li>
         <li>GST and other applicable taxes are charged in addition where they apply, as shown on the quote or invoice.</li>

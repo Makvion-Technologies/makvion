@@ -10,7 +10,7 @@ import { hours, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   path: "/about",
-  title: "About Makvion Technologies | Web Agency in India",
+  title: "About Makvion Technologies, Web Studio India | Makvion",
   description:
     "Makvion Technologies LLP (Pune, India) builds fast websites, D2C stores, web apps and Android apps for businesses across India with full code ownership.",
   keywords: ["about Makvion Technologies", "Makvion Technologies LLP", "web development agency India"],
@@ -25,9 +25,9 @@ export default function AboutPage() {
         <Container className="relative pb-20 pt-32 sm:pb-28 sm:pt-24">
           <Kicker>About Makvion</Kicker>
           <h1 className="font-display mt-8 max-w-5xl text-[2.7rem] font-extrabold leading-[0.98] tracking-[-0.045em] sm:text-[4.8rem] lg:text-[5.8rem]">
-            Big-agency quality, <span className="text-brand-600">made affordable.</span>
+            A web design &amp; development company <span className="text-brand-600">built for Indian businesses.</span>
           </h1>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">Makvion Technologies is a design and engineering studio in Pune. We help businesses in India and around the world win more customers online, with websites and apps built to perform.</p>
+          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">Makvion Technologies LLP is a design and engineering studio registered in Pune, Maharashtra. We help businesses across India win more customers online with fast websites, online stores and apps built to perform.</p>
         </Container>
       </section>
       <section className="relative overflow-hidden bg-brand-950 text-white">
@@ -53,7 +53,7 @@ export default function AboutPage() {
       <section className="bg-cream">
         <Container className="grid gap-10 py-20 sm:grid-cols-3 sm:py-24">
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Registered office</p><address className="mt-3 not-italic text-lg leading-relaxed">{site.address}</address></div>
-          <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Hours</p><p className="mt-3 text-lg">{hours.label}</p><p className="mt-1 text-muted">{hours.global}</p></div>
+          <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Hours</p><p className="mt-3 text-lg">{hours.label}</p><p className="mt-1 text-muted">{hours.global}</p><p className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-brand-700"><a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a><a href={site.indiamart} target="_blank" rel="noopener noreferrer" className="hover:underline">IndiaMART</a><a href={site.github} target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a></p></div>
           <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Email</p><a href={`mailto:${site.email}`} className="font-display mt-3 block text-2xl font-extrabold text-brand-700 hover:underline">{site.email}</a></div>
         </Container>
       </section>

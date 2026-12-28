@@ -7,7 +7,7 @@ import { ADDRESS } from "@/components/LegalContact";
 
 export const metadata: Metadata = pageMeta({
   path: "/refund-policy",
-  title: "Refund & Cancellation Policy | Makvion Technologies",
+  title: "Refund & Cancellation Policy for Clients | Makvion",
   description:
     "Clear cancellation and refund policy for custom website, e-commerce, and software projects with Makvion Technologies LLP across India.",
   keywords: [],

@@ -5,7 +5,7 @@ import { join } from "node:path";
 export const ogSize = { width: 1200, height: 630 };
 
 /** Branded Open Graph card: cream background, solid green/gold, no gradients. */
-export async function renderOg(kicker: string, title: string, sub = "Websites, online stores & apps · Pune, India · Clients worldwide") {
+export async function renderOg(kicker: string, title: string, sub = "Websites, online stores & apps · Serving businesses across India") {
   const logo = await readFile(join(process.cwd(), "public/logo-green.png"));
   const src = `data:image/png;base64,${logo.toString("base64")}`;
   return new ImageResponse(

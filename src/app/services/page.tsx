@@ -10,7 +10,7 @@ import { ServicesDetail } from "@/components/ServicesDetail";
 
 export const metadata: Metadata = pageMeta({
   path: "/services",
-  title: "Web Design, E-Commerce & App Services in India | Makvion",
+  title: "Web Design, E-Commerce & App Services India | Makvion",
   description:
     "Custom business websites, D2C e-commerce stores, web applications, website redesigns, Android apps, and technical SEO for businesses across India.",
   keywords: [
@@ -31,7 +31,7 @@ const servicesJsonLd = {
     serviceType: sv.title,
     url: `${site.url}/services#${sv.slug}`,
     provider: { "@id": `${site.url}/#business` },
-    areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
+    areaServed: [{ "@type": "Country", name: "India" }],
   })),
 };
 

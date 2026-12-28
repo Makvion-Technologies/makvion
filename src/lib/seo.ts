@@ -21,8 +21,21 @@ export function pageMeta({
     description,
     keywords,
     alternates: { canonical: path, languages: { "en-IN": url, "x-default": url } },
-    openGraph: { type, siteName: site.name, url, title, description, locale: "en_IN" },
-    twitter: { card: "summary_large_image", title, description },
+    openGraph: {
+      type,
+      siteName: site.name,
+      url,
+      title,
+      description,
+      locale: "en_IN",
+      images: [{ url: `${site.url}/opengraph-image`, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`${site.url}/twitter-image`],
+    },
   };
 }
 
@@ -52,7 +65,7 @@ export const siteJsonLd = {
         postalCode: site.addressParts.postalCode,
         addressCountry: site.addressParts.country,
       },
-      ...(site.linkedin ? { sameAs: [site.linkedin] } : {}),
+      sameAs: site.sameAs,
     },
     {
       "@type": "ProfessionalService",
@@ -64,6 +77,7 @@ export const siteJsonLd = {
       email: site.email,
       telephone: `+${contactConfig.phoneNumber}`,
       parentOrganization: { "@id": ORG_ID },
+      sameAs: site.sameAs,
       address: {
         "@type": "PostalAddress",
         streetAddress: site.addressParts.street,

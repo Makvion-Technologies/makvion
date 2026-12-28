@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { Arrow, Button, Container } from "@/components/ui";
 import { Kicker } from "@/components/home/Sections";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page Not Found | Makvion" },
+  robots: { index: false, follow: false },
+};
 
 export default function NotFound() {
   return (
