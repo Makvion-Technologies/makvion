@@ -146,7 +146,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: none; }
 }
-.mk-bot-hand { transform-box: fill-box; transform-origin: 12% 85%; animation: mk-bot-wave 1.5s ease-in-out infinite; }
+.mk-bot-hand { transform-box: fill-box; transform-origin: 20% 90%; animation: mk-bot-wave 1.5s ease-in-out infinite; }
 .mk-bot-body { transform-box: fill-box; transform-origin: 50% 80%; animation: mk-bot-tilt 5.2s ease-in-out infinite; }
 .mk-bot-eyes { transform-box: fill-box; transform-origin: center; animation: mk-bot-blink 5.2s ease-in-out infinite; }
 .mk-chat-in { animation: mk-chat-in .28s ease-out both; }
