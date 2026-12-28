@@ -1,29 +1,34 @@
-/** Friendly geometric chatbot mascot. The hand waves and the eyes blink on a slow loop (disabled for prefers-reduced-motion). */
+/** Friendly geometric chatbot mascot. The mitten hand waves and the eyes blink on a slow loop (disabled for prefers-reduced-motion). */
 export function ChatMascot({ className = "h-7 w-7", animated = false }: { className?: string; animated?: boolean }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true" fill="none">
       <g className={animated ? "mk-bot-body" : undefined}>
-        <path d="M30 8v5" stroke="#0f2925" strokeWidth="3" strokeLinecap="round" />
-        <circle cx="30" cy="6" r="3.1" fill="#0f2925" />
-        <rect x="5" y="24" width="5" height="12" rx="2.5" fill="#0f2925" />
-        <rect x="46" y="24" width="5" height="12" rx="2.5" fill="#0f2925" />
-        <rect x="9" y="13" width="38" height="33" rx="12" fill="#0f2925" />
-        <rect x="14" y="18.5" width="28" height="21" rx="8.5" fill="#faf8f3" />
+        {/* antenna */}
+        <path d="M32 9.5V5.5" stroke="#0f2925" strokeWidth="2.6" strokeLinecap="round" />
+        <circle cx="32" cy="4.2" r="2.6" fill="#0f2925" />
+        {/* symmetric ears */}
+        <circle cx="9.5" cy="30" r="3.4" fill="#0f2925" />
+        <circle cx="54.5" cy="30" r="3.4" fill="#0f2925" />
+        {/* head */}
+        <rect x="12" y="11" width="40" height="34" rx="14" fill="#0f2925" />
+        {/* face visor */}
+        <rect x="17" y="17" width="30" height="22" rx="10" fill="#faf8f3" />
         <g className={animated ? "mk-bot-eyes" : undefined}>
-          <circle cx="23.5" cy="28" r="2.8" fill="#0f2925" />
-          <circle cx="32.5" cy="28" r="2.8" fill="#0f2925" />
-          <circle cx="24.4" cy="27.1" r="0.9" fill="#faf8f3" />
-          <circle cx="33.4" cy="27.1" r="0.9" fill="#faf8f3" />
+          <ellipse cx="26" cy="27" rx="2.7" ry="3.1" fill="#0f2925" />
+          <ellipse cx="38" cy="27" rx="2.7" ry="3.1" fill="#0f2925" />
+          <circle cx="26.9" cy="25.8" r="0.9" fill="#faf8f3" />
+          <circle cx="38.9" cy="25.8" r="0.9" fill="#faf8f3" />
         </g>
-        <path d="M24.5 34.4c1.7 2 7.3 2 9 0" stroke="#0f2925" strokeWidth="2.1" strokeLinecap="round" />
-        <path d="M22 48.5h16" stroke="#0f2925" strokeWidth="3" strokeLinecap="round" />
+        <path d="M27.2 33.2c1.6 2.1 8 2.1 9.6 0" stroke="#0f2925" strokeWidth="2" strokeLinecap="round" />
+        {/* balanced body */}
+        <rect x="24" y="46" width="16" height="8" rx="4" fill="#0f2925" />
+        {/* resting left mitten, matching the waving hand */}
+        <ellipse cx="14.5" cy="49.5" rx="5.2" ry="4.2" fill="#0f2925" transform="rotate(-18 14.5 49.5)" />
       </g>
+      {/* waving right mitten: one smooth rounded paddle, no fingers */}
       <g className={animated ? "mk-bot-hand" : undefined}>
-        <path d="M46 50c2.2-3.2 4.2-6.2 5.2-9.4" stroke="#0f2925" strokeWidth="3.4" strokeLinecap="round" />
-        <circle cx="53.2" cy="36.2" r="4.4" fill="#0f2925" />
-        <path d="M50.6 32.2c.2-2.2.4-3.4.2-4.6" stroke="#0f2925" strokeWidth="2.1" strokeLinecap="round" />
-        <path d="M53.4 31.6c.5-2.1.8-3.3.7-4.6" stroke="#0f2925" strokeWidth="2.1" strokeLinecap="round" />
-        <path d="M56.2 32.6c1.2-1.6 1.8-2.6 2.2-3.8" stroke="#0f2925" strokeWidth="2.1" strokeLinecap="round" />
+        <path d="M44.5 48.5c3.2-1.2 5.6-3.4 6.8-6.2" stroke="#0f2925" strokeWidth="3.4" strokeLinecap="round" />
+        <ellipse cx="53.2" cy="38.2" rx="5.4" ry="6.2" fill="#0f2925" transform="rotate(28 53.2 38.2)" />
       </g>
     </svg>
   );

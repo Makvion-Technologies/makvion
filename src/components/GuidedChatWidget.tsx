@@ -59,7 +59,7 @@ function initialState(): StoredState {
 
 function CtaLink({ link }: { link: ChatLink }) {
   const cls =
-    "group flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-brand-800 bg-brand-900 px-3.5 py-2.5 text-left text-[0.8rem] font-semibold text-white transition-colors hover:bg-brand-700";
+    "group flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-brand-800 bg-brand-900 px-3.5 py-2 text-left text-[0.8rem] font-semibold text-white transition-colors hover:bg-brand-700";
   const inner = (
     <>
       <span>{link.label}</span>
@@ -85,6 +85,8 @@ export function GuidedChatWidget() {
   const [hydrated, setHydrated] = useState(false);
   const [state, setState] = useState<StoredState>(initialState);
   const endRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
+  const feedRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     try {
@@ -114,7 +116,7 @@ export function GuidedChatWidget() {
     if (open) {
       endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
     }
-  }, [open, state.messages]);
+  }, [open, state.messages, state.currentNodeId]);
 
   useEffect(() => {
     if (!open) return;
@@ -123,6 +125,64 @@ export function GuidedChatWidget() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  // Stop wheel/touch scrolling from chaining to the page behind the chat window.
+  useEffect(() => {
+    const panel = panelRef.current;
+    if (!open || !panel) return;
+
+    const onWheel = (e: WheelEvent) => {
+      const feed = feedRef.current;
+      if (!feed || !feed.contains(e.target as Node)) {
+        e.preventDefault();
+        return;
+      }
+      const canScroll = feed.scrollHeight > feed.clientHeight + 1;
+      if (!canScroll) {
+        e.preventDefault();
+        return;
+      }
+      const atTop = feed.scrollTop <= 0;
+      const atBottom = feed.scrollTop + feed.clientHeight >= feed.scrollHeight - 1;
+      if ((e.deltaY < 0 && atTop) || (e.deltaY > 0 && atBottom)) {
+        e.preventDefault();
+      }
+    };
+
+    let lastTouchY = 0;
+    const onTouchStart = (e: TouchEvent) => {
+      lastTouchY = e.touches[0]?.clientY ?? 0;
+    };
+    const onTouchMove = (e: TouchEvent) => {
+      const feed = feedRef.current;
+      const y = e.touches[0]?.clientY ?? lastTouchY;
+      const dy = lastTouchY - y;
+      lastTouchY = y;
+      if (!feed || !feed.contains(e.target as Node)) {
+        e.preventDefault();
+        return;
+      }
+      const canScroll = feed.scrollHeight > feed.clientHeight + 1;
+      if (!canScroll) {
+        e.preventDefault();
+        return;
+      }
+      const atTop = feed.scrollTop <= 0;
+      const atBottom = feed.scrollTop + feed.clientHeight >= feed.scrollHeight - 1;
+      if ((dy < 0 && atTop) || (dy > 0 && atBottom)) {
+        e.preventDefault();
+      }
+    };
+
+    panel.addEventListener("wheel", onWheel, { passive: false });
+    panel.addEventListener("touchstart", onTouchStart, { passive: true });
+    panel.addEventListener("touchmove", onTouchMove, { passive: false });
+    return () => {
+      panel.removeEventListener("wheel", onWheel);
+      panel.removeEventListener("touchstart", onTouchStart);
+      panel.removeEventListener("touchmove", onTouchMove);
+    };
   }, [open]);
 
   function handleSelect(option: ChatOption) {
@@ -164,8 +224,9 @@ export function GuidedChatWidget() {
     <>
       {open && (
         <section
+          ref={panelRef}
           aria-label="Makvion Quick Guide"
-          className="fixed bottom-[76px] left-3 right-3 z-[60] flex max-h-[calc(100dvh-92px)] flex-col overflow-hidden rounded-[1.35rem] border border-line bg-cream shadow-[0_28px_70px_-18px_rgba(15,41,37,.5)] md:bottom-[96px] md:left-auto md:right-6 md:w-[400px] md:max-h-[calc(100dvh-116px)]"
+          className="fixed bottom-[76px] left-3 right-3 z-[60] flex max-h-[calc(100dvh-92px)] flex-col overflow-hidden overscroll-contain rounded-[1.35rem] border border-line bg-cream shadow-[0_28px_70px_-18px_rgba(15,41,37,.5)] md:bottom-[96px] md:left-auto md:right-6 md:h-[min(640px,calc(100dvh-116px))] md:w-[400px]"
         >
           <div className="flex items-center justify-between gap-3 bg-brand-900 px-4 py-3.5 text-white">
             <div className="flex min-w-0 items-center gap-3">
@@ -200,7 +261,7 @@ export function GuidedChatWidget() {
             </div>
           </div>
 
-          <div className="min-h-0 flex-1 space-y-3.5 overflow-y-auto px-3.5 py-4">
+          <div ref={feedRef} className="min-h-0 flex-1 space-y-3.5 overflow-y-auto overscroll-contain px-3.5 py-4">
             {isFresh && (
               <div className="mk-chat-in rounded-2xl border border-gold-200 bg-gold-50 px-4 py-3.5">
                 <p className="text-[0.68rem] font-bold uppercase tracking-[0.16em] text-brand-700">Welcome to Makvion</p>
@@ -248,71 +309,80 @@ export function GuidedChatWidget() {
                 </div>
               );
             })}
-            <div ref={endRef} />
-          </div>
 
-          <div className="border-t border-line bg-white px-3.5 pb-3.5 pt-3">
-            <p className="mb-2.5 text-[0.68rem] font-bold uppercase tracking-[0.16em] text-brand-700">
-              {atRoot ? "Choose a topic" : "What would you like next?"}
-            </p>
-
-            {atRoot ? (
-              <div className="grid grid-cols-2 gap-2">
-                {topicOptions.map((opt) => {
-                  const Icon = TOPIC_ICONS[opt.nextId] ?? Globe;
-                  return (
+            <div className="pt-1" data-chat-options="inline">
+              <p className="mb-2 text-[0.68rem] font-bold uppercase tracking-[0.16em] text-brand-700">
+                {atRoot ? "Choose a topic" : "What would you like next?"}
+              </p>
+              {atRoot ? (
+                <div className="grid grid-cols-2 gap-1.5">
+                  {topicOptions.map((opt) => {
+                    const Icon = TOPIC_ICONS[opt.nextId] ?? Globe;
+                    return (
+                      <button
+                        key={opt.nextId + opt.label}
+                        type="button"
+                        onClick={() => handleSelect(opt)}
+                        className="flex cursor-pointer items-center gap-2 rounded-xl border border-line bg-white px-2.5 py-2 text-left transition-colors hover:border-brand-800 hover:bg-gold-50"
+                      >
+                        <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md bg-brand-900 text-gold-200">
+                          <Icon className="h-3 w-3" aria-hidden />
+                        </span>
+                        <span className="text-[0.74rem] font-semibold leading-snug text-brand-900">{opt.label}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : (
+                <div className="flex flex-wrap gap-1.5">
+                  {topicOptions.map((opt) => (
                     <button
                       key={opt.nextId + opt.label}
                       type="button"
                       onClick={() => handleSelect(opt)}
-                      className="flex min-h-[74px] cursor-pointer flex-col items-start justify-between gap-2 rounded-xl border border-line bg-cream px-3 py-2.5 text-left transition-colors hover:border-brand-800 hover:bg-gold-50"
+                      className="group inline-flex max-w-full cursor-pointer items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-left text-[0.76rem] font-semibold text-brand-900 transition-colors hover:border-brand-800 hover:bg-gold-50"
                     >
-                      <span className="grid h-7 w-7 place-items-center rounded-lg bg-brand-900 text-gold-200">
-                        <Icon className="h-3.5 w-3.5" aria-hidden />
-                      </span>
-                      <span className="text-[0.78rem] font-semibold leading-snug text-brand-900">{opt.label}</span>
+                      <span>{opt.label}</span>
+                      <ArrowRight className="h-3 w-3 shrink-0 text-brand-600 transition-transform group-hover:translate-x-0.5" aria-hidden />
                     </button>
-                  );
-                })}
-              </div>
-            ) : (
-              <div className="max-h-[210px] space-y-1.5 overflow-y-auto">
-                {topicOptions.map((opt) => (
-                  <button
-                    key={opt.nextId + opt.label}
-                    type="button"
-                    onClick={() => handleSelect(opt)}
-                    className="group flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-line bg-cream px-3.5 py-2.5 text-left text-[0.82rem] font-semibold text-brand-900 transition-colors hover:border-brand-800 hover:bg-gold-50"
-                  >
-                    <span>{opt.label}</span>
-                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-brand-600 transition-transform group-hover:translate-x-0.5" aria-hidden />
-                  </button>
-                ))}
-                {backOption && (
-                  <button
-                    type="button"
-                    onClick={() => handleSelect(backOption)}
-                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-1 py-1.5 text-[0.78rem] font-semibold text-muted transition-colors hover:text-brand-800"
-                  >
-                    <ArrowLeft className="h-3.5 w-3.5" aria-hidden />
-                    Main menu
-                  </button>
-                )}
-              </div>
-            )}
+                  ))}
+                  {backOption && (
+                    <button
+                      type="button"
+                      onClick={() => handleSelect(backOption)}
+                      className="inline-flex cursor-pointer items-center gap-1 rounded-full px-2.5 py-1.5 text-[0.76rem] font-semibold text-muted transition-colors hover:text-brand-800"
+                    >
+                      <ArrowLeft className="h-3 w-3" aria-hidden />
+                      Main menu
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+            <div ref={endRef} />
           </div>
         </section>
       )}
 
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        aria-expanded={open}
-        aria-label={open ? "Close Makvion Quick Guide" : "Open Makvion Quick Guide"}
-        className="fixed bottom-4 right-4 z-50 grid h-12 w-12 cursor-pointer place-items-center rounded-full bg-[#e2b64c] text-brand-900 shadow-[0_12px_28px_-10px_rgba(15,41,37,.7)] ring-2 ring-white transition-transform hover:scale-[1.04] md:bottom-6 md:right-6 md:h-14 md:w-14"
-      >
-        {open ? <X className="h-6 w-6" strokeWidth={2.2} aria-hidden /> : <ChatMascot className="h-8 w-8 md:h-9 md:w-9" animated />}
-      </button>
+      <div className="group fixed bottom-4 right-4 z-50 md:bottom-6 md:right-6">
+        {!open && (
+          <span
+            role="tooltip"
+            className="pointer-events-none absolute bottom-[calc(100%+10px)] right-0 hidden whitespace-nowrap rounded-full bg-brand-900 px-3 py-1.5 text-xs font-semibold text-white opacity-0 shadow-[0_10px_24px_-12px_rgba(15,41,37,.7)] transition-opacity [@media(hover:hover)]:block group-hover:opacity-100 group-focus-within:opacity-100"
+          >
+            Quick answers
+          </span>
+        )}
+        <button
+          type="button"
+          onClick={() => setOpen((o) => !o)}
+          aria-expanded={open}
+          aria-label={open ? "Close Makvion Quick Guide" : "Open Makvion Quick Guide"}
+          className="grid h-12 w-12 cursor-pointer place-items-center rounded-full bg-[#e2b64c] text-brand-900 shadow-[0_12px_28px_-10px_rgba(15,41,37,.7)] ring-2 ring-white transition-transform hover:scale-[1.04] md:h-14 md:w-14"
+        >
+          {open ? <X className="h-6 w-6" strokeWidth={2.2} aria-hidden /> : <ChatMascot className="h-8 w-8 md:h-9 md:w-9" animated />}
+        </button>
+      </div>
     </>
   );
 }
