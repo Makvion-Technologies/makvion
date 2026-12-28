@@ -61,7 +61,7 @@ function initialState(): StoredState {
   };
 }
 
-function CtaLink({ link }: { link: ChatLink }) {
+function CtaLink({ link, onNavigate }: { link: ChatLink; onNavigate?: () => void }) {
   const cls =
     "group flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-brand-800 bg-brand-900 px-3.5 py-2 text-left text-[0.8rem] font-semibold text-white transition-colors hover:bg-brand-700";
   const inner = (
@@ -78,7 +78,7 @@ function CtaLink({ link }: { link: ChatLink }) {
     );
   }
   return (
-    <Link href={link.href} className={cls}>
+    <Link href={link.href} className={cls} onClick={onNavigate}>
       {inner}
     </Link>
   );
@@ -303,7 +303,7 @@ export function GuidedChatWidget() {
                         {m.links && m.links.length > 0 && (
                           <div className="mt-3 space-y-1.5">
                             {m.links.map((lk) => (
-                              <CtaLink key={lk.href + lk.label} link={lk} />
+                              <CtaLink key={lk.href + lk.label} link={lk} onNavigate={() => setOpen(false)} />
                             ))}
                           </div>
                         )}
