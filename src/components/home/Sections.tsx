@@ -18,7 +18,7 @@ export function HeroV5() {
       <div aria-hidden className="bg-grid mask-fade-b pointer-events-none absolute inset-0 opacity-70" />
       <Container className="relative pb-16 pt-32 sm:pt-32">
         <h1 className="font-display text-[2.3rem] font-extrabold leading-[0.98] tracking-[-0.045em] text-ink sm:text-[4.8rem] lg:text-[5.8rem] lg:max-w-[1150px]">
-          Custom websites &amp; online stores<br /><span className="text-brand-600">built for Indian businesses.</span>
+          Websites &amp; online stores<br /><span className="text-brand-600">built for Indian businesses.</span>
         </h1>
         <div className="mt-10 grid gap-8 lg:grid-cols-12 lg:items-end">
           <p className="max-w-xl text-lg leading-relaxed text-muted sm:text-xl lg:col-span-7">

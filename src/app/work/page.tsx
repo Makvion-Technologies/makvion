@@ -30,9 +30,9 @@ export default function WorkPage() {
           <h1 className="font-display mt-8 max-w-5xl text-[2.7rem] font-extrabold leading-[0.98] tracking-[-0.045em] sm:text-[4.8rem] lg:text-[5.8rem]">
             Real client websites &amp; <span className="text-brand-600">industry showcases.</span>
           </h1>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">Three concept projects for fictional Indian businesses, shown in detail: the brief, the problem, what we built and why. Every one is clearly labelled as a concept.</p>
+          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">Live client websites built for Indian businesses—Indian Vibratory System (B2B manufacturing) and Craftora (D2C handmade gifting)—followed by three complete interactive industry showcases.</p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <Button href="/contact" size="lg">Get your free concept <Arrow /></Button>
+            <Button href="/contact" size="lg">Get a free quote <Arrow /></Button>
             <Button href="#dental" size="lg" variant="secondary">See the projects</Button>
           </div>
         </Container>
