@@ -8,7 +8,7 @@ for (const w of widths) {
   await p.addStyleTag({ content: "header{display:none!important} .reveal{opacity:1!important;transform:none!important} .floaty{animation:none!important}" });
   const cards = p.locator("main article");
   for (let i = 0; i < await cards.count(); i++) {
-    const name = i === 0 ? "websites-with-punch" : "lost-seahorse";
+    const name = i === 0 ? "lost-seahorse" : `product-${i + 1}`;
     await cards.nth(i).screenshot({ path: `${out}/products-mobile-${name}${widths.length > 1 ? "-" + w : ""}.png` });
   }
 }

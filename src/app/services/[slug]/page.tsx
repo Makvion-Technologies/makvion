@@ -125,7 +125,7 @@ export default async function ServiceLandingPage({ params }: { params: Promise<{
           <h2 className="font-display mt-5 text-[2rem] font-extrabold leading-[1.06] tracking-[-0.03em] text-ink sm:text-[2.8rem]">
             Inspect live examples built by Makvion.
           </h2>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
+          <div className={`mt-8 grid gap-6 ${svc.relatedWork.length === 1 ? "" : "md:grid-cols-2"}`}>
             {svc.relatedWork.map((rw) => (
               <div key={rw.title} className="flex flex-col justify-between rounded-[1.5rem] bg-white p-7 ring-1 ring-line">
                 <div>

@@ -47,7 +47,7 @@
 - [FAQs](https://makvion.com/faq)
 - [Our Process](https://makvion.com/process)
 - [About Makvion](https://makvion.com/about)
-- [Software Products](https://makvion.com/products): Websites With Punch (https://www.websiteswithpunch.com/) and Lost Seahorse (https://www.lostseahorse.com/solo)
+- [Software Products](https://makvion.com/products): Lost Seahorse (https://www.lostseahorse.com/solo)
 - [Contact & Free Quote](https://makvion.com/contact)
 - [Full Details for AI Systems](https://makvion.com/llms-full.txt)
 

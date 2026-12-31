@@ -63,7 +63,6 @@ Makvion (legal entity: Makvion Technologies LLP, LLPIN: ACX-9309) is an Indian w
 - https://makvion.com/guides/seo-ready-website-india
 
 ## In-House Software Products
-- **Websites With Punch** (https://www.websiteswithpunch.com/): Website uptime, SSL, and domain expiry monitoring SaaS built by Makvion Technologies.
 - **Lost Seahorse** (https://www.lostseahorse.com/solo): Web game product built by Makvion Technologies.
 
 ## Other Official Pages

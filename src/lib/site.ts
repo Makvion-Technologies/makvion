@@ -118,7 +118,7 @@ export const services: Service[] = [
     title: "Support & maintenance",
     short: "Never worry about your website's upkeep again.",
     description:
-      "Your site stays online, secure and up to date while you run your business. Uptime, SSL and domain monitoring through our own product, Websites With Punch, plus edits, backups and fixes.",
+      "Your site stays online, secure and up to date while you run your business. Uptime, SSL and domain monitoring through the third-party tool Websites With Punch, plus edits, backups and fixes.",
     timeline: "Monthly support",
     includes: ["Uptime, SSL & domain monitoring", "Security & dependency updates", "Regular backups", "Content & design edits", "Priority fixes"],
     icon: "shield",
@@ -213,15 +213,6 @@ export type Product = {
 
 // Makvion's own products. Append to add more.
 export const products: Product[] = [
-  {
-    name: "Websites With Punch",
-    url: "https://www.websiteswithpunch.com/",
-    tagline: "Know your website is down before your customers do",
-    description:
-      "Know the moment a website goes down, an SSL certificate is about to expire, or a domain needs renewing — before your customers notice.",
-    points: ["Uptime monitoring with alerts", "SSL certificate expiry tracking", "Domain expiry reminders"],
-    accent: "brand",
-  },
   {
     name: "Lost Seahorse",
     url: "https://www.lostseahorse.com/solo",

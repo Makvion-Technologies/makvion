@@ -11,8 +11,8 @@ export const metadata: Metadata = pageMeta({
   path: "/products",
   title: "In-House Software & SaaS Products in India | Makvion",
   description:
-    "Explore software and SaaS products engineered in-house by Makvion Technologies LLP, including Websites With Punch (uptime & SSL monitoring) and Lost Seahorse.",
-  keywords: ["Makvion Technologies products", "Websites With Punch", "Lost Seahorse", "Indian SaaS products"],
+    "Explore software and SaaS products engineered in-house by Makvion Technologies LLP, including Lost Seahorse.",
+  keywords: ["Makvion Technologies products", "Lost Seahorse", "Indian SaaS products"],
 });
 
 const engineeringPrinciples = [
@@ -52,15 +52,10 @@ export default function ProductsPage() {
             Product engineering habits applied to every business website.
           </h2>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-            Most agencies hand over a site and never experience what happens six months later when an SSL certificate lapses, a server slows down, or a feature needs extending. Because Makvion builds and maintains its own SaaS products—starting with{" "}
-            <a href="https://www.websiteswithpunch.com/" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-700 underline underline-offset-4">
-              Websites With Punch
-            </a>{" "}
-            and{" "}
+            Most agencies hand over a site and never experience what happens six months later when an SSL certificate lapses, a server slows down, or a feature needs extending. Because Makvion builds and maintains its own software products, such as{" "}
             <a href="https://www.lostseahorse.com/solo" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-700 underline underline-offset-4">
               Lost Seahorse
-            </a>
-            —we design client platforms for long-term reliability from day one.
+            </a>{", "}we design client platforms for long-term reliability from day one.
           </p>
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {engineeringPrinciples.map((item) => (

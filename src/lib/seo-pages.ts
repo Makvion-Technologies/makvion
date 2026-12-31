@@ -200,18 +200,11 @@ export const serviceLandings: ServiceLanding[] = [
       { title: "Clean handover & documentation", body: "Readable repository, environment setup notes, and full IP ownership transferred to your team." },
     ],
     indiaAdvantages: [
-      { title: "Built by product makers", body: "We build and run our own SaaS products like Websites With Punch, so we think about reliability, monitoring, and user retention—not just ticking spec boxes." },
+      { title: "Built by product makers", body: "We build and run our own software products like Lost Seahorse, so we think about reliability, monitoring, and user retention—not just ticking spec boxes." },
       { title: "Lean scope that reaches launch faster", body: "We help cut bloated features from v1 so you launch sooner, learn from real users, and keep budget focused." },
       { title: "Transparent milestone billing", body: "Fixed scope per milestone with written estimates before each phase begins." },
     ],
     relatedWork: [
-      {
-        slug: "/products",
-        title: "Websites With Punch",
-        summary: "Makvion's own SaaS monitoring platform for website uptime, SSL expiry, and domain renewal alerts.",
-        liveUrl: "https://www.websiteswithpunch.com/",
-        type: "client",
-      },
       {
         slug: "/work/craftora",
         title: "Craftora Storefront",
